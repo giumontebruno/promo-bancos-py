@@ -21,6 +21,7 @@ on:
 
 permissions:
   contents: read
+  actions: read
   pages: write
   id-token: write
 
@@ -41,6 +42,8 @@ jobs:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
+    env:
+      PAGES_ARTIFACT_NAME: github-pages-${{ github.run_id }}-${{ github.run_attempt }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -65,13 +68,37 @@ jobs:
           npm run build
 
       - name: Upload static app
+        id: pages_upload
         uses: actions/upload-pages-artifact@v3
         with:
           path: "dist/client"
+          name: ${{ env.PAGES_ARTIFACT_NAME }}
+
+      - name: Wait for the Pages artifact to be visible
+        timeout-minutes: 2
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_ARTIFACT_ID: ${{ steps.pages_upload.outputs.artifact_id }}
+        run: |
+          [[ "$EXPECTED_ARTIFACT_ID" =~ ^[0-9]+$ ]]
+          for attempt in {1..12}; do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/artifacts?name=$PAGES_ARTIFACT_NAME" \
+              | jq -e --arg id "$EXPECTED_ARTIFACT_ID" --arg name "$PAGES_ARTIFACT_NAME" \
+                '.artifacts | any((.id | tostring) == $id and .name == $name and .expired == false)' > /dev/null; then
+              # The deploy action uses the separate Actions artifact index.
+              sleep 10
+              exit 0
+            fi
+            sleep 5
+          done
+          echo "::error::The uploaded Pages artifact did not become visible for this run."
+          exit 1
 
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: ${{ env.PAGES_ARTIFACT_NAME }}
 
       - name: Verify the actual published catalog
         env:
