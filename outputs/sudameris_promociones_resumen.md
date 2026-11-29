@@ -2,11 +2,10 @@
 
 Extraidas desde https://www.sudameris.com.py/personas/beneficios
 
-Total: 63
+Total: 62
 
 | Banco | Comercio/Promocion | Vigencia | Beneficios | URL |
 |---|---|---|---|---|
-| Sudameris | MANTECA SESSIONS | • Sábado 28 de noviembre 2026. | • 20% de reintegro directo pagando con tarjetas de crédito de Sudameris. • 25% de reintegro directo pagando con tarjetas de crédito MasterCard Black y Visa Infinite de Sudameri | https://www.sudameris.com.py/personas/beneficios/manteca-sessions |
 | Sudameris | BLACK SHOPPING WEEKEND – NOVIEMBRE 2026 | • Del 27 al 29 de noviembre de 2026. | • Hasta 10 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/black-shopping-weekend-noviembre-2026 |
 | Sudameris | Lincoln | • Desde el 01 de diciembre hasta el 31 de diciembre de 2026. | Todos los días • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. • Hasta 12 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/lincoln |
 | Sudameris | Lido Bar | • Desde el 17 de noviembre 2026 hasta el 16 de noviembre 2027. | • Todos los martes. • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. | https://www.sudameris.com.py/personas/beneficios/lido-bar |

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T16:22:26.549558+00:00",
-  "input_count": 3359,
-  "promotion_count": 4366,
-  "duplicates_removed": -1007,
+  "generated_at": "2026-11-29T16:25:23.184365+00:00",
+  "input_count": 3318,
+  "promotion_count": 4365,
+  "duplicates_removed": -1047,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -1527,15 +1527,36 @@
     "aca9161434d882b8": "6e12ed372b796d4f",
     "103b4d89d60f6ee0": "5913617d8a830a7c",
     "3ec033c31312e8ae": "77144dd3c9a93489",
-    "ff0851c0dce862fc": "de0599ec21653a1c",
     "d482354c19639f98": "2c139621d5eca701",
     "4861065646e7575c": "fe07ee9680d3be7f",
     "6b361360013e9390": "8d89ae969eb7721b",
     "b5d5c2bf0deba0dd": "b89d12700f21e3ff",
-    "d09f3027e8c28c60": "1e56dc5b57d1a05c"
+    "d09f3027e8c28c60": "1e56dc5b57d1a05c",
+    "519f5ff5ed53e649": "9aa80d6db9719b86",
+    "66a74c312f04cacf": "b097641804db9ccc",
+    "c3581ec8b4367783": "f5350e42e728e444",
+    "323788c0b1e3a879": "82ec2dd8de07f21a",
+    "593f2cb79c71f451": "46ef806270cf9c25",
+    "ed3b3d43dd602020": "2b6bf60d9c9e1141",
+    "a2af5aaee0e08908": "517d27d23f05bc8c",
+    "d2aca0ad7f174134": "a1fcebea121886ed",
+    "98d303c2e15bdaa6": "49a60c9f8a343397",
+    "59ff84e78e68505e": "61110f3988885ca9",
+    "1d6643d63409f133": "2a77fb24854a0875",
+    "b323081e9268f5f5": "de05c1717de102b7",
+    "7d9bba361c7508c1": "ecc6e8e00e42f64d",
+    "9d56881fb3685f14": "ba9d1d9f207544e3",
+    "1f29c8623d4b20ea": "5354b44320313cef",
+    "25fd890fd0e39859": "7c2eeaababbaeeb3",
+    "b8ea70e53bed907f": "4828687f407563be",
+    "02aff17aa83896d2": "6e95b6ba5a9b692a",
+    "d68b31fae45052e1": "5ad5e6e113479786",
+    "9240c7d4b41684d1": "36d550022baec8df",
+    "cff3459eab37905a": "0b983ac6b19bc99e",
+    "de0599ec21653a1c": "ff0851c0dce862fc"
   },
   "by_bank": {
-    "Atlas": 51,
+    "Atlas": 50,
     "BNF": 142,
     "Bancop": 68,
     "Basa": 91,
@@ -1550,7 +1571,7 @@
     "ueno bank": 696
   },
   "issue_counts": {
-    "validity_unconfirmed": 44,
+    "validity_unconfirmed": 43,
     "limits_unconfirmed": 446,
     "multiple_purchase_limits": 340,
     "source_amount_conflict": 20,
@@ -1653,15 +1674,6 @@
       "id": "adaa745fbb7f2288",
       "bank": "Atlas",
       "merchant": "Spinelli Muebles",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "dd57615188aaaac1",
-      "bank": "Atlas",
-      "merchant": "Sfera",
       "issues": [
         "validity_unconfirmed"
       ],
@@ -4887,15 +4899,6 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16790&c=31515"
-    },
-    {
-      "id": "e8d3832f9836c9ed",
-      "bank": "Itaú",
-      "merchant": "Fuschia",
-      "issues": [
-        "source_amount_conflict"
-      ],
-      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16662&c=10"
     },
     {
       "id": "8336b65c3c5b0be5",
@@ -9466,6 +9469,15 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.ueno.com.py/wp-content/uploads/2026/10/Beneficio-de-Reintegro-BLACK-VIAJES-_-NOV-2026v1.pdf"
+    },
+    {
+      "id": "e8d3832f9836c9ed",
+      "bank": "Itaú",
+      "merchant": "Fuschia",
+      "issues": [
+        "source_amount_conflict"
+      ],
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16662&c=10"
     },
     {
       "id": "ea44b0918408a1d7",
