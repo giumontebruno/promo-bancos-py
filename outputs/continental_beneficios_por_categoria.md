@@ -158,7 +158,7 @@ Total de beneficios/comercios: 820
 | Petromax | 20%; 20% de reintegro | los viernes | Vigente hasta el 01 de octubre del 2027 | Todo el país |
 | Petropar - Curuguaty | 10%; 10% de reintegro | los viernes | Vigente hasta el 29 de enero de 2027 | Curuguaty |
 | Petrosur | 20%; 20% de reintegro | Los viernes | Vigente hasta el 19 de noviembre de 2027 | Todo el país |
-| Puma Energy | 15%; 15% de reintegro | Los viernes | Vigente hasta el 31 de diciembre de 2026 | Todo el país |
+| Puma Energy | 15%; 15% de reintegro | Los viernes | Vigente hasta el 30 de abril de 2027 | Todo el país |
 | Ultra Estaciones de Servicio | 10%; 10% de reintegro | Los viernes | Vigente hasta el 09 de abril de 2027 | No especificado |
 
 ## Estudios Jurídicos (1)
