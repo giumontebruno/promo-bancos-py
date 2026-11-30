@@ -1,22 +1,7 @@
 {
   "status": "partial",
-  "catalog_discovered": 67,
+  "catalog_discovered": 62,
   "skipped": [
-    {
-      "id": "558",
-      "title": "BLACK SHOPPING WEEKEND",
-      "reason": "new_campaign_requires_review"
-    },
-    {
-      "id": "557",
-      "title": "“Black Friday – Nissei Sucursal España”",
-      "reason": "new_campaign_requires_review"
-    },
-    {
-      "id": "560",
-      "title": "BLACK FRIDAY Comercios adheridos",
-      "reason": "new_campaign_requires_review"
-    },
     {
       "id": "559",
       "title": "CYBER MONDAY NISSEI",
@@ -25,21 +10,6 @@
     {
       "id": "556",
       "title": "KOALA",
-      "reason": "new_campaign_requires_review"
-    },
-    {
-      "id": "554",
-      "title": "NISSEI CDE - BLACK FRIDAY",
-      "reason": "new_campaign_requires_review"
-    },
-    {
-      "id": "552",
-      "title": "FACUNDO DE SALTERIN",
-      "reason": "new_campaign_requires_review"
-    },
-    {
-      "id": "555",
-      "title": "BLACK FRIDAY - CDE",
       "reason": "new_campaign_requires_review"
     },
     {
@@ -81,11 +51,16 @@
       "id": "541",
       "title": "MUNDO LED",
       "reason": "PDF omite el año de vigencia (1 septiembre a 31 diciembre)."
+    },
+    {
+      "id": "561",
+      "title": "HIPER COLONIAS UNIDAS - AGRODINÁMICA",
+      "reason": "new_campaign_requires_review"
     }
   ],
   "coverage_complete": false,
   "reason": "All 58 initial cards individually reviewed. Missing-year and wrong-merchant documents quarantined; changed/new campaigns require review.",
   "bank": "bancop",
-  "attempted_at": "2026-11-29T16:21:20.196242+00:00",
+  "attempted_at": "2026-11-30T20:24:05.565668+00:00",
   "rows": 66
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:25:23.184365+00:00",
+  "generated_at": "2026-11-30T20:27:55.225195+00:00",
   "promotion_count": 4365,
   "banks": [
     "Atlas",
@@ -1516,8 +1516,6 @@
     "223d1b91b9977eb8": "0f0bcd17ead9d5c2",
     "bf8d8800634558e7": "0db87b4efd67f54b",
     "930c5c209d230644": "f2182a6a53335a80",
-    "3afb14b48caa39d2": "7ded1e773129313e",
-    "68aa16d284373703": "a5727d00da779c58",
     "8227f091255dcbf3": "16b473c85abd511c",
     "78930ab10cbc6cf0": "e0e7830ca5d235e4",
     "332c07d1ebd4aa41": "6a96987a4d33e366",
@@ -4616,6 +4614,55 @@
       "merchant_name": "Sfera",
       "source_url": "https://www.bancoatlas.com.py/web/beneficios",
       "last_known_ends_on": null
+    },
+    "ae34df3ac1953550": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Bodega Boutique",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "adaa745fbb7f2288": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Spinelli Muebles",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "7ded1e773129313e": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "ESTILO SPORT SHOP",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20ESTILO%20SPORT%20SHOP23%20.pdf",
+      "last_known_ends_on": "2026-11-30"
+    },
+    "a5727d00da779c58": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "ESTILO SPORT SHOP",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20ESTILO%20SPORT%20SHOP23%20.pdf",
+      "last_known_ends_on": "2026-11-30"
+    },
+    "8f1559186c9f1c43": {
+      "reason": "not_in_current_sources",
+      "bank": "Solar",
+      "merchant_name": "Champs Elysées | O Boticário| Isdin",
+      "source_url": "https://api.solar.com.py/documents/543/Bases_y_condiciones_-_Champs_Elys%C3%A9es_Isdin_y_O_Botic%C3%A1rio_V03.docx_1.pdf",
+      "last_known_ends_on": "2026-11-30"
+    },
+    "34fc2b612838d362": {
+      "reason": "not_in_current_sources",
+      "bank": "Solar",
+      "merchant_name": "Champs Elysées | O Boticário| Isdin",
+      "source_url": "https://api.solar.com.py/documents/543/Bases_y_condiciones_-_Champs_Elys%C3%A9es_Isdin_y_O_Botic%C3%A1rio_V03.docx_1.pdf",
+      "last_known_ends_on": "2026-11-30"
+    },
+    "f0c8de1494d829b3": {
+      "reason": "not_in_current_sources",
+      "bank": "Solar",
+      "merchant_name": "Champs Elysées | O Boticário| Isdin",
+      "source_url": "https://api.solar.com.py/documents/543/Bases_y_condiciones_-_Champs_Elys%C3%A9es_Isdin_y_O_Botic%C3%A1rio_V03.docx_1.pdf",
+      "last_known_ends_on": "2026-11-30"
     }
   },
   "schema_version": 2

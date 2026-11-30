@@ -3,17 +3,13 @@
   "catalog_discovered": 32,
   "catalog_reviewed": 29,
   "catalog_review_complete": false,
-  "verified_campaigns": 18,
+  "verified_campaigns": 17,
   "reviewed_at_utc": "2026-10-30T16:06:06.818836+00:00",
   "review_registry": "data/solar_reviewed_catalog.json",
   "campaign_decisions": [
     {
       "id": 101,
       "status": "verified"
-    },
-    {
-      "id": 107,
-      "status": "new_campaign_requires_review"
     },
     {
       "id": 136,
@@ -85,7 +81,7 @@
     },
     {
       "id": 105,
-      "status": "verified"
+      "status": "source_changed_requires_review"
     },
     {
       "id": 75,
@@ -132,15 +128,15 @@
       "status": "verified"
     },
     {
+      "id": 107,
+      "status": "new_campaign_requires_review"
+    },
+    {
       "id": 132,
       "status": "expired"
     }
   ],
   "skipped": [
-    {
-      "id": 107,
-      "reason": "new_campaign_requires_review"
-    },
     {
       "id": 136,
       "reason": "new_campaign_requires_review"
@@ -186,8 +182,16 @@
       "reason": "source_changed_requires_review"
     },
     {
+      "id": 105,
+      "reason": "source_changed_requires_review"
+    },
+    {
       "id": 118,
       "reason": "blocked_specific_ambiguity_or_representation: PDF titulo y clausula1 Subway pero clausula2.C Popeyes: sucursales aplicables contradictorias."
+    },
+    {
+      "id": 107,
+      "reason": "new_campaign_requires_review"
     },
     {
       "id": 132,
@@ -197,6 +201,6 @@
   "coverage_complete": false,
   "reason": "All known catalog campaigns individually reviewed; expired/ineligible and specific ambiguous campaigns excluded. Changed sources fail closed.",
   "bank": "solar",
-  "attempted_at": "2026-11-29T16:21:44.111091+00:00",
-  "rows": 54
+  "attempted_at": "2026-11-30T20:24:26.631270+00:00",
+  "rows": 51
 }

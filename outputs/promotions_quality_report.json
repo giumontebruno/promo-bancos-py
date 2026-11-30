@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T16:25:23.184365+00:00",
-  "input_count": 3318,
+  "generated_at": "2026-11-30T20:27:55.225195+00:00",
+  "input_count": 3317,
   "promotion_count": 4365,
-  "duplicates_removed": -1047,
+  "duplicates_removed": -1048,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -1353,8 +1353,6 @@
     "223d1b91b9977eb8": "0f0bcd17ead9d5c2",
     "bf8d8800634558e7": "0db87b4efd67f54b",
     "930c5c209d230644": "f2182a6a53335a80",
-    "3afb14b48caa39d2": "7ded1e773129313e",
-    "68aa16d284373703": "a5727d00da779c58",
     "8227f091255dcbf3": "16b473c85abd511c",
     "78930ab10cbc6cf0": "e0e7830ca5d235e4",
     "332c07d1ebd4aa41": "6a96987a4d33e366",
@@ -1556,7 +1554,7 @@
     "de0599ec21653a1c": "ff0851c0dce862fc"
   },
   "by_bank": {
-    "Atlas": 50,
+    "Atlas": 48,
     "BNF": 142,
     "Bancop": 68,
     "Basa": 91,
@@ -1564,19 +1562,19 @@
     "Coop. Universitaria": 72,
     "Familiar": 420,
     "GNB": 512,
-    "Interfisa": 213,
+    "Interfisa": 218,
     "Itaú": 699,
-    "Solar": 57,
+    "Solar": 54,
     "Sudameris": 372,
     "ueno bank": 696
   },
   "issue_counts": {
-    "validity_unconfirmed": 43,
-    "limits_unconfirmed": 446,
+    "validity_unconfirmed": 41,
+    "limits_unconfirmed": 447,
     "multiple_purchase_limits": 340,
     "source_amount_conflict": 20,
     "multiple_refund_limits": 195,
-    "source_verification_pending": 364
+    "source_verification_pending": 366
   },
   "review_queue": [
     {
@@ -1625,16 +1623,6 @@
       "source_url": "https://www.bancoatlas.com.py/web/Spa%20y%20Peluqueria%20adheridas.png"
     },
     {
-      "id": "ae34df3ac1953550",
-      "bank": "Atlas",
-      "merchant": "Bodega Boutique",
-      "issues": [
-        "validity_unconfirmed",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
       "id": "c518393e58fbd72c",
       "bank": "Atlas",
       "merchant": "Impuestos al día",
@@ -1665,15 +1653,6 @@
       "id": "e55296617ce9ac58",
       "bank": "Atlas",
       "merchant": "SUEÑOLAR",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "adaa745fbb7f2288",
-      "bank": "Atlas",
-      "merchant": "Spinelli Muebles",
       "issues": [
         "validity_unconfirmed"
       ],
@@ -4412,6 +4391,26 @@
       "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20RURAL%20CENTER.pdf"
     },
     {
+      "id": "ad2928c9d6da86b9",
+      "bank": "Interfisa",
+      "merchant": "ZR DISTRIBUIDORA",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20ZR%20DISTRIBUIDORA-2.pdf"
+    },
+    {
+      "id": "c500bce39e185b3a",
+      "bank": "Interfisa",
+      "merchant": "ZR DISTRIBUIDORA",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20ZR%20DISTRIBUIDORA-2.pdf"
+    },
+    {
       "id": "ec94e997f8fa3ae4",
       "bank": "Interfisa",
       "merchant": "NICOLE NOVEDADES",
@@ -4702,14 +4701,14 @@
       "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20DASCOOL%20-%20KAVARA%201.pdf"
     },
     {
-      "id": "a5727d00da779c58",
+      "id": "3512b324f127f577",
       "bank": "Interfisa",
       "merchant": "ESTILO SPORT SHOP",
       "issues": [
         "source_verification_pending",
         "limits_unconfirmed"
       ],
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20ESTILO%20SPORT%20SHOP23%20.pdf"
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20ESTILO%20SPORT%20SHOP.pdf"
     },
     {
       "id": "6a96987a4d33e366",

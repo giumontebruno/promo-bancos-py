@@ -2,17 +2,14 @@
 
 Extraidas desde https://www.sudameris.com.py/personas/beneficios
 
-Total: 62
+Total: 59
 
 | Banco | Comercio/Promocion | Vigencia | Beneficios | URL |
 |---|---|---|---|---|
-| Sudameris | BLACK SHOPPING WEEKEND – NOVIEMBRE 2026 | • Del 27 al 29 de noviembre de 2026. | • Hasta 10 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/black-shopping-weekend-noviembre-2026 |
 | Sudameris | Lincoln | • Desde el 01 de diciembre hasta el 31 de diciembre de 2026. | Todos los días • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. • Hasta 12 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/lincoln |
 | Sudameris | Lido Bar | • Desde el 17 de noviembre 2026 hasta el 16 de noviembre 2027. | • Todos los martes. • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. | https://www.sudameris.com.py/personas/beneficios/lido-bar |
 | Sudameris | Impacto home | • Desde el 16 hasta el 30 de noviembre de 2026 | • 20% de descuento en caja con tarjetas de crédito de Sudameris. • 25% de descuento en caja con tarjetas de crédito MasterCard Black y Visa Infinite de Sudameris. • Hasta 15 cuotas sin intereses. | https://www.sudameris.com.py/personas/beneficios/impacto |
 | Sudameris | Distrito Perseverancia | • Desde el 03 de agosto hasta el 31 de diciembre de 2026. | • Hasta 12 cuotas sin interés en tiendas seleccionadas dentro de Distrito Perseverancia. | https://www.sudameris.com.py/personas/beneficios/distrito-perseverancia |
-| Sudameris | Trovari e-commerce | • Desde el 06 al 29 de noviembre 2026 | • Martes y viernes. • 20% de descuento pagando con tarjetas de crédito de Sudameris. • Hasta 10 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/trovari-e-commerce |
-| Sudameris | Trovari | • Desde el 06 al 29 de noviembre 2026 | • Viernes a domingos. • Desde el 06 al 29 de noviembre 2026 • 20% de descuento en caja pagando con tarjetas de crédito de Sudameris. • Hasta 10 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/tovari |
 | Sudameris | Casa Lorenzo | .• Desde el 2 de noviembre 2026 hasta el 31 de diciembre 2027. | • Lunes a jueves • Desde el 2 de noviembre 2026 hasta el 31 de diciembre 2027. • 20% de reintegro directo con tarjetas de crédito MasterCard Black y Visa Infinite de Sudameris. | https://www.sudameris.com.py/personas/beneficios/casa-lorenzo |
 | Sudameris | Paraná Hogar / Colchones | • Desde el 6 de noviembre hasta el 29 de enero 2027. | • Todos los viernes. • Desde el 6 de noviembre hasta el 29 de enero 2027. • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. • Hasta 12 cuotas sin intereses. | https://www.sudameris.com.py/personas/beneficios/parana-hogar-colchones |
 | Sudameris | GASTRONOMIA 26 | Verifique según aplicación de promoción | Disfrute del Reintegro en Gastronomía y Ahorre con reintegros directos sin canjes de puntos. | https://www.sudameris.com.py/beneficios/destacado/636/detalle |
