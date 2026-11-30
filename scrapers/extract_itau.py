@@ -9,6 +9,11 @@ import requests
 from bs4 import BeautifulSoup
 
 try:
+    from scrapers.bank_transport import IncompletePayload, load_with_retry
+except ModuleNotFoundError:
+    from bank_transport import IncompletePayload, load_with_retry
+
+try:
     from scrapers.itau_reviewed_scopes import reviewed_scopes
 except ModuleNotFoundError:
     from itau_reviewed_scopes import reviewed_scopes
@@ -81,6 +86,18 @@ def fetch(session, url, timeout=30):
     return response.text
 
 
+def load_detail(get, session, url, *, use_cache=False):
+    def read():
+        detail = get(session, url, timeout=30)
+        soup = BeautifulSoup(detail, "html.parser")
+        if not soup.find("h2") or not any(text_after_label(soup, label) for label in
+                                           ("beneficio", "medios de pago", "bases y condiciones")):
+            raise IncompletePayload(f"Itaú: incomplete benefit detail {url}; preserving previous export")
+        return detail, soup
+
+    return read() if use_cache else load_with_retry(read)
+
+
 def cached_fetch(session, url, timeout=30):
     if url == START:
         path = WORK_DIR / 'beneficios.html'
@@ -99,7 +116,7 @@ def main(use_cache=False):
     session.headers.update({"User-Agent": "Mozilla/5.0"})
 
     get = cached_fetch if use_cache else fetch
-    start_html = get(session, START)
+    start_html = get(session, START) if use_cache else load_with_retry(lambda: get(session, START))
     (WORK_DIR / "beneficios.html").write_text(start_html, encoding="utf-8")
     soup = BeautifulSoup(start_html, "html.parser")
 
@@ -108,7 +125,7 @@ def main(use_cache=False):
     rows = []
     seen_details = set()
     for cat in categories:
-        page = get(session, cat["url"])
+        page = get(session, cat["url"]) if use_cache else load_with_retry(lambda: get(session, cat["url"]))
         (WORK_DIR / f"categoria_{cat['id']}.html").write_text(page, encoding="utf-8")
         cat_soup = BeautifulSoup(page, "html.parser")
         category_cards = cat_soup.select("a.item-oferta")
@@ -126,9 +143,8 @@ def main(use_cache=False):
             seen_details.add(key)
             name, card_discount = card_summary(card)
             detail_url = f"{BASE}/beneficios2/Detalle?b={b}&c={c}"
-            detail = get(session, detail_url, timeout=30)
+            detail, detail_soup = load_detail(get, session, detail_url, use_cache=use_cache)
             (WORK_DIR / f"detail_{b}_{c}.html").write_text(detail, encoding="utf-8")
-            detail_soup = BeautifulSoup(detail, "html.parser")
             title = clean((detail_soup.find("h2") or {}).get_text(" ") if detail_soup.find("h2") else name or onclick_name)
             detail_category = clean((detail_soup.select_one(".col-md-3 span") or {}).get_text(" ") if detail_soup.select_one(".col-md-3 span") else cat["name"])
             badges = clean(" ".join(s.get_text(" ", strip=True) for s in detail_soup.select("small.badge-success")))
@@ -137,8 +153,6 @@ def main(use_cache=False):
             vigencia = text_after_label(detail_soup, "vigencia")
             payment = text_after_label(detail_soup, "medios de pago")
             bases = text_after_label(detail_soup, "bases y condiciones")
-            if not detail_soup.find("h2") or not (benefit or payment or bases):
-                raise ValueError(f"Itaú: incomplete benefit detail {detail_url}; preserving previous export")
             full_text = clean(detail_soup.get_text(" ", strip=True))
             discount = clean("; ".join(v for v in [badges or card_discount, benefit] if v))
 

@@ -6,6 +6,11 @@ from pathlib import Path
 
 import requests
 
+try:
+    from scrapers.bank_transport import IncompletePayload, load_with_retry
+except ModuleNotFoundError:
+    from bank_transport import IncompletePayload, load_with_retry
+
 
 BASE = "https://www.bancontinental.com.py"
 API = f"{BASE}/api/comercios?_limit=-1"
@@ -198,13 +203,26 @@ def segment_row(row):
     return result
 
 
+def load_merchants():
+    def read():
+        response = requests.get(API, timeout=(10, 30))
+        response.raise_for_status()
+        try:
+            merchants = response.json()
+        except requests.exceptions.JSONDecodeError as error:
+            raise IncompletePayload("Continental did not return usable JSON; preserving previous export.") from error
+        if not isinstance(merchants, list) or not merchants or not all(
+            isinstance(item, dict) and item.get("id") and item.get("nombre") for item in merchants
+        ):
+            raise IncompletePayload("Continental returned an invalid merchant catalog; preserving previous export.")
+        return merchants
+
+    return load_with_retry(read)
+
+
 def main(data=None):
     if data is None:
-        response = requests.get(API, timeout=30)
-        response.raise_for_status()
-        data = response.json()
-        if not isinstance(data, list) or not data:
-            raise RuntimeError("Continental returned no merchants; preserving previous export.")
+        data = load_merchants()
         WORK_JSON.parent.mkdir(exist_ok=True)
         WORK_JSON.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
 
