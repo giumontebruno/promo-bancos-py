@@ -1,12 +1,12 @@
 {
   "Sudameris": {
     "status": "partial",
-    "records": 368,
-    "attempted_at": "2026-11-30T20:06:33.297387+00:00",
+    "records": 369,
+    "attempted_at": "2026-12-01T22:09:39.263127+00:00",
     "checked_at": "2026-10-08T14:33:07.837064+00:00",
     "retrieval_status": "fetched",
-    "last_successful_fetch_at": "2026-11-30T20:06:33.297387+00:00",
-    "pending_records": 305,
+    "last_successful_fetch_at": "2026-12-01T22:09:39.263127+00:00",
+    "pending_records": 306,
     "pending_items": 18,
     "pending_items_semantics": "largest_report_count_not_deduplicated_total",
     "pending_counts_by_report": {
@@ -16,17 +16,17 @@
       "sudameris_migration_failures": 18
     },
     "evidence_paths": [
-      "outputs/sudameris_migration_report.json"
+      "outputs\\sudameris_migration_report.json"
     ],
     "coverage_complete": false
   },
   "Itaú": {
     "status": "partial",
-    "records": 491,
-    "attempted_at": "2026-11-30T20:59:15.739122+00:00",
+    "records": 477,
+    "attempted_at": "2026-12-01T22:14:12.975249+00:00",
     "checked_at": "2026-10-17T02:07:38.378271+00:00",
     "retrieval_status": "fetched",
-    "last_successful_fetch_at": "2026-11-30T20:59:15.739122+00:00",
+    "last_successful_fetch_at": "2026-12-01T22:14:12.975249+00:00",
     "pending_records": 4,
     "pending_items": 0,
     "pending_items_semantics": "largest_report_count_not_deduplicated_total",
@@ -39,11 +39,11 @@
     "coverage_complete": false
   },
   "BNF": {
-    "status": "fetched",
+    "status": "failed",
     "records": 65,
-    "attempted_at": "2026-11-30T20:16:00.132271+00:00",
+    "attempted_at": "2026-12-01T22:14:14.042291+00:00",
     "checked_at": "2026-11-30T20:16:00.132271+00:00",
-    "retrieval_status": "fetched",
+    "retrieval_status": "failed",
     "last_successful_fetch_at": "2026-11-30T20:16:00.132271+00:00",
     "pending_records": 0,
     "pending_items": 0,
@@ -56,14 +56,17 @@
     "evidence_paths": [
       "outputs/bnf_source_meta.json"
     ],
-    "coverage_complete": true
+    "coverage_complete": true,
+    "error_type": "CalledProcessError",
+    "failed_step": "scrapers/extract_bnf.py",
+    "exit_code": 1
   },
   "Continental": {
-    "status": "fetched",
+    "status": "failed",
     "records": 820,
-    "attempted_at": "2026-11-30T20:59:18.933026+00:00",
+    "attempted_at": "2026-12-01T22:14:20.752277+00:00",
     "checked_at": "2026-11-30T20:59:18.933026+00:00",
-    "retrieval_status": "fetched",
+    "retrieval_status": "failed",
     "last_successful_fetch_at": "2026-11-30T20:59:18.933026+00:00",
     "pending_records": 0,
     "pending_items": 0,
@@ -74,16 +77,19 @@
       "import_issues": 0
     },
     "evidence_paths": [],
-    "coverage_complete": true
+    "coverage_complete": true,
+    "error_type": "CalledProcessError",
+    "failed_step": "scrapers/extract_continental.py",
+    "exit_code": 1
   },
   "Atlas": {
-    "status": "fetched",
-    "records": 27,
-    "attempted_at": "2026-11-30T20:16:03.976312+00:00",
+    "status": "partial",
+    "records": 32,
+    "attempted_at": "2026-12-01T22:14:25.918589+00:00",
     "checked_at": "2026-11-30T20:16:03.976312+00:00",
     "retrieval_status": "fetched",
-    "last_successful_fetch_at": "2026-11-30T20:16:03.976312+00:00",
-    "pending_records": 0,
+    "last_successful_fetch_at": "2026-12-01T22:14:25.918589+00:00",
+    "pending_records": 1,
     "pending_items": 0,
     "pending_items_semantics": "largest_report_count_not_deduplicated_total",
     "pending_counts_by_report": {
@@ -92,15 +98,15 @@
       "import_issues": 0
     },
     "evidence_paths": [],
-    "coverage_complete": true
+    "coverage_complete": false
   },
   "Coop. Universitaria": {
     "status": "partial",
     "records": 65,
-    "attempted_at": "2026-11-30T20:17:07.825923+00:00",
+    "attempted_at": "2026-12-01T22:14:48.198671+00:00",
     "checked_at": "2026-10-30T15:54:02.018269+00:00",
     "retrieval_status": "fetched",
-    "last_successful_fetch_at": "2026-11-30T20:17:07.825923+00:00",
+    "last_successful_fetch_at": "2026-12-01T22:14:48.198671+00:00",
     "pending_records": 0,
     "pending_items": 7,
     "pending_items_semantics": "largest_report_count_not_deduplicated_total",
@@ -111,16 +117,16 @@
       "universitaria_review_report.json": 7
     },
     "evidence_paths": [
-      "outputs/universitaria_review_report.json"
+      "outputs\\universitaria_review_report.json"
     ],
     "coverage_complete": false
   },
   "ueno bank": {
-    "status": "fetched",
+    "status": "failed",
     "records": 338,
-    "attempted_at": "2026-11-30T20:27:49.298022+00:00",
+    "attempted_at": "2026-12-01T22:20:22.027225+00:00",
     "checked_at": "2026-11-30T20:27:49.298022+00:00",
-    "retrieval_status": "fetched",
+    "retrieval_status": "failed",
     "last_successful_fetch_at": "2026-11-30T20:27:49.298022+00:00",
     "pending_records": 0,
     "pending_items": 0,
@@ -135,12 +141,15 @@
       "outputs/ueno_source_meta.json",
       "outputs/ueno_terms_review.json"
     ],
-    "coverage_complete": true
+    "coverage_complete": true,
+    "error_type": "CalledProcessError",
+    "failed_step": "scrapers/extract_ueno.py",
+    "exit_code": 1
   },
   "Familiar": {
     "status": "failed",
     "records": 420,
-    "attempted_at": "2026-11-30T20:05:58.874019+00:00",
+    "attempted_at": "2026-12-01T22:08:43.787979+00:00",
     "checked_at": "2026-10-30T15:46:38.443850+00:00",
     "retrieval_status": "failed",
     "last_successful_fetch_at": "2026-11-27T17:24:50.641410+00:00",
@@ -162,28 +171,28 @@
   },
   "GNB": {
     "status": "partial",
-    "records": 299,
-    "attempted_at": "2026-11-30T20:05:58.452539+00:00",
+    "records": 365,
+    "attempted_at": "2026-12-01T22:08:42.784593+00:00",
     "checked_at": "2026-10-26T14:04:23.468427+00:00",
     "retrieval_status": "partial",
     "last_successful_fetch_at": "2026-10-26T14:04:23.468427+00:00",
     "pending_records": 0,
-    "pending_items": 2,
+    "pending_items": 4,
     "pending_items_semantics": "largest_report_count_not_deduplicated_total",
     "pending_counts_by_report": {
       "pending": 2,
       "skipped": 0,
-      "import_issues": 2
+      "import_issues": 4
     },
     "evidence_paths": [
-      "outputs/gnb_source_meta.json"
+      "outputs\\gnb_source_meta.json"
     ],
     "coverage_complete": false,
     "fetch_errors": [
       {
         "id": 688,
         "source_url": "https://www.beneficiosbancognb.com.py/imagenes/5405_bases-y-condiciones-casa-rica-fiestas-ricas-sorteo-0-km.pdf",
-        "attempted_at": "2026-11-30T20:05:58.061832+00:00",
+        "attempted_at": "2026-12-01T22:08:41.791247+00:00",
         "reason": "document_fetch_failed",
         "error_type": "HTTPError",
         "http_status": 403
@@ -191,7 +200,7 @@
       {
         "id": 52,
         "source_url": "https://www.beneficiosbancognb.com.py/imagenes/2543_bases-y-condiciones-tonina-julio.pdf",
-        "attempted_at": "2026-11-30T20:05:58.210870+00:00",
+        "attempted_at": "2026-12-01T22:08:42.181829+00:00",
         "reason": "document_fetch_failed",
         "error_type": "HTTPError",
         "http_status": 403
@@ -201,51 +210,51 @@
   "Basa": {
     "status": "partial",
     "records": 91,
-    "attempted_at": "2026-11-30T20:21:58.711551+00:00",
+    "attempted_at": "2026-12-01T22:16:22.611828+00:00",
     "checked_at": null,
-    "retrieval_status": "partial",
-    "last_successful_fetch_at": "2026-11-28T16:17:01.801255+00:00",
+    "retrieval_status": "fetched",
+    "last_successful_fetch_at": "2026-12-01T22:16:22.611828+00:00",
     "pending_records": 0,
-    "pending_items": 162,
+    "pending_items": 160,
     "pending_items_semantics": "largest_report_count_not_deduplicated_total",
     "pending_counts_by_report": {
-      "pending": 162,
+      "pending": 160,
       "skipped": 0,
       "import_issues": 0
     },
     "evidence_paths": [
-      "outputs/basa_source_meta.json"
+      "outputs\\basa_source_meta.json"
     ],
     "coverage_complete": false,
-    "discovered": 223,
-    "fetched": 212,
-    "fetch_errors": 11,
+    "discovered": 226,
+    "fetched": 226,
+    "fetch_errors": 0,
     "cache_replay": false,
-    "retained_rows": 4,
-    "retained_documents": 4,
+    "retained_rows": 0,
+    "retained_documents": 0,
     "retention_max_hours": 72
   },
   "Interfisa": {
     "status": "partial",
     "records": 214,
-    "attempted_at": "2026-11-30T20:23:37.275495+00:00",
+    "attempted_at": "2026-12-01T22:19:57.973616+00:00",
     "checked_at": null,
     "retrieval_status": "partial",
     "last_successful_fetch_at": "2026-11-04T15:34:30.854748+00:00",
     "pending_records": 53,
-    "pending_items": 343,
+    "pending_items": 342,
     "pending_items_semantics": "largest_report_count_not_deduplicated_total",
     "pending_counts_by_report": {
-      "pending": 343,
+      "pending": 342,
       "skipped": 0,
       "import_issues": 0
     },
     "evidence_paths": [
-      "outputs/interfisa_source_meta.json"
+      "outputs\\interfisa_source_meta.json"
     ],
     "coverage_complete": false,
-    "discovered": 393,
-    "fetched": 391,
+    "discovered": 392,
+    "fetched": 390,
     "fetch_errors": 1,
     "cache_replay": false,
     "retained_rows": 0,
@@ -255,10 +264,10 @@
   "Bancop": {
     "status": "partial",
     "records": 66,
-    "attempted_at": "2026-11-30T20:24:05.628933+00:00",
+    "attempted_at": "2026-12-01T22:20:07.990487+00:00",
     "checked_at": null,
     "retrieval_status": "fetched",
-    "last_successful_fetch_at": "2026-11-30T20:24:05.628933+00:00",
+    "last_successful_fetch_at": "2026-12-01T22:20:07.990487+00:00",
     "pending_records": 0,
     "pending_items": 11,
     "pending_items_semantics": "largest_report_count_not_deduplicated_total",
@@ -268,7 +277,7 @@
       "import_issues": 0
     },
     "evidence_paths": [
-      "outputs/bancop_source_meta.json"
+      "outputs\\bancop_source_meta.json"
     ],
     "coverage_complete": false,
     "catalog_discovered": 62,
@@ -277,10 +286,10 @@
   "Solar": {
     "status": "partial",
     "records": 51,
-    "attempted_at": "2026-11-30T20:24:26.704900+00:00",
+    "attempted_at": "2026-12-01T22:20:17.825903+00:00",
     "checked_at": null,
     "retrieval_status": "fetched",
-    "last_successful_fetch_at": "2026-11-30T20:24:26.704900+00:00",
+    "last_successful_fetch_at": "2026-12-01T22:20:17.825903+00:00",
     "pending_records": 0,
     "pending_items": 15,
     "pending_items_semantics": "largest_report_count_not_deduplicated_total",
@@ -290,7 +299,7 @@
       "import_issues": 0
     },
     "evidence_paths": [
-      "outputs/solar_source_meta.json"
+      "outputs\\solar_source_meta.json"
     ],
     "coverage_complete": false,
     "catalog_discovered": 32,
@@ -299,7 +308,7 @@
   "Zeta": {
     "status": "blocked",
     "records": 0,
-    "attempted_at": "2026-11-30T20:24:28.576590+00:00",
+    "attempted_at": "2026-12-01T22:20:20.994177+00:00",
     "checked_at": null,
     "retrieval_status": "blocked",
     "last_successful_fetch_at": null,
@@ -312,7 +321,7 @@
       "import_issues": 0
     },
     "evidence_paths": [
-      "outputs/zeta_source_meta.json"
+      "outputs\\zeta_source_meta.json"
     ],
     "coverage_complete": false,
     "reason": "Live JS catalog link needs rediscovery; linked brochure lacks explicit validity and merchant identities are logos. No current offers asserted."

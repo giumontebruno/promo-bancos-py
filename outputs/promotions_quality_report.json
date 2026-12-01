@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-30T20:59:26.479284+00:00",
-  "input_count": 3316,
-  "promotion_count": 4366,
-  "duplicates_removed": -1050,
+  "generated_at": "2026-12-01T22:20:34.504113+00:00",
+  "input_count": 3374,
+  "promotion_count": 4448,
+  "duplicates_removed": -1074,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -1459,7 +1459,6 @@
     "91ff86aa4fa2ea63": "e10d7fd58bf5545a",
     "a4ee16bfc74630e8": "ad6c6e535e4724be",
     "5e4f8a72bd828b50": "e8d3832f9836c9ed",
-    "e45d6706ec738e16": "0177aeb41dcdd7b1",
     "d399a9da48c46774": "a3b7e21af78fa2f0",
     "a33a3cd0b3c23c22": "326cedcb85cf1d2d",
     "e6ccf24a771ca317": "53d9aa873e810d9a",
@@ -1525,7 +1524,6 @@
     "aca9161434d882b8": "6e12ed372b796d4f",
     "103b4d89d60f6ee0": "5913617d8a830a7c",
     "3ec033c31312e8ae": "77144dd3c9a93489",
-    "d482354c19639f98": "2c139621d5eca701",
     "6b361360013e9390": "8d89ae969eb7721b",
     "b5d5c2bf0deba0dd": "b89d12700f21e3ff",
     "d09f3027e8c28c60": "1e56dc5b57d1a05c",
@@ -1597,38 +1595,41 @@
     "2affbf792030d5e5": "407eac48421ed565",
     "f823b9720e53e79e": "49731eeb5f62269f",
     "03251526db458669": "c175a97d7c3c3c4d",
-    "c118bd5acbe2ca88": "aec873cd5d3a977d"
+    "c118bd5acbe2ca88": "aec873cd5d3a977d",
+    "469b1f37739f73d6": "a1c46f42481f1f7d",
+    "ab5816cc2c83d701": "17edcb6c3b4f84ce",
+    "2c139621d5eca701": "d482354c19639f98"
   },
   "by_bank": {
-    "Atlas": 48,
+    "Atlas": 53,
     "BNF": 142,
     "Bancop": 68,
     "Basa": 91,
     "Continental": 973,
     "Coop. Universitaria": 72,
     "Familiar": 420,
-    "GNB": 512,
+    "GNB": 583,
     "Interfisa": 218,
-    "Itaú": 700,
+    "Itaú": 705,
     "Solar": 54,
-    "Sudameris": 372,
+    "Sudameris": 373,
     "ueno bank": 696
   },
   "issue_counts": {
-    "validity_unconfirmed": 41,
-    "limits_unconfirmed": 447,
+    "source_verification_pending": 368,
+    "limits_unconfirmed": 468,
+    "validity_unconfirmed": 43,
     "multiple_purchase_limits": 340,
     "source_amount_conflict": 20,
-    "multiple_refund_limits": 195,
-    "source_verification_pending": 366
+    "multiple_refund_limits": 195
   },
   "review_queue": [
     {
-      "id": "fa8dfe552e764c6b",
+      "id": "25f845fe4c66e68e",
       "bank": "Atlas",
-      "merchant": "Sueñolar",
+      "merchant": "Miércoles Plus",
       "issues": [
-        "validity_unconfirmed"
+        "source_verification_pending"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
@@ -1678,6 +1679,15 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
+      "id": "dc7c7e4414f2b06f",
+      "bank": "Atlas",
+      "merchant": "Nueva Americana",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
       "id": "5f25d91d35d7793d",
       "bank": "Atlas",
       "merchant": "delSol",
@@ -1705,38 +1715,56 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
+      "id": "9b6b28345faca6a0",
+      "bank": "Atlas",
+      "merchant": "Santa Catalina Ferretería",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "d0c9936a9d8199fc",
+      "bank": "Atlas",
+      "merchant": "Cortefiel",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "fe634cdcde77de91",
+      "bank": "Atlas",
+      "merchant": "Jack & Jones",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "5fc8df91c88c8650",
+      "bank": "Atlas",
+      "merchant": "Mango",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "1fbf2d0a7cd30f80",
+      "bank": "Atlas",
+      "merchant": "Springfield",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
       "id": "452dc4accc34f4fc",
       "bank": "Atlas",
       "merchant": "Delimarket",
       "issues": [
         "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "7cba95e03bdc2337",
-      "bank": "Atlas",
-      "merchant": "Supermercados",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web//Supermercados%20Noviembre.jpg"
-    },
-    {
-      "id": "e6d757945ddcfcec",
-      "bank": "Atlas",
-      "merchant": "Supermercados",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web//Supermercados%20Noviembre.jpg"
-    },
-    {
-      "id": "9353ffbbbf6d4593",
-      "bank": "Atlas",
-      "merchant": "Feria Smart Personal",
-      "issues": [
-        "validity_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
@@ -4368,6 +4396,60 @@
       "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/73"
     },
     {
+      "id": "db21339623f13442",
+      "bank": "GNB",
+      "merchant": "360 Sneaker Store",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/181"
+    },
+    {
+      "id": "a9ad31f46be0469a",
+      "bank": "GNB",
+      "merchant": "360 Sneaker Store",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/181"
+    },
+    {
+      "id": "4e61889593c6d50a",
+      "bank": "GNB",
+      "merchant": "360 Sneaker Store",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/181"
+    },
+    {
+      "id": "0705a8b67ebdef3f",
+      "bank": "GNB",
+      "merchant": "Adidas",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/423"
+    },
+    {
+      "id": "d06508609fa181f1",
+      "bank": "GNB",
+      "merchant": "Adidas",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/423"
+    },
+    {
+      "id": "289d3769db091ef1",
+      "bank": "GNB",
+      "merchant": "Adidas",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/423"
+    },
+    {
       "id": "48c476ce1f785700",
       "bank": "GNB",
       "merchant": "Delimarket",
@@ -4375,6 +4457,141 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/414"
+    },
+    {
+      "id": "151ed079a7e986f6",
+      "bank": "GNB",
+      "merchant": "Grupo Kemsa",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/228"
+    },
+    {
+      "id": "a9aae6331640e591",
+      "bank": "GNB",
+      "merchant": "Grupo Kemsa",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/228"
+    },
+    {
+      "id": "b5b46186bb0ef0fd",
+      "bank": "GNB",
+      "merchant": "Grupo Kemsa",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/228"
+    },
+    {
+      "id": "c7f54db587f01521",
+      "bank": "GNB",
+      "merchant": "Meta Sports",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/183"
+    },
+    {
+      "id": "cd32ec1abdfb73b6",
+      "bank": "GNB",
+      "merchant": "Meta Sports",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/183"
+    },
+    {
+      "id": "532d805597d13005",
+      "bank": "GNB",
+      "merchant": "Meta Sports",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/183"
+    },
+    {
+      "id": "4979885daa52290e",
+      "bank": "GNB",
+      "merchant": "New Balance",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/34"
+    },
+    {
+      "id": "2733046bf8046f57",
+      "bank": "GNB",
+      "merchant": "New Balance",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/34"
+    },
+    {
+      "id": "56c314ad8e9b5534",
+      "bank": "GNB",
+      "merchant": "New Balance",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/34"
+    },
+    {
+      "id": "c685ca01d2262a95",
+      "bank": "GNB",
+      "merchant": "Nike - Rookie - Academy - Rise",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/180"
+    },
+    {
+      "id": "f7596f6c312a3aba",
+      "bank": "GNB",
+      "merchant": "Nike - Rookie - Academy - Rise",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/180"
+    },
+    {
+      "id": "5a86a5d08ea5bcad",
+      "bank": "GNB",
+      "merchant": "Nike - Rookie - Academy - Rise",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/180"
+    },
+    {
+      "id": "1dedc55fb492f7ba",
+      "bank": "GNB",
+      "merchant": "Vans",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/279"
+    },
+    {
+      "id": "c677ae6afb873eb9",
+      "bank": "GNB",
+      "merchant": "Vans",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/279"
+    },
+    {
+      "id": "bc4151a1a0eb3ef9",
+      "bank": "GNB",
+      "merchant": "Vans",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/279"
     },
     {
       "id": "b329e7281a313dd0",
@@ -4944,15 +5161,6 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16790&c=31515"
-    },
-    {
-      "id": "8336b65c3c5b0be5",
-      "bank": "Itaú",
-      "merchant": "La Cabrera",
-      "issues": [
-        "multiple_purchase_limits"
-      ],
-      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16921&c=1115"
     },
     {
       "id": "910b03e7aa96db46",
@@ -5757,6 +5965,15 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.sudameris.com.py/beneficios/destacado/494/detalle"
+    },
+    {
+      "id": "ea7d71289d553aef",
+      "bank": "Sudameris",
+      "merchant": "Amano",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/amano"
     },
     {
       "id": "a050f1da10db88d2",
@@ -9514,6 +9731,15 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.ueno.com.py/wp-content/uploads/2026/10/Beneficio-de-Reintegro-BLACK-VIAJES-_-NOV-2026v1.pdf"
+    },
+    {
+      "id": "8336b65c3c5b0be5",
+      "bank": "Itaú",
+      "merchant": "La Cabrera",
+      "issues": [
+        "multiple_purchase_limits"
+      ],
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16921&c=1115"
     },
     {
       "id": "e8d3832f9836c9ed",

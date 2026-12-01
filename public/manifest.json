@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T20:59:26.479284+00:00",
-  "promotion_count": 4366,
+  "generated_at": "2026-12-01T22:20:34.504113+00:00",
+  "promotion_count": 4448,
   "banks": [
     "Atlas",
     "BNF",
@@ -64,6 +64,7 @@
     "Estética",
     "Eventos",
     "Exclusivo tienda Online",
+    "FERIA ASUNCION",
     "Farmacias",
     "Farmacias y Perfumerías",
     "Fast Food",
@@ -150,20 +151,20 @@
     "Últimos días"
   ],
   "source_files": [
-    "outputs/gnb_beneficios_por_categoria.csv",
-    "outputs/familiar_beneficios_por_categoria.csv",
-    "outputs/sudameris_beneficios_por_categoria.csv",
-    "outputs/itau_beneficios_por_categoria.csv",
-    "outputs/bnf_beneficios_por_categoria.csv",
-    "outputs/continental_beneficios_por_categoria.csv",
-    "outputs/atlas_beneficios_por_categoria.csv",
-    "outputs/universitaria_beneficios_por_categoria.csv",
-    "outputs/ueno_beneficios_por_categoria.csv",
-    "outputs/basa_beneficios_por_categoria.csv",
-    "outputs/interfisa_beneficios_por_categoria.csv",
-    "outputs/bancop_beneficios_por_categoria.csv",
-    "outputs/solar_beneficios_por_categoria.csv",
-    "outputs/zeta_beneficios_por_categoria.csv"
+    "outputs\\gnb_beneficios_por_categoria.csv",
+    "outputs\\familiar_beneficios_por_categoria.csv",
+    "outputs\\sudameris_beneficios_por_categoria.csv",
+    "outputs\\itau_beneficios_por_categoria.csv",
+    "outputs\\bnf_beneficios_por_categoria.csv",
+    "outputs\\continental_beneficios_por_categoria.csv",
+    "outputs\\atlas_beneficios_por_categoria.csv",
+    "outputs\\universitaria_beneficios_por_categoria.csv",
+    "outputs\\ueno_beneficios_por_categoria.csv",
+    "outputs\\basa_beneficios_por_categoria.csv",
+    "outputs\\interfisa_beneficios_por_categoria.csv",
+    "outputs\\bancop_beneficios_por_categoria.csv",
+    "outputs\\solar_beneficios_por_categoria.csv",
+    "outputs\\zeta_beneficios_por_categoria.csv"
   ],
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
@@ -1621,7 +1622,6 @@
     "91ff86aa4fa2ea63": "e10d7fd58bf5545a",
     "a4ee16bfc74630e8": "ad6c6e535e4724be",
     "5e4f8a72bd828b50": "e8d3832f9836c9ed",
-    "e45d6706ec738e16": "0177aeb41dcdd7b1",
     "d399a9da48c46774": "a3b7e21af78fa2f0",
     "a33a3cd0b3c23c22": "326cedcb85cf1d2d",
     "e6ccf24a771ca317": "53d9aa873e810d9a",
@@ -1687,7 +1687,6 @@
     "aca9161434d882b8": "6e12ed372b796d4f",
     "103b4d89d60f6ee0": "5913617d8a830a7c",
     "3ec033c31312e8ae": "77144dd3c9a93489",
-    "d482354c19639f98": "2c139621d5eca701",
     "6b361360013e9390": "8d89ae969eb7721b",
     "b5d5c2bf0deba0dd": "b89d12700f21e3ff",
     "d09f3027e8c28c60": "1e56dc5b57d1a05c",
@@ -1759,7 +1758,10 @@
     "2affbf792030d5e5": "407eac48421ed565",
     "f823b9720e53e79e": "49731eeb5f62269f",
     "03251526db458669": "c175a97d7c3c3c4d",
-    "c118bd5acbe2ca88": "aec873cd5d3a977d"
+    "c118bd5acbe2ca88": "aec873cd5d3a977d",
+    "469b1f37739f73d6": "a1c46f42481f1f7d",
+    "ab5816cc2c83d701": "17edcb6c3b4f84ce",
+    "2c139621d5eca701": "d482354c19639f98"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {
@@ -4359,13 +4361,6 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios",
       "last_known_ends_on": null
     },
-    "dcc81d92434c7443": {
-      "reason": "not_in_current_sources",
-      "bank": "Atlas",
-      "merchant_name": "Biggie",
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
-      "last_known_ends_on": "2026-12-15"
-    },
     "d5af13b5ac1f8e0d": {
       "reason": "not_in_current_sources",
       "bank": "Continental",
@@ -4463,13 +4458,6 @@
       "merchant_name": "DG Market",
       "source_url": "https://www.bancoatlas.com.py/web/beneficios",
       "last_known_ends_on": null
-    },
-    "cb2d47ca1945e0e8": {
-      "reason": "not_in_current_sources",
-      "bank": "Atlas",
-      "merchant_name": "Gran Vía",
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
-      "last_known_ends_on": "2026-12-16"
     },
     "9cba3dba9d9345de": {
       "reason": "not_in_current_sources",
@@ -4715,6 +4703,76 @@
       "merchant_name": "CASA GRUTTER",
       "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=17033&c=32034",
       "last_known_ends_on": "2026-12-01"
+    },
+    "fa8dfe552e764c6b": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Sueñolar",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "0177aeb41dcdd7b1": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Biggie Farma",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": "2026-12-28"
+    },
+    "7cba95e03bdc2337": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Supermercados",
+      "source_url": "https://www.bancoatlas.com.py/web//Supermercados%20Noviembre.jpg",
+      "last_known_ends_on": null
+    },
+    "e6d757945ddcfcec": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Supermercados",
+      "source_url": "https://www.bancoatlas.com.py/web//Supermercados%20Noviembre.jpg",
+      "last_known_ends_on": null
+    },
+    "9353ffbbbf6d4593": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Feria Smart Personal",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "51834fb22cb4f043": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Día GNB Areté y Festa",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/42",
+      "last_known_ends_on": "2026-12-23"
+    },
+    "0b992350d1dbf5fe": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "La Nutry Healthy Food",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/172",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "ab46b863f1bac59c": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "La Nutry Healthy Food",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/172",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "4001ad03b8b6fa42": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "Almacen De Pizzas",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13554&c=30022",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "c7f84838f15c29b8": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "Gonzalez Gimenez",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16795&c=1028",
+      "last_known_ends_on": "2026-12-13"
     }
   },
   "schema_version": 2

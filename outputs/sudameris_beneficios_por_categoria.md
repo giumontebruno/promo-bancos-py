@@ -1,6 +1,6 @@
 # Sudameris - beneficios por categoria
 
-Total de promociones: 368
+Total de promociones: 369
 
 ## Clubes
 
@@ -115,6 +115,7 @@ Total de promociones: 368
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
 | 6 CUOTAS SIN INTERÉS - COMPRAS EN EL EXTERIOR | 6 cuotas sin interés | Todos los días | • Todos los días hasta el 31 de diciembre del 2026. |
+| Amano | 20%; 25%; Hasta 12 cuotas sin interés | Todos los miércoles | • Desde el 01 hasta el 31 de diciembre 2026. |
 | Aniversario Plaza Nova | Hasta 10 cuotas sin interés | No especificado | • Jueves 29 de octubre de 2026. |
 | BLACK SHOPPING WEEKEND – NOVIEMBRE 2026 | Hasta 10 cuotas sin interés | No especificado | • Del 27 al 29 de noviembre de 2026. |
 | Impacto home | 20%; 25%; Hasta 15 cuotas sin intereses | No especificado | • Desde el 16 hasta el 30 de noviembre de 2026 |
