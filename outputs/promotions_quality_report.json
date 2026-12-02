@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-01T22:20:34.504113+00:00",
-  "input_count": 3374,
+  "generated_at": "2026-12-02T04:26:20.893450+00:00",
+  "input_count": 3370,
   "promotion_count": 4448,
-  "duplicates_removed": -1074,
+  "duplicates_removed": -1078,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -4752,16 +4752,6 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20FARMA%20SHOP%20DIOR1.pdf"
-    },
-    {
-      "id": "77808f64014d4dd5",
-      "bank": "Interfisa",
-      "merchant": "FARMACIAS ENERGY",
-      "issues": [
-        "source_verification_pending",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PROMOCIONES/byc-farmacias-energy1-1.pdf"
     },
     {
       "id": "2ea139c377c31044",
@@ -9731,6 +9721,16 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.ueno.com.py/wp-content/uploads/2026/10/Beneficio-de-Reintegro-BLACK-VIAJES-_-NOV-2026v1.pdf"
+    },
+    {
+      "id": "77808f64014d4dd5",
+      "bank": "Interfisa",
+      "merchant": "FARMACIAS ENERGY",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PROMOCIONES/byc-farmacias-energy1-1.pdf"
     },
     {
       "id": "8336b65c3c5b0be5",

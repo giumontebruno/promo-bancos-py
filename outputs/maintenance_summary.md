@@ -1,10 +1,10 @@
 ## Payback daily maintenance
 
-Catalog: 2026-12-01T22:20:34.504113+00:00 · 4448 records
+Catalog: 2026-12-02T04:26:20.893450+00:00 · 4448 records
 Data commit: allowed (partial coverage may remain)
 Health: attention required
 
-Records added: 95; modified: 636; removed: 13. Removed does not necessarily mean expired.
+Records added: 0; modified: 687; removed: 0. Removed does not necessarily mean expired.
 
 - WARNING: GNB: no complete successful retrieval within 36 hours.
 - WARNING: GNB: partial; coverage is not complete.
