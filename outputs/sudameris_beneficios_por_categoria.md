@@ -1,6 +1,6 @@
 # Sudameris - beneficios por categoria
 
-Total de promociones: 369
+Total de promociones: 371
 
 ## Clubes
 
@@ -122,6 +122,7 @@ Total de promociones: 369
 | Kube | 20%; 25%; Hasta 15 cuotas sin intereses | No especificado | • Desde el 19 al 25 de noviembre 2026. |
 | Napy | 20%; 25%; Hasta 12 cuotas sin intereses | No especificado | • Jueves 5 de noviembre 2026. |
 | Nissei | 10%; 70%; Hasta 18 cuotas sin interés | No especificado | • Viernes 27 de noviembre del 2026. |
+| SABELA | 30%; Hasta 12 cuotas sin interés | No especificado | • Desde el 4 hasta el 6 de diciembre 2026. |
 | SASPY EXPRESS | 15%; 20%; Hasta 10 cuotas sin interés; 6 CUOTAS SIN INTERÉS | Todos los días | Desde el 01 de octubre hasta el 31 de diciembre 2026. |
 | SAX – Fashion sale | 5%; 70%; Hasta 12 cuotas sin intereses | No especificado | • Desde el 19 hasta el 22 de noviembre de 2026. |
 | Trovari | 20%; Hasta 10 cuotas sin interés | Viernes a domingo | • Desde el 06 al 29 de noviembre 2026 |
@@ -160,6 +161,7 @@ Total de promociones: 369
 | Late Night – Distrito Perseverancia | Hasta 12 cuotas sin interés | No especificado | •Jueves 29 de octubre 2026. |
 | McLaren Mastercard Formula 1®Team | Sudameris te acerca la emoción del simulador oficial del McLaren Mastercard Formula 1® Team por primera vez en Paraguay. 📍 Distrito Perseverancia 🗓️ Del 21 de septiembre hasta el 1 | No especificado | No especificado |
 | PROMOCIÓN MCLAREN MASTERCARD F1 TEAM | Participación en sorteos de merchandising McLaren Mastercard | Todos los días | Desde 2026-04-10 hasta 2026-11-06 |
+| SKECHERS – DISTRITO PERSEVERANCIA | 30%; Hasta 12 cuotas sin interés | No especificado | • Del 2 al 3 de diciembre de 2026 |
 
 ## Farmacias
 

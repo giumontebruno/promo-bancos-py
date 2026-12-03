@@ -2,10 +2,12 @@
 
 Extraidas desde https://www.sudameris.com.py/personas/beneficios
 
-Total: 56
+Total: 59
 
 | Banco | Comercio/Promocion | Vigencia | Beneficios | URL |
 |---|---|---|---|---|
+| Sudameris | SABELA | • Desde el 4 hasta el 6 de diciembre 2026. | • 30% de descuento en caja pagando con tarjetas de crédito de Sudameris. • Hasta 12 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/sabela |
+| Sudameris | SKECHERS – DISTRITO PERSEVERANCIA | • Del 2 al 3 de diciembre de 2026 | • 30% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. • Hasta 12 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/skechers-distrito-perseverancia |
 | Sudameris | Amano | • Desde el 01 hasta el 31 de diciembre 2026. | • Todos los miércoles. • 20% de reintegro directo pagando con tarjetas de crédito de Sudameris. • 25% de reintegro directo pagando con tarjetas de crédito MasterCard Black y Visa Infinite de Sudameris. • Hasta 12 cuotas  | https://www.sudameris.com.py/personas/beneficios/amano |
 | Sudameris | LUISITO | • Desde el 01 de diciembre 2026 hasta el 31 de mayo 2027. | • Todos los martes. • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. | https://www.sudameris.com.py/beneficios/destacado/875/detalle |
 | Sudameris | Lincoln | • Desde el 01 de diciembre hasta el 31 de diciembre de 2026. | Todos los días • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. • Hasta 12 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/lincoln |
@@ -35,6 +37,7 @@ Total: 56
 | Sudameris | SASPY EXPRESS | Desde el 01 de octubre hasta el 31 de diciembre 2026. | • 15% de reintegro directo pagando con tarjetas de crédito de Sudameris. • 20% de reintegro directo pagando con tarjetas de crédito MasterCard Black y Visa Infinite de Sudameris. • Hasta 10 cuotas sin interés. COMPRAS EN | https://www.sudameris.com.py/beneficios/destacado/928/detalle |
 | Sudameris | COLEGIO SAN ANDRÉS | • Desde el 07 de setiembre hasta el 31 de diciembre 2026. | • Hasta 15 cuotas sin interés. | https://www.sudameris.com.py/beneficios/destacado/916/detalle |
 | Sudameris | KESSEL | • Desde el 4 de noviembre 2026 hasta el 31 de diciembre 2027. | • Miércoles a sábado. • Desde el 4 de noviembre 2026 hasta el 31 de diciembre 2027. BENEFICIOS • 20% de reintegro directo con tarjetas de crédito de Sudameris. • 25% de reintegro directo con tarjetas de crédito MasterCar | https://www.sudameris.com.py/personas/beneficios/kessel |
+| Sudameris | Club Sajonia | • Desde el 01 de octubre 2026 hasta el 31 de julio de 2028. | • Todos los días. • 20% de reintegro en el extracto de tarjeta de crédito en los restaurantes del Club Deportivo de Puerto Sajonia (CDPS): | https://www.sudameris.com.py/personas/beneficios/club-sajonia |
 | Sudameris | FRIGOMAS | • Desde el 07 de agosto al 25 de diciembre 2026. | • Viernes. • 25% de reintegro directo pagando con tarjetas de crédito de Sudameris. | https://www.sudameris.com.py/beneficios/destacado/846/detalle |
 | Sudameris | CLUB SOCIAL ÁREA 4 - CIUDAD DEL ESTE | • Desde el 11 de febrero hasta el 31 de diciembre 2026.. | • 10% de reintegro en el extracto y exclusivamente a compras realizadas con Tarjetas de Crédito MasterCard y Visa, para pagos vía débito automático de las cuotas sociales del club. Tope de compra mensual: Gs. 300.000 por | https://www.sudameris.com.py/beneficios/destacado/826/detalle |
 | Sudameris | SUDAMERIS GO- CUOTAS | • Del 12 de febrero del 2026 al 31 de diciembre del 2026. | • Hasta 18 cuotas sin intereses. | https://www.sudameris.com.py/beneficios/destacado/820/detalle |
