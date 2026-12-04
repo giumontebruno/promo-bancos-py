@@ -1,10 +1,10 @@
 ## Payback daily maintenance
 
-Catalog: 2026-12-03T09:05:16.087858+00:00 · 4454 records
+Catalog: 2026-12-04T15:57:43.749358+00:00 · 4504 records
 Data commit: allowed (partial coverage may remain)
 Health: attention required
 
-Records added: 7; modified: 707; removed: 1. Removed does not necessarily mean expired.
+Records added: 53; modified: 743; removed: 3. Removed does not necessarily mean expired.
 
 - WARNING: GNB: no complete successful retrieval within 36 hours.
 - WARNING: GNB: partial; coverage is not complete.
@@ -18,13 +18,17 @@ Records added: 7; modified: 707; removed: 1. Removed does not necessarily mean e
 - WARNING: Itaú: no complete successful extraction within 72 hours.
 - WARNING: BNF: no complete successful retrieval within 36 hours.
 - WARNING: BNF: failed; coverage is not complete.
+- WARNING: BNF: no complete successful extraction within 72 hours.
 - WARNING: Continental: no complete successful retrieval within 36 hours.
 - WARNING: Continental: failed; coverage is not complete.
+- WARNING: Continental: no complete successful extraction within 72 hours.
 - WARNING: Atlas: partial; coverage is not complete.
+- WARNING: Atlas: no complete successful extraction within 72 hours.
 - WARNING: Coop. Universitaria: partial; coverage is not complete.
 - WARNING: Coop. Universitaria: no complete successful extraction within 72 hours.
 - WARNING: ueno bank: no complete successful retrieval within 36 hours.
 - WARNING: ueno bank: failed; coverage is not complete.
+- WARNING: ueno bank: no complete successful extraction within 72 hours.
 - WARNING: Basa: partial; coverage is not complete.
 - WARNING: Basa: no complete successful extraction within 72 hours.
 - WARNING: Interfisa: no complete successful retrieval within 36 hours.

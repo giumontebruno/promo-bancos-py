@@ -2,7 +2,7 @@
 
 Fuente: https://www.universitaria.coop/promociones
 
-Total de beneficios verificados: 65
+Total de beneficios verificados: 66
 
 ## Electrodomésticos
 
@@ -153,6 +153,7 @@ Total de beneficios verificados: 65
 | ÓPTICA B&E - CDE | 10% de descuento en armazones y cristales | Todos los días | Vigencia Desde 02 de octubre de 2019, con renovación automática | [PDF](https://www.universitaria.coop/assets_front/img/promos/1752158977.pdf) |
 | ÓPTICA CARRON | 20% de descuento en armazones con cristales o armazones de sol | Todos los días | Vigencia Desde el 21 de octubre de 2025 hasta el 21 de octubre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1761940310.pdf) |
 | ÓPTICA CARRON | 15% de descuento en cristales solamente | Todos los días | Vigencia Desde el 21 de octubre de 2025 hasta el 21 de octubre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1761940310.pdf) |
+| ÓPTICA LUCE | hasta 6 cuotas sin intereses | todos los días | Vigencia Desde el 24 de setiembre de 2026 hasta el 24 de septiembre de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1796300148.pdf) |
 | ÓPTICA VISIÓN | 20% de descuento en anteojos ópticos | Todos los Días | Vigencia Desde el 14 de abril de 2026 hasta el 14 de abril de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/1786456992.pdf) |
 | ÓPTICA VISIÓN | 15% de descuento en lentes de contacto | Todos los Días | Vigencia Desde el 14 de abril de 2026 hasta el 14 de abril de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/1786456992.pdf) |
 | ÓPTICA VISIÓN | 15% de descuento en monturas solares | Todos los Días | Vigencia Desde el 14 de abril de 2026 hasta el 14 de abril de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/1786456992.pdf) |

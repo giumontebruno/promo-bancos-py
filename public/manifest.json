@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T09:05:16.087858+00:00",
-  "promotion_count": 4454,
+  "generated_at": "2026-12-04T15:57:43.749358+00:00",
+  "promotion_count": 4504,
   "banks": [
     "Atlas",
     "BNF",
@@ -120,6 +120,7 @@
     "Salud",
     "Salud y Bienestar",
     "Salud y belleza",
+    "San Bernardino",
     "Santa Rita",
     "Seguros",
     "Servicios",
@@ -127,8 +128,8 @@
     "Shoppings",
     "Shoppings y Tiendas",
     "Sin categoría",
+    "Spa",
     "Spa y Peluquerías",
-    "Stock & Superseis",
     "Supermercados",
     "Teatro",
     "Tecnología",
@@ -1687,8 +1688,6 @@
     "aca9161434d882b8": "6e12ed372b796d4f",
     "103b4d89d60f6ee0": "5913617d8a830a7c",
     "3ec033c31312e8ae": "77144dd3c9a93489",
-    "6b361360013e9390": "8d89ae969eb7721b",
-    "b5d5c2bf0deba0dd": "b89d12700f21e3ff",
     "d09f3027e8c28c60": "1e56dc5b57d1a05c",
     "519f5ff5ed53e649": "9aa80d6db9719b86",
     "66a74c312f04cacf": "b097641804db9ccc",
@@ -1762,7 +1761,10 @@
     "469b1f37739f73d6": "a1c46f42481f1f7d",
     "ab5816cc2c83d701": "17edcb6c3b4f84ce",
     "2c139621d5eca701": "d482354c19639f98",
-    "3523a34dfd4b4a7c": "b94a9436e8f12299"
+    "3523a34dfd4b4a7c": "b94a9436e8f12299",
+    "8d89ae969eb7721b": "6b361360013e9390",
+    "b89d12700f21e3ff": "b5d5c2bf0deba0dd",
+    "4bb81430244d2318": "0b5e740d8fe8350d"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {
@@ -4369,13 +4371,6 @@
       "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1",
       "last_known_ends_on": "2026-12-31"
     },
-    "2cfb9cd8678d662c": {
-      "reason": "not_in_current_sources",
-      "bank": "Atlas",
-      "merchant_name": "BOX Mayorista",
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
-      "last_known_ends_on": null
-    },
     "2dd7979df8afbfac": {
       "reason": "not_in_current_sources",
       "bank": "Solar",
@@ -4452,13 +4447,6 @@
       "merchant_name": "CPH",
       "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/modificacion%20byc%20vencidas%20junio%20sin%20tarjetas/Basa_Alianzas_Bases-Y-Condiciones_Cph.pdf",
       "last_known_ends_on": "2026-12-31"
-    },
-    "b7c2cef1917f3a65": {
-      "reason": "not_in_current_sources",
-      "bank": "Atlas",
-      "merchant_name": "DG Market",
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
-      "last_known_ends_on": null
     },
     "9cba3dba9d9345de": {
       "reason": "not_in_current_sources",
@@ -4642,20 +4630,6 @@
       "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-cero-grado-1.pdf",
       "last_known_ends_on": "2026-12-31"
     },
-    "dd57615188aaaac1": {
-      "reason": "not_in_current_sources",
-      "bank": "Atlas",
-      "merchant_name": "Sfera",
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
-      "last_known_ends_on": null
-    },
-    "ae34df3ac1953550": {
-      "reason": "not_in_current_sources",
-      "bank": "Atlas",
-      "merchant_name": "Bodega Boutique",
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
-      "last_known_ends_on": null
-    },
     "adaa745fbb7f2288": {
       "reason": "not_in_current_sources",
       "bank": "Atlas",
@@ -4710,27 +4684,6 @@
       "bank": "Atlas",
       "merchant_name": "Sueñolar",
       "source_url": "https://www.bancoatlas.com.py/web/beneficios",
-      "last_known_ends_on": null
-    },
-    "0177aeb41dcdd7b1": {
-      "reason": "not_in_current_sources",
-      "bank": "Atlas",
-      "merchant_name": "Biggie Farma",
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
-      "last_known_ends_on": "2026-12-28"
-    },
-    "7cba95e03bdc2337": {
-      "reason": "not_in_current_sources",
-      "bank": "Atlas",
-      "merchant_name": "Supermercados",
-      "source_url": "https://www.bancoatlas.com.py/web//Supermercados%20Noviembre.jpg",
-      "last_known_ends_on": null
-    },
-    "e6d757945ddcfcec": {
-      "reason": "not_in_current_sources",
-      "bank": "Atlas",
-      "merchant_name": "Supermercados",
-      "source_url": "https://www.bancoatlas.com.py/web//Supermercados%20Noviembre.jpg",
       "last_known_ends_on": null
     },
     "9353ffbbbf6d4593": {

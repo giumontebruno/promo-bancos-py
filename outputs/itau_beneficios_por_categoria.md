@@ -2,7 +2,7 @@
 
 Fuente: https://www.itau.com.py/beneficios
 
-Total de beneficios: 457
+Total de beneficios: 442
 
 ## American Express
 
@@ -50,6 +50,7 @@ Total de beneficios: 457
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
 | Asismed | 12 Cuotas sin intereses; Hasta 12 cuotas sin intereses. | No especificado | 2025-04-04 hasta 2026-12-31 |
+| Koru Estetica & Spa | 10 Cuotas sin intereses 40 % Hasta; hasta 40% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2025-09-01 hasta 2027-01-09 |
 | ODONTOS | 12 Cuotas sin intereses; Tenes 12 cuotas sin intereses | No especificado | 2026-03-27 hasta 2026-12-31 |
 | Punto Farma | 6 Cuotas sin intereses 35 % Pago con QR; Hasta 35% QR de ahorro y hasta 6 cuotas sin intereses. | Todos los Martes; todos los martes | 2024-12-30 hasta 2026-12-31 |
 | Punto Farma | 20 % Pago con QR; 20% de ahorro + 5% VISA y hasta 6 cuotas sin intereses. | viernes a domingo | 2026-01-03 hasta 2026-12-31 |
@@ -98,6 +99,7 @@ Total de beneficios: 457
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
 | Gastronomía Centenario | 20 % Hasta; 20% de ahorro | Aplica lunes a viernes; Aplica jueves y viernes; Aplica lunes a sábados; lunes a viernes; Viernes a domingo; lunes a sábado | 2026-01-07 hasta 2026-12-31 |
+| Gastronomía Centenario | 20 %; Tenes 20% de reintegro | aplica lunes a sabados; aplica domingo; viernes a domingo; lunes a sabado | 2025-03-25 hasta 2026-12-31 |
 | Juan Valdez | 20 %; 20% ahorro. | Aplica jueves y viernes | 2026-01-01 hasta 2026-12-31 |
 | Talleyrand | 20 %; Tenés 20% de reintegro | lunes a sábado | 2026-10-12 hasta 2026-12-31 |
 
@@ -266,7 +268,9 @@ Total de beneficios: 457
 | Maquicenter | 10 Cuotas sin intereses; hasta 10 cuotas sin intereses. | No especificado | 2022-12-05 hasta 2026-12-31 |
 | Olier | 10 Cuotas sin intereses; hasta 10 cuotas sin intereses. | No especificado | 2025-05-11 hasta 2026-12-31 |
 | Petersen | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses. | No especificado | 2026-03-09 hasta 2026-12-31 |
+| Quality Home | 25 % Hasta 10 Cuotas sin intereses; Tenes 25% de ahorro pagando con VISA INFINITE y AMEX PLATINUM y hasta 10 cuotas sin intereses | No especificado | 2025-06-13 hasta 2026-12-11 |
 | Saccaro | 10 Cuotas sin intereses 30 %; Tenes 30% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2025-06-09 hasta 2026-12-31 |
+| Sueñolar | 18 Cuotas sin intereses 55 % Hasta; Tenes hasta 55% de ahorro y hasta 18 cuotas sin intereses. | No especificado | 2025-06-09 hasta 2026-12-31 |
 | Tecnocentro | 10 Cuotas sin intereses 35 % Hasta; Tenes hasta 35% de descuento y hasta 10 cuotas sin intereses | No especificado | 2026-01-08 hasta 2026-12-31 |
 
 ## Indumentaria
@@ -327,6 +331,7 @@ Total de beneficios: 457
 | Plaza Hogar | 20 % 10 Cuotas sin intereses; 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2026-01-28 hasta 2026-12-30 |
 | Pulsak | 20 % 6 Cuotas sin intereses; Tenes 20% de ahorro y hasta 6 cuotas sin intereses. | No especificado | 2026-04-16 hasta 2026-12-17 |
 | Puma | 20 Pago con Amex 6 Cuotas sin intereses; Tenes 20% de ahorro y hasta 6 cuotas sin intereses. | Aplica los viernes | 2026-01-01 hasta 2026-12-31 |
+| Quattro D | 20 %; 20% de reintegro. | Aplica sábado y domingo | 2025-05-28 hasta 2026-12-31 |
 | Quineo Warehouse | 20 % 10 Cuotas sin intereses; Tenes 20% de ahorro y hasta 10 cuotas sin intereses. Aplica los viernes. | Aplica los viernes | 2025-10-04 hasta 2026-12-31 |
 | Rajomar | 6 Cuotas sin intereses 20 %; 20% de reintegro y hasta 6 cuotas sin intereses. | Aplica los MIERCOLES, JUEVES Y VIERNES | 2025-08-14 hasta 2026-12-31 |
 | Rubens | 6 Cuotas sin intereses 20 %; 20% de reintegro y hasta 6 cuotas sin intereses. | Aplica los MIERCOLES, JUEVES Y VIERNES | 2025-08-14 hasta 2026-12-31 |
@@ -387,6 +392,7 @@ Total de beneficios: 457
 | Mostaza | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
 | PEDERZANI | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
 | Pizza Hut | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
+| Quattro D | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
 | Shangri La | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
 | Starbucks | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
 | Sushi Pop | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
@@ -415,6 +421,17 @@ Total de beneficios: 457
 |---|---|---|---|
 | Sallustro Sport | 25 % 6 Cuotas sin intereses; Tenés 25% reintegro + 6 cuotas sin intereses | No especificado | 2023-12-22 hasta 2026-12-20 |
 
+## San Bernardino
+
+| Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
+|---|---|---|---|
+| Haagen Dazs | 25 % Hasta; Tenés 20% de reintegro + 5% pagando con PERSONAL BANK | No especificado | 2024-01-02 hasta 2027-02-28 |
+| Javorai | 25 % Hasta; Tenes 20% de reintegro + 5% pagando con tus tarjetas VISA INFINITE y AMEX PLATINUM. | No especificado | 2026-01-09 hasta 2027-02-28 |
+| La Carossa | 25 % Hasta; Tenes 20% de reintegro + 5% PERSONAL BANK. | miércoles a domingo | 2025-12-05 hasta 2027-02-28 |
+| Mostaza | 20 %; Tenés 20% de reintegro | No especificado | 2022-06-27 hasta 2027-02-28 |
+| O Gaucho | 20 %; Tenés 20% de reintegro | martes a viernes | 2024-12-02 hasta 2027-01-26 |
+| Pura Pinta | 25 % Hasta; Tenés 20% de reintegro + 5% pagando con PERSONAL BANK. | No especificado | 2024-10-25 hasta 2027-02-14 |
+
 ## Santa Rita
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
@@ -432,12 +449,33 @@ Total de beneficios: 457
 | Supermercado Primavera | 6 Cuotas sin intereses 20 % Hasta; Tenes 15% de reintegro + 5% pagando con PERSONAL BANK y hasta 6 cuotas sin intereses | Aplica los jueves | 2026-01-15 hasta 2026-12-31 |
 | ZIMMER | 20 % 6 Cuotas sin intereses; Tenes 20% de reintegro y hasta 6 cuotas sin intereses | lunes a miércoles | 2018-03-01 hasta 2026-12-31 |
 
-## Stock & Superseis
+## Shell
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
-| Stock | 15 %; 15% de ahorro. | todos los sábados | 2025-09-06 hasta 2026-12-31 |
-| SuperSeis | 15 %; 15% de ahorro. | todos los sábados | 2025-09-06 hasta 2026-12-31 |
+| Shell | 25 %; 25% de reintegro con tu tarjeta de Crédito | No especificado | 2026-04-30 hasta 2026-12-04 |
+
+## Spa
+
+| Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
+|---|---|---|---|
+| Bio Laser | 10 Cuotas sin intereses 20 %; Tenes 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2023-05-10 hasta 2027-01-09 |
+| Centro Legrand | 10 Cuotas sin intereses 25 %; 25% de ahorro y hasta 10 cuotas sin intereses | No especificado | 2025-12-01 hasta 2027-01-09 |
+| Clinica Renuva | 50 % Hasta 10 Cuotas sin intereses; hasta 50% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2025-12-01 hasta 2027-01-09 |
+| Depidermo | 50 % Hasta 10 Cuotas sin intereses; hasta 50% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2025-12-01 hasta 2027-01-09 |
+| Depyless | 10 Cuotas sin intereses 20 %; Tenes 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2023-05-10 hasta 2027-01-09 |
+| Dior Skin Treatments | 10 Cuotas sin intereses 20 %; Tenes 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2023-05-10 hasta 2027-01-09 |
+| D´Angelo | 10 Cuotas sin intereses 20 %; Tenes 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2023-05-10 hasta 2027-01-09 |
+| HALO CLUB | 10 Cuotas sin intereses 20 %; Tenes 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2023-05-10 hasta 2027-01-09 |
+| Hygge | 10 Cuotas sin intereses 20 %; Tenes 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2023-05-10 hasta 2027-01-09 |
+| Moksha | 10 Cuotas sin intereses 20 %; Tenes 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2023-05-10 hasta 2027-01-09 |
+| My Life S.A | 10 Cuotas sin intereses 15 %; hasta 15% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2025-12-01 hasta 2027-01-09 |
+| Nilza Rinaldi | 10 Cuotas sin intereses 20 %; Tenes 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2023-05-10 hasta 2027-01-09 |
+| Rossie | 10 Cuotas sin intereses 20 %; Tenes 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2023-05-10 hasta 2027-01-09 |
+| Royal Beauty | 10 Cuotas sin intereses 30 %; Tenes 30% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2025-12-01 hasta 2027-01-09 |
+| Tippy Toe | 10 Cuotas sin intereses 20 %; Tenes 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2023-05-10 hasta 2027-01-09 |
+| Velours | 50 % Hasta 10 Cuotas sin intereses; hasta 50% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2025-12-01 hasta 2027-01-09 |
+| Vida Estetica | 10 Cuotas sin intereses 20 %; Tenes 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2023-05-10 hasta 2027-01-09 |
 
 ## Supermercados
 
@@ -448,7 +486,9 @@ Total de beneficios: 457
 | Delimarket | 20% de reintegro. | sábados | Desde 2026-03-07 hasta 2026-12-31 |
 | Delimarket | 20% de reintegro. | sábados | Desde 2026-03-07 hasta 2026-12-31 |
 | Salones Chortitzer | 20 % Hasta; Tenes 15% de reintegro + 5% reintegro con PERSONAL BANK | No especificado | 2026-11-19 hasta 2026-12-29 |
+| Stock | 15 %; 15% de ahorro. | todos los sábados | 2025-09-06 hasta 2026-12-31 |
 | Super Real | 15 %; 15% de ahorro. | Aplica los LUNES | 2025-10-06 hasta 2026-12-31 |
+| SuperSeis | 15 %; 15% de ahorro. | todos los sábados | 2025-09-06 hasta 2026-12-31 |
 
 ## Teatro
 
@@ -461,6 +501,7 @@ Total de beneficios: 457
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
 | Claro | 12 Cuotas sin intereses; Tenes hasta 12 cuotas sin intereses. | No especificado | 2025-07-07 hasta 2026-12-31 |
+| Compumarket | 25 % 18 Cuotas sin intereses; Tenés hasta 12 cuotas sin intereses. | No especificado | 2026-11-09 hasta 2026-12-12 |
 | Hp Store | 25 % 10 Cuotas sin intereses; Tenes hasta 25% de descuento y hasta 10 cuotas sin intereses. | No especificado | 2025-01-02 hasta 2026-12-31 |
 | Personal | 12 Cuotas sin intereses; hasta 12 cuotas sin intereses. | No especificado | 2024-04-05 hasta 2026-12-31 |
 | Tigo | 12 Cuotas sin intereses; Hasta 12 cuotas sin intereses. | No especificado | 2026-01-07 hasta 2026-12-31 |
@@ -585,54 +626,8 @@ Total de beneficios: 457
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
-| Aeropostale | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Aldo | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Aldo | 6 Cuotas sin intereses 20 % Hasta; 15% de ahorro mas 5% adicional pagando con Google Pay y Gpay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-08 hasta 2026-12-03 |
-| American Look | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Armele | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
 | Biggie | 20 %; 20% de ahorro. | No especificado | 2025-08-01 hasta 2026-12-04 |
 | Biggie | 15 %; 15% de ahorro. | No especificado | 2025-01-31 hasta 2026-12-04 |
-| Brooksfield | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
 | CROSS COUNTRY 2026 | 10 % 6 Cuotas sin intereses; Tenes 10% de ahorro y hasta 6 cuotas sin intereses. | No especificado | 2026-11-18 hasta 2026-12-06 |
-| Casa Maria | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Cat | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Champs Elysees | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Crocs | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Denoir | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Eneache | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Entre Hilos | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| EurekaKids | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Fuschia | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Gap | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Gap | 6 Cuotas sin intereses 20 % Hasta; 15% de ahorro mas 5% adicional pagando con Google Pay y Gpay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-08 hasta 2026-12-03 |
-| Hering | 6 Cuotas sin intereses 20 % Hasta; 15% de ahorro mas 5% adicional pagando con Google Pay y Gpay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-08 hasta 2026-12-03 |
-| Hope | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Indio Termos | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Maestro | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Match | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Moss | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| New Balance | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Nice | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Odette | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Optica Carron | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Optica Vision | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Outdoors | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| PRUNE | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Pandora | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Parfois | 6 Cuotas sin intereses 20 % Hasta; 15% de ahorro mas 5% adicional pagando con Google Pay y Gpay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-08 hasta 2026-12-03 |
-| Patrol | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Pilar | 6 Cuotas sin intereses 20 % Hasta; 15% de ahorro mas 5% adicional pagando con Google Pay y Gpay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-08 hasta 2026-12-03 |
-| Pipol Watch | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Puma | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Quineo Warehouse | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
 | Shopping Multiplaza | 6 Cuotas sin intereses; Tenés hasta 6 cuotas sin intereses. | No especificado | 2020-11-14 hasta 2026-12-06 |
-| Skechers | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Sport House | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| TL Sports & Outdoors | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| TL Sports & Outdoors | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Timberland | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Tippy Toe | 20 % 10 Cuotas sin intereses; 20% de ahorro y hasta 10 cuotas sin intereses. | Aplica los jueves | 2026-01-22 hasta 2026-12-03 |
-| Totto | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Under Armour | 6 Cuotas sin intereses 25 % Hasta; 20% de ahorro mas 5% adicional pagando con Google Pay y Apple Pay y hasta 6 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2026-12-03 |
-| Veronica Torres | 6 Cuotas sin intereses 15 % Hasta; 10% de ahorro mas 5% adicional pagando con QR, Google Pay y Gpay y hasta 6 cuotas sin intereses. | No especificado | 2025-08-07 hasta 2026-12-03 |
 

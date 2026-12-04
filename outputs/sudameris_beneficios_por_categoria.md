@@ -1,6 +1,6 @@
 # Sudameris - beneficios por categoria
 
-Total de promociones: 371
+Total de promociones: 373
 
 ## Clubes
 
@@ -209,7 +209,7 @@ Total de promociones: 371
 | CHEF’S KITCHEN | 25% de reintegro | Viernes y sábado | Desde 2026-08-28 hasta 2026-12-26 |
 | CLUB CONCEPCIÓN | 10%; 20%; hasta 12 cuotas sin intereses | Todos los días | Todos los días desde el 9 de setiembre al 31 de agosto del 2028 |
 | CLUB DEPORTIVO PUERTO SAJONIA (CDPS). | 10%; 20%; Hasta 36 cuotas sin interés; Tope de compra mensual Gs. 350.000; Tope de compra mensual Gs. 150.000; Tope mensual de compra Gs. 500.000; Gs. 350.000; Gs. 150.000; Gs. 500.000 | Todos los días | • Todos los días. • Desde el 01 de octubre 2026 hasta el 31 de julio de 2028. |
-| CLUB NAUTICO SAN BERNARDINO | 10%; 20%; Hasta 12 cuotas sin intereses | No especificado | • Desde el 01 de noviembre de 2026 hasta el 31 de diciembre de 2027 |
+| CLUB NAUTICO SAN BERNARDINO | 10%; 20%; Hasta 12 cuotas sin intereses | No especificado | • Desde el 01 de noviembre de 2026 hasta el 31 de diciembre de 2026 |
 | CLUB SOCIAL ÁREA 1 (CDE) | 10%; 20%; hasta 12 cuotas sin intereses; Tope de compra mensual: Gs. 440.000; Tope de compra mensual: Gs. 50.000; Tope de compra mensual: Gs. 300.000; Gs. 440.000; Gs. 50.000; Gs. 300.000 | Todos los días; todos los días | • Todos los días. • Hasta el 30 de junio de 2028. |
 | CONCEPTS LA CUADRITA | 20%; 25%; Hasta 10 cuotas sin intereses | Miércoles a viernes | • Desde el 04 de marzo hasta el 31 de diciembre 2026. |
 | Casa Lorenzo | 20% de reintegro directo | Martes a jueves | Desde 2026-10-10 hasta 2026-10-31 |
@@ -345,6 +345,7 @@ Total de promociones: 371
 | Javi Deportes | 20% de reintegro Hasta 10 cuotas sin interés | miércoles | Desde 2025-01-15 hasta 2027-02-24 |
 | Joyeria Dominguez | 20% de reintegro Hasta 12 cuotas sin interés | viernes y sábado | Desde 2026-03-06 hasta 2027-02-28 |
 | KESSEL | 20%; 25% | Miércoles a sábado | • Desde el 4 de noviembre 2026 hasta el 31 de diciembre 2027. |
+| KESSEL – San Bernardino | 20%; 25% | No especificado | • Desde el 05 al 08 de diciembre 2026. |
 | La Fabril Pizza | 20% de reintegro | viernes y sábado | Desde 2026-03-06 hasta 2027-02-28 |
 | La Guarania Gran Almacén | 25% de reintegro Hasta 12 cuotas sin interés | Último sábado de cada mes | Desde 2026-07-01 hasta 2026-12-31 |
 | Le Chic | 20% de reintegro + 5% elite Hasta 10 cuotas sin interés | Viernes y sábado | Desde 2026-03-06 hasta 2027-02-28 |
@@ -382,6 +383,7 @@ Total de promociones: 371
 | Paseo Repsur | 20% de reintegro Hasta 12 cuotas sin interés | Viernes y sábado | Desde 2026-03-06 hasta 2027-02-28 |
 | Patri Duar Moda Infantil | 20% de reintegro Hasta 10 cuotas sin interés | viernes y sábado | Desde 2026-03-06 hasta 2027-02-28 |
 | Patymel Make Up | 20% de reintegro + 5% elite Hasta 12 cuotas sin interés | miércoles y jueves | Desde 2026-03-04 hasta 2027-02-28 |
+| Petalo de Estrellas | 20% | No especificado | • Desde el 04 al 07 de diciembre 2026. |
 | Petits Moda Infantil | 20% de reintegro Hasta 10 cuotas sin interés | Viernes y sábado | Desde 2026-03-06 hasta 2027-02-28 |
 | Pharmac | 20% descuento en caja + 10% reintegro vía Hasta 12 cuotas sin interés. | El primer lunes de cada mes | Desde 2026-08-01 hasta 2026-12-31 |
 | Ping Pong | 20% de reintegro Hasta 12 cuotas sin interés | viernes y sábado | Desde 2026-03-06 hasta 2027-02-28 |

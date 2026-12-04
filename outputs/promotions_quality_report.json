@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T09:05:16.087858+00:00",
-  "input_count": 3353,
-  "promotion_count": 4454,
-  "duplicates_removed": -1101,
+  "generated_at": "2026-12-04T15:57:43.749358+00:00",
+  "input_count": 3339,
+  "promotion_count": 4504,
+  "duplicates_removed": -1165,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -1524,8 +1524,6 @@
     "aca9161434d882b8": "6e12ed372b796d4f",
     "103b4d89d60f6ee0": "5913617d8a830a7c",
     "3ec033c31312e8ae": "77144dd3c9a93489",
-    "6b361360013e9390": "8d89ae969eb7721b",
-    "b5d5c2bf0deba0dd": "b89d12700f21e3ff",
     "d09f3027e8c28c60": "1e56dc5b57d1a05c",
     "519f5ff5ed53e649": "9aa80d6db9719b86",
     "66a74c312f04cacf": "b097641804db9ccc",
@@ -1599,27 +1597,30 @@
     "469b1f37739f73d6": "a1c46f42481f1f7d",
     "ab5816cc2c83d701": "17edcb6c3b4f84ce",
     "2c139621d5eca701": "d482354c19639f98",
-    "3523a34dfd4b4a7c": "b94a9436e8f12299"
+    "3523a34dfd4b4a7c": "b94a9436e8f12299",
+    "8d89ae969eb7721b": "6b361360013e9390",
+    "b89d12700f21e3ff": "b5d5c2bf0deba0dd",
+    "4bb81430244d2318": "0b5e740d8fe8350d"
   },
   "by_bank": {
-    "Atlas": 53,
+    "Atlas": 68,
     "BNF": 142,
     "Bancop": 68,
     "Basa": 91,
     "Continental": 973,
-    "Coop. Universitaria": 72,
+    "Coop. Universitaria": 73,
     "Familiar": 420,
-    "GNB": 583,
+    "GNB": 584,
     "Interfisa": 218,
-    "Itaú": 709,
+    "Itaú": 740,
     "Solar": 54,
-    "Sudameris": 375,
+    "Sudameris": 377,
     "ueno bank": 696
   },
   "issue_counts": {
-    "source_verification_pending": 370,
-    "limits_unconfirmed": 468,
-    "validity_unconfirmed": 43,
+    "source_verification_pending": 372,
+    "limits_unconfirmed": 474,
+    "validity_unconfirmed": 57,
     "multiple_purchase_limits": 340,
     "source_amount_conflict": 20,
     "multiple_refund_limits": 195
@@ -1662,6 +1663,35 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
+      "id": "8f681222885b27df",
+      "bank": "Atlas",
+      "merchant": "Restaurantes Brasil y Uruguay",
+      "issues": [
+        "validity_unconfirmed",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "882e4a2851e246a3",
+      "bank": "Atlas",
+      "merchant": "Restaurantes Europa & EEUU",
+      "issues": [
+        "validity_unconfirmed",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "d8bbe54a019f5d69",
+      "bank": "Atlas",
+      "merchant": "Atlas Week delSol Shopping",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
       "id": "eac8290daab7da6e",
       "bank": "Atlas",
       "merchant": "Beneficios Spa y Peluquerías",
@@ -1671,10 +1701,40 @@
       "source_url": "https://www.bancoatlas.com.py/web/Spa%20y%20Peluqueria%20adheridas.png"
     },
     {
+      "id": "ae34df3ac1953550",
+      "bank": "Atlas",
+      "merchant": "Bodega Boutique",
+      "issues": [
+        "validity_unconfirmed",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "b7c2cef1917f3a65",
+      "bank": "Atlas",
+      "merchant": "DG Market",
+      "issues": [
+        "validity_unconfirmed",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
       "id": "c518393e58fbd72c",
       "bank": "Atlas",
       "merchant": "Impuestos al día",
       "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "5d2d29fb61706dde",
+      "bank": "Atlas",
+      "merchant": "Johnnie Walker delSol",
+      "issues": [
+        "validity_unconfirmed",
         "limits_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
@@ -1692,6 +1752,15 @@
       "id": "5f25d91d35d7793d",
       "bank": "Atlas",
       "merchant": "delSol",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "8a9e7af2dff9842e",
+      "bank": "Atlas",
+      "merchant": "Koala",
       "issues": [
         "validity_unconfirmed"
       ],
@@ -1734,6 +1803,15 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
+      "id": "0d3143b64f95a841",
+      "bank": "Atlas",
+      "merchant": "Días M Navidad",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web//Adheridos%20D%C3%ADas%20M.jpg"
+    },
+    {
       "id": "fe634cdcde77de91",
       "bank": "Atlas",
       "merchant": "Jack & Jones",
@@ -1752,9 +1830,45 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
+      "id": "05fd7e38d4cc6ac7",
+      "bank": "Atlas",
+      "merchant": "Pedro del Hierro",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "dd57615188aaaac1",
+      "bank": "Atlas",
+      "merchant": "Sfera",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
       "id": "1fbf2d0a7cd30f80",
       "bank": "Atlas",
       "merchant": "Springfield",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "af134f0de4d0e996",
+      "bank": "Atlas",
+      "merchant": "women'secret",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "2cfb9cd8678d662c",
+      "bank": "Atlas",
+      "merchant": "BOX Mayorista",
       "issues": [
         "validity_unconfirmed"
       ],
@@ -1768,6 +1882,24 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "7cba95e03bdc2337",
+      "bank": "Atlas",
+      "merchant": "Supermercados",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web//Supermercados%20Noviembre.jpg"
+    },
+    {
+      "id": "e6d757945ddcfcec",
+      "bank": "Atlas",
+      "merchant": "Supermercados",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web//Supermercados%20Noviembre.jpg"
     },
     {
       "id": "e77fe8d93e9865f3",
@@ -4054,6 +4186,15 @@
       "source_url": "https://www.universitaria.coop/assets_front/img/promos/1752158977.pdf"
     },
     {
+      "id": "e7b546e8681a912a",
+      "bank": "Coop. Universitaria",
+      "merchant": "ÓPTICA LUCE",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1796300148.pdf"
+    },
+    {
       "id": "38ed777432bb54b4",
       "bank": "Familiar",
       "merchant": "FARMACIA ZULMI",
@@ -4397,60 +4538,6 @@
       "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/73"
     },
     {
-      "id": "db21339623f13442",
-      "bank": "GNB",
-      "merchant": "360 Sneaker Store",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/181"
-    },
-    {
-      "id": "a9ad31f46be0469a",
-      "bank": "GNB",
-      "merchant": "360 Sneaker Store",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/181"
-    },
-    {
-      "id": "4e61889593c6d50a",
-      "bank": "GNB",
-      "merchant": "360 Sneaker Store",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/181"
-    },
-    {
-      "id": "0705a8b67ebdef3f",
-      "bank": "GNB",
-      "merchant": "Adidas",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/423"
-    },
-    {
-      "id": "d06508609fa181f1",
-      "bank": "GNB",
-      "merchant": "Adidas",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/423"
-    },
-    {
-      "id": "289d3769db091ef1",
-      "bank": "GNB",
-      "merchant": "Adidas",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/423"
-    },
-    {
       "id": "48c476ce1f785700",
       "bank": "GNB",
       "merchant": "Delimarket",
@@ -4487,33 +4574,6 @@
       "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/228"
     },
     {
-      "id": "c7f54db587f01521",
-      "bank": "GNB",
-      "merchant": "Meta Sports",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/183"
-    },
-    {
-      "id": "cd32ec1abdfb73b6",
-      "bank": "GNB",
-      "merchant": "Meta Sports",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/183"
-    },
-    {
-      "id": "532d805597d13005",
-      "bank": "GNB",
-      "merchant": "Meta Sports",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/183"
-    },
-    {
       "id": "4979885daa52290e",
       "bank": "GNB",
       "merchant": "New Balance",
@@ -4539,60 +4599,6 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/34"
-    },
-    {
-      "id": "c685ca01d2262a95",
-      "bank": "GNB",
-      "merchant": "Nike - Rookie - Academy - Rise",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/180"
-    },
-    {
-      "id": "f7596f6c312a3aba",
-      "bank": "GNB",
-      "merchant": "Nike - Rookie - Academy - Rise",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/180"
-    },
-    {
-      "id": "5a86a5d08ea5bcad",
-      "bank": "GNB",
-      "merchant": "Nike - Rookie - Academy - Rise",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/180"
-    },
-    {
-      "id": "1dedc55fb492f7ba",
-      "bank": "GNB",
-      "merchant": "Vans",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/279"
-    },
-    {
-      "id": "c677ae6afb873eb9",
-      "bank": "GNB",
-      "merchant": "Vans",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/279"
-    },
-    {
-      "id": "bc4151a1a0eb3ef9",
-      "bank": "GNB",
-      "merchant": "Vans",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/279"
     },
     {
       "id": "b329e7281a313dd0",
@@ -6423,7 +6429,7 @@
       "source_url": "https://www.sudameris.com.py/beneficios/destacado/927/detalle"
     },
     {
-      "id": "4bb81430244d2318",
+      "id": "0b5e740d8fe8350d",
       "bank": "Sudameris",
       "merchant": "CLUB NAUTICO SAN BERNARDINO",
       "issues": [
@@ -7279,6 +7285,15 @@
       "source_url": "https://www.sudameris.com.py/personas/beneficios/kessel"
     },
     {
+      "id": "a6db6375cefee776",
+      "bank": "Sudameris",
+      "merchant": "KESSEL – San Bernardino",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/kessel-san-bernardino"
+    },
+    {
       "id": "79c7afc0a93b776b",
       "bank": "Sudameris",
       "merchant": "La Fabril Pizza",
@@ -7553,6 +7568,15 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.sudameris.com.py/storage/app/media/ByC/bc-zonasurencarnacion-29926.pdf"
+    },
+    {
+      "id": "b766fbdca9677cda",
+      "bank": "Sudameris",
+      "merchant": "Petalo de Estrellas",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/petalo-de-estrellas"
     },
     {
       "id": "5221bc83fce7ff0a",
@@ -9740,6 +9764,141 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.ueno.com.py/wp-content/uploads/2026/10/Beneficio-de-Reintegro-BLACK-VIAJES-_-NOV-2026v1.pdf"
+    },
+    {
+      "id": "db21339623f13442",
+      "bank": "GNB",
+      "merchant": "360 Sneaker Store",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/181"
+    },
+    {
+      "id": "a9ad31f46be0469a",
+      "bank": "GNB",
+      "merchant": "360 Sneaker Store",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/181"
+    },
+    {
+      "id": "4e61889593c6d50a",
+      "bank": "GNB",
+      "merchant": "360 Sneaker Store",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/181"
+    },
+    {
+      "id": "0705a8b67ebdef3f",
+      "bank": "GNB",
+      "merchant": "Adidas",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/423"
+    },
+    {
+      "id": "d06508609fa181f1",
+      "bank": "GNB",
+      "merchant": "Adidas",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/423"
+    },
+    {
+      "id": "289d3769db091ef1",
+      "bank": "GNB",
+      "merchant": "Adidas",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/423"
+    },
+    {
+      "id": "c7f54db587f01521",
+      "bank": "GNB",
+      "merchant": "Meta Sports",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/183"
+    },
+    {
+      "id": "cd32ec1abdfb73b6",
+      "bank": "GNB",
+      "merchant": "Meta Sports",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/183"
+    },
+    {
+      "id": "532d805597d13005",
+      "bank": "GNB",
+      "merchant": "Meta Sports",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/183"
+    },
+    {
+      "id": "c685ca01d2262a95",
+      "bank": "GNB",
+      "merchant": "Nike - Rookie - Academy - Rise",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/180"
+    },
+    {
+      "id": "f7596f6c312a3aba",
+      "bank": "GNB",
+      "merchant": "Nike - Rookie - Academy - Rise",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/180"
+    },
+    {
+      "id": "5a86a5d08ea5bcad",
+      "bank": "GNB",
+      "merchant": "Nike - Rookie - Academy - Rise",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/180"
+    },
+    {
+      "id": "1dedc55fb492f7ba",
+      "bank": "GNB",
+      "merchant": "Vans",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/279"
+    },
+    {
+      "id": "c677ae6afb873eb9",
+      "bank": "GNB",
+      "merchant": "Vans",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/279"
+    },
+    {
+      "id": "bc4151a1a0eb3ef9",
+      "bank": "GNB",
+      "merchant": "Vans",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/279"
     },
     {
       "id": "77808f64014d4dd5",
