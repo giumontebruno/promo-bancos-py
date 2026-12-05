@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T15:57:43.749358+00:00",
-  "promotion_count": 4504,
+  "generated_at": "2026-12-05T16:24:24.614169+00:00",
+  "promotion_count": 4518,
   "banks": [
     "Atlas",
     "BNF",
@@ -91,6 +91,7 @@
     "Inmuebles",
     "Instituciones Educativas",
     "Itaú Personal Bank",
+    "Joyas",
     "Joyerías",
     "Jugueterías",
     "Katuete",
@@ -1764,7 +1765,8 @@
     "3523a34dfd4b4a7c": "b94a9436e8f12299",
     "8d89ae969eb7721b": "6b361360013e9390",
     "b89d12700f21e3ff": "b5d5c2bf0deba0dd",
-    "4bb81430244d2318": "0b5e740d8fe8350d"
+    "4bb81430244d2318": "0b5e740d8fe8350d",
+    "0d3143b64f95a841": "027b6f56111799bd"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {
@@ -4727,6 +4729,27 @@
       "merchant_name": "Gonzalez Gimenez",
       "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16795&c=1028",
       "last_known_ends_on": "2026-12-13"
+    },
+    "dc7c7e4414f2b06f": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Nueva Americana",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "8fe98e8250ef1431": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "MC DONALD'S",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC_Mcdonalds.pdf",
+      "last_known_ends_on": "2027-06-01"
+    },
+    "a9ebe08487fabc07": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "MC DONALD'S",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC_Mcdonalds.pdf",
+      "last_known_ends_on": "2027-06-01"
     }
   },
   "schema_version": 2

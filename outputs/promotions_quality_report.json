@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T15:57:43.749358+00:00",
-  "input_count": 3339,
-  "promotion_count": 4504,
-  "duplicates_removed": -1165,
+  "generated_at": "2026-12-05T16:24:24.614169+00:00",
+  "input_count": 3305,
+  "promotion_count": 4518,
+  "duplicates_removed": -1213,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -1600,17 +1600,18 @@
     "3523a34dfd4b4a7c": "b94a9436e8f12299",
     "8d89ae969eb7721b": "6b361360013e9390",
     "b89d12700f21e3ff": "b5d5c2bf0deba0dd",
-    "4bb81430244d2318": "0b5e740d8fe8350d"
+    "4bb81430244d2318": "0b5e740d8fe8350d",
+    "0d3143b64f95a841": "027b6f56111799bd"
   },
   "by_bank": {
-    "Atlas": 68,
+    "Atlas": 74,
     "BNF": 142,
     "Bancop": 68,
     "Basa": 91,
     "Continental": 973,
     "Coop. Universitaria": 73,
     "Familiar": 420,
-    "GNB": 584,
+    "GNB": 592,
     "Interfisa": 218,
     "Itaú": 740,
     "Solar": 54,
@@ -1620,7 +1621,7 @@
   "issue_counts": {
     "source_verification_pending": 372,
     "limits_unconfirmed": 474,
-    "validity_unconfirmed": 57,
+    "validity_unconfirmed": 63,
     "multiple_purchase_limits": 340,
     "source_amount_conflict": 20,
     "multiple_refund_limits": 195
@@ -1740,18 +1741,36 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
-      "id": "dc7c7e4414f2b06f",
+      "id": "e45a31bb3d86a215",
       "bank": "Atlas",
-      "merchant": "Nueva Americana",
+      "merchant": "Promo Verano",
       "issues": [
         "validity_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
+      "id": "4226ee1528c043c4",
+      "bank": "Atlas",
+      "merchant": "Promo Verano",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web//Estaciones%20de%20servicio%20Promo%20Verano.jpg"
+    },
+    {
       "id": "5f25d91d35d7793d",
       "bank": "Atlas",
       "merchant": "delSol",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "c0c20d2749b946ea",
+      "bank": "Atlas",
+      "merchant": "oBoticário",
       "issues": [
         "validity_unconfirmed"
       ],
@@ -1794,6 +1813,24 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
+      "id": "490b8d86b9225588",
+      "bank": "Atlas",
+      "merchant": "Isalú delSol Shopping",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "795362e2b469a39a",
+      "bank": "Atlas",
+      "merchant": "Champs Elysées",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
       "id": "d0c9936a9d8199fc",
       "bank": "Atlas",
       "merchant": "Cortefiel",
@@ -1803,13 +1840,22 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
-      "id": "0d3143b64f95a841",
+      "id": "027b6f56111799bd",
       "bank": "Atlas",
       "merchant": "Días M Navidad",
       "issues": [
         "validity_unconfirmed"
       ],
-      "source_url": "https://www.bancoatlas.com.py/web//Adheridos%20D%C3%ADas%20M.jpg"
+      "source_url": "https://www.bancoatlas.com.py/web//Historia_Adheridos_VIERNES.jpg"
+    },
+    {
+      "id": "cc19bc6fa0068bd5",
+      "bank": "Atlas",
+      "merchant": "ISDIN",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
       "id": "fe634cdcde77de91",
@@ -1882,6 +1928,15 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "9f992ab6a3387678",
+      "bank": "Atlas",
+      "merchant": "Promo Verano",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web//Supermercados%20Promo%20Verano.jpg"
     },
     {
       "id": "7cba95e03bdc2337",
@@ -4545,60 +4600,6 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/414"
-    },
-    {
-      "id": "151ed079a7e986f6",
-      "bank": "GNB",
-      "merchant": "Grupo Kemsa",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/228"
-    },
-    {
-      "id": "a9aae6331640e591",
-      "bank": "GNB",
-      "merchant": "Grupo Kemsa",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/228"
-    },
-    {
-      "id": "b5b46186bb0ef0fd",
-      "bank": "GNB",
-      "merchant": "Grupo Kemsa",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/228"
-    },
-    {
-      "id": "4979885daa52290e",
-      "bank": "GNB",
-      "merchant": "New Balance",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/34"
-    },
-    {
-      "id": "2733046bf8046f57",
-      "bank": "GNB",
-      "merchant": "New Balance",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/34"
-    },
-    {
-      "id": "56c314ad8e9b5534",
-      "bank": "GNB",
-      "merchant": "New Balance",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/34"
     },
     {
       "id": "b329e7281a313dd0",
@@ -9764,6 +9765,60 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.ueno.com.py/wp-content/uploads/2026/10/Beneficio-de-Reintegro-BLACK-VIAJES-_-NOV-2026v1.pdf"
+    },
+    {
+      "id": "151ed079a7e986f6",
+      "bank": "GNB",
+      "merchant": "Grupo Kemsa",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/228"
+    },
+    {
+      "id": "a9aae6331640e591",
+      "bank": "GNB",
+      "merchant": "Grupo Kemsa",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/228"
+    },
+    {
+      "id": "b5b46186bb0ef0fd",
+      "bank": "GNB",
+      "merchant": "Grupo Kemsa",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/228"
+    },
+    {
+      "id": "4979885daa52290e",
+      "bank": "GNB",
+      "merchant": "New Balance",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/34"
+    },
+    {
+      "id": "2733046bf8046f57",
+      "bank": "GNB",
+      "merchant": "New Balance",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/34"
+    },
+    {
+      "id": "56c314ad8e9b5534",
+      "bank": "GNB",
+      "merchant": "New Balance",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/34"
     },
     {
       "id": "db21339623f13442",
