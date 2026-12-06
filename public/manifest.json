@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T16:24:24.614169+00:00",
-  "promotion_count": 4518,
+  "generated_at": "2026-12-06T16:25:33.565507+00:00",
+  "promotion_count": 4517,
   "banks": [
     "Atlas",
     "BNF",
@@ -4750,6 +4750,34 @@
       "merchant_name": "MC DONALD'S",
       "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC_Mcdonalds.pdf",
       "last_known_ends_on": "2027-06-01"
+    },
+    "9b6b28345faca6a0": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Santa Catalina Ferretería",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "7fd6ee9069e927f5": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Navidad – Pelus & Spa",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/703",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "6c94367584e1beaa": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Navidad – Pelus & Spa",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/703",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "8cc69b39a85b7aad": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Navidad – Pelus & Spa",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/703",
+      "last_known_ends_on": "2026-12-31"
     }
   },
   "schema_version": 2

@@ -2,7 +2,7 @@
 
 Fuente: https://www.bancoatlas.com.py/web/beneficios
 
-Total de beneficios: 53
+Total de beneficios: 52
 
 ## Bienestar
 
@@ -55,7 +55,6 @@ Total de beneficios: 53
 | Koala | 45% de descuento; +10% de reintegro; 12 cuotas sin intereses | 14 al 20 de diciembre | Hasta 45% de descuento en caja en tiendas Koala y tiendas Multimarca Koala/Sueñolar. Tope de compra acumulado por cuenta de tarjeta Gs. 5.000.000 para tarjetas de crédito Visa Infinite, Visa Signature, Mastercard Black,  |
 | Renová tu Hogar | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas se solicita en caja, hasta 12 cuotas sin intereses para compras a partir de Gs. 1.000.000 a través del POS de la Red Infonet en comercios adheridos a los rubros mencionados. Beneficio exclusivo para |
 | SUEÑOLAR | 18 Cuotas sin intereses | Todos los días | La cantidad de cuotas se solicita en caja para compras a partir de Gs. 1.000.000 y transacciones realizadas a través del POS de la red Infonet. Válido todos los días hasta el 31 de diciembre en las tiendas Sueñolar y tie |
-| Santa Catalina Ferretería | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 3 al 5 de diciembre | La cantidad de cuotas debe ser solicitada en caja para compras a partir de Gs. 200.000 y transacciones realizadas a través del POS de la red Infonet (Bancard). Tope de compra acumulado por cuenta de tarjeta Gs. 1.500.000 |
 
 ## Joyas
 

@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T16:24:24.614169+00:00",
-  "input_count": 3305,
-  "promotion_count": 4518,
+  "generated_at": "2026-12-06T16:25:33.565507+00:00",
+  "input_count": 3304,
+  "promotion_count": 4517,
   "duplicates_removed": -1213,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
@@ -1604,7 +1604,7 @@
     "0d3143b64f95a841": "027b6f56111799bd"
   },
   "by_bank": {
-    "Atlas": 74,
+    "Atlas": 73,
     "BNF": 142,
     "Bancop": 68,
     "Basa": 91,
@@ -1621,7 +1621,7 @@
   "issue_counts": {
     "source_verification_pending": 372,
     "limits_unconfirmed": 474,
-    "validity_unconfirmed": 63,
+    "validity_unconfirmed": 62,
     "multiple_purchase_limits": 340,
     "source_amount_conflict": 20,
     "multiple_refund_limits": 195
@@ -1798,15 +1798,6 @@
       "id": "e55296617ce9ac58",
       "bank": "Atlas",
       "merchant": "SUEÑOLAR",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "9b6b28345faca6a0",
-      "bank": "Atlas",
-      "merchant": "Santa Catalina Ferretería",
       "issues": [
         "validity_unconfirmed"
       ],
