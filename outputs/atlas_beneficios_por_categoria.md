@@ -2,7 +2,7 @@
 
 Fuente: https://www.bancoatlas.com.py/web/beneficios
 
-Total de beneficios: 52
+Total de beneficios: 41
 
 ## Bienestar
 
@@ -46,7 +46,6 @@ Total de beneficios: 52
 | Promo Verano | 25% de reintegro; 20% de reintegro | del 5 de diciembre al 14 de febrero | Monto mínimo de compra Gs. 50.000. Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Gs. 800.000 para tarjetas Visa Signature y Mastercard Black y Gs. 400.000 para tarje |
 | Promo Verano | 25% de reintegro; 20% de reintegro | 5 de diciembre al 14 de febrero | Mínimo de compra para todas las afinidades Gs. 200.000. Tope de compra acumulado para cuenta de tarjeta Gs. 1.000.000 para TC Visa Infinite, Gs. 800.000 para TC MasterCard Black y Visa Signature, Gs. 500.000 para TC Visa |
 | delSol | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas debe ser solicitada en caja para compras a partir de Gs. 200.000 y transacciones realizadas a través del POS de la red Infonet. Promoción válida todos los días para tarjetas afinidad delSol en todos |
-| oBoticário | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 5 y 6 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 1.500.000 en el conjunto de tiendas: ISDIN, Oboticario y Champs Elysées para tarjetas de crédito Visa Infinite, Visa Signature y Mastercard Black, Clásica y Oro. Aplica  |
 
 ## Hogar
 
@@ -66,19 +65,9 @@ Total de beneficios: 52
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
-| Champs Elysées | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 5 y 6 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 1.500.000 en el conjunto de tiendas: ISDIN, Oboticario y Champs Elysées para tarjetas de crédito Visa Infinite, Visa Signature y Mastercard Black, Clásica y Oro. Aplica  |
-| Cortefiel | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 5 y 6 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 en el conjunto de tiendas: Mango, Springfield, Jack & Jones, Women’secret, Pedro del Hierro y Cortefiel. Aplica para compras realizadas a través del POS de la  |
-| Días M Navidad | 25% de reintegro; 20% de reintegro; 10 cuotas sin intereses | 4 al 6 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 10.000.000. La cantidad de cuotas debe ser solicitada en caja para compras a partir de Gs. 200.000 y transaciones realizadas a tavés del POS de la Red Infonet. Promoción |
-| Forever 21 | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 5 y 6 de diciembre | Desde 2026-12-05 hasta 2026-12-06 |
 | H&M | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas se solicita en caja para compras a partir de Gs. 1.000.000 para compras realizadas a través del POS de la Red Infonet .Válido para las sucursales de Paseo La Galería, Distrito Perseverancia y su E-  |
-| ISDIN | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 5 y 6 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 1.500.000 en el conjunto de tiendas: ISDIN, Oboticario y Champs Elysées para tarjetas de crédito Visa Infinite, Visa Signature y Mastercard Black, Clásica y Oro. Aplica  |
-| Jack & Jones | 25% de reintegro; 20% de reintegro; Hasta 12 cuotas sin intereses | 5 y 6 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 en el conjunto de tiendas: Mango, Springfield, Jack & Jones, Women’secret, Pedro del Hierro y Cortefiel. Aplica para compras realizadas a través del POS de la  |
-| Mango | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 5 y 6 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 en el conjunto de tiendas: Mango, Springfield, Jack & Jones, Women’secret, Pedro del Hierro y Cortefiel. Aplica para compras realizadas a través del POS de la  |
 | Miércoles Mariscal | 20% de descuento; Hasta 3 cuotas sin intereses | Todos los Miércoles | El descuento se realiza en caja. Aplica para tiendas adheridas a la promoción y pagos realizados a través del POS de la Red Infonet. La cantidad de cuotas se solicita en caja, hasta 3 cuotas sin intereses para compras a  |
-| Pedro del Hierro | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 5 y 6 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 en el conjunto de tiendas: Mango, Springfield, Jack & Jones, Women’secret, Pedro del Hierro y Cortefiel. Aplica para compras realizadas a través del POS de la  |
 | Sfera | 20% de reintegro; Exclusivo para pagos con QR; 12 cuotas sin intereses | Todos los Sábados | Valido para la tienda Sfera de Distrito Perseverancia. Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 para las tarjetas de crédito Visa Infinite, Visa Signature, Mastercard Black, Visa Clásica y Visa Oro. P |
-| Springfield | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 5 y 6 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 en el conjunto de tiendas: Mango, Springfield, Jack & Jones, Women’secret, Pedro del Hierro y Cortefiel. Aplica para compras realizadas a través del POS de la  |
-| women'secret | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 5 y 6 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 en el conjunto de tiendas: Mango, Springfield, Jack & Jones, Women’secret, Pedro del Hierro y Cortefiel. Aplica para compras realizadas a través del POS de la  |
 
 ## Supermercados
 

@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-06T16:16:30.131758+00:00",
+  "checked_at": "2026-12-07T20:40:00.840657+00:00",
   "source": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias",
   "api": "/v2/apis/rewards/rewards/v1/benefits/benefits?pageSize=500",
   "status": "fetched_in_browser",
-  "cards": 194,
-  "terms_links": 194
+  "cards": 193,
+  "terms_links": 193
 }

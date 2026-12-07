@@ -2,14 +2,12 @@
 
 Extraidas desde https://www.sudameris.com.py/personas/beneficios
 
-Total: 61
+Total: 59
 
 | Banco | Comercio/Promocion | Vigencia | Beneficios | URL |
 |---|---|---|---|---|
-| Sudameris | Petalo de Estrellas | • Desde el 04 al 07 de diciembre 2026. | • Desde el 04 al 07 de diciembre 2026. • 20% de reintegro directo con tarjetas de crédito de Sudameris. | https://www.sudameris.com.py/personas/beneficios/petalo-de-estrellas |
 | Sudameris | KESSEL – San Bernardino | • Desde el 05 al 08 de diciembre 2026. | • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. • 25% de reintegro directo en extracto pagando con tarjetas de crédito MasterCard Black y Visa Infinite de Sudameris. | https://www.sudameris.com.py/personas/beneficios/kessel-san-bernardino |
 | Sudameris | TROVARI – PROMO CHEQUEMÁS | • Desde el 04 al 13 de diciembre de 2026. | • 50% de bonificación pagando con tarjetas de crédito de Sudameris, aplica únicamente para la compra de Chequemás. • Hasta 12 cuotas sin intereses. | https://www.sudameris.com.py/personas/beneficios/tovari |
-| Sudameris | SABELA | • Desde el 4 hasta el 6 de diciembre 2026. | • 30% de descuento en caja pagando con tarjetas de crédito de Sudameris. • Hasta 12 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/sabela |
 | Sudameris | Amano | • Desde el 01 hasta el 31 de diciembre 2026. | • Todos los miércoles. • 20% de reintegro directo pagando con tarjetas de crédito de Sudameris. • 25% de reintegro directo pagando con tarjetas de crédito MasterCard Black y Visa Infinite de Sudameris. • Hasta 12 cuotas  | https://www.sudameris.com.py/personas/beneficios/amano |
 | Sudameris | LUISITO | • Desde el 01 de diciembre 2026 hasta el 31 de mayo 2027. | • Todos los martes. • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. | https://www.sudameris.com.py/beneficios/destacado/875/detalle |
 | Sudameris | Lincoln | • Desde el 01 de diciembre hasta el 31 de diciembre de 2026. | Todos los días • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. • Hasta 12 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/lincoln |

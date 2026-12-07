@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-06T16:25:33.565507+00:00",
-  "input_count": 3304,
-  "promotion_count": 4517,
-  "duplicates_removed": -1213,
+  "generated_at": "2026-12-07T20:48:36.332628+00:00",
+  "input_count": 3293,
+  "promotion_count": 4507,
+  "duplicates_removed": -1214,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -1601,10 +1601,18 @@
     "8d89ae969eb7721b": "6b361360013e9390",
     "b89d12700f21e3ff": "b5d5c2bf0deba0dd",
     "4bb81430244d2318": "0b5e740d8fe8350d",
-    "0d3143b64f95a841": "027b6f56111799bd"
+    "c0c20d2749b946ea": "f33ae1339564bcaf",
+    "795362e2b469a39a": "8d361d640884c0e9",
+    "d0c9936a9d8199fc": "069fd5a1cbc00a62",
+    "cc19bc6fa0068bd5": "f06e4bba4fa3eee4",
+    "fe634cdcde77de91": "0c41f152052ec83a",
+    "5fc8df91c88c8650": "4954945f12cae4f1",
+    "05fd7e38d4cc6ac7": "a05712dd33e6d78a",
+    "1fbf2d0a7cd30f80": "8ca258c90804d203",
+    "af134f0de4d0e996": "1192ac8724e8d428"
   },
   "by_bank": {
-    "Atlas": 73,
+    "Atlas": 63,
     "BNF": 142,
     "Bancop": 68,
     "Basa": 91,
@@ -1621,7 +1629,7 @@
   "issue_counts": {
     "source_verification_pending": 372,
     "limits_unconfirmed": 474,
-    "validity_unconfirmed": 62,
+    "validity_unconfirmed": 52,
     "multiple_purchase_limits": 340,
     "source_amount_conflict": 20,
     "multiple_refund_limits": 195
@@ -1768,15 +1776,6 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
-      "id": "c0c20d2749b946ea",
-      "bank": "Atlas",
-      "merchant": "oBoticário",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
       "id": "8a9e7af2dff9842e",
       "bank": "Atlas",
       "merchant": "Koala",
@@ -1813,90 +1812,9 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
-      "id": "795362e2b469a39a",
-      "bank": "Atlas",
-      "merchant": "Champs Elysées",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "d0c9936a9d8199fc",
-      "bank": "Atlas",
-      "merchant": "Cortefiel",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "027b6f56111799bd",
-      "bank": "Atlas",
-      "merchant": "Días M Navidad",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web//Historia_Adheridos_VIERNES.jpg"
-    },
-    {
-      "id": "cc19bc6fa0068bd5",
-      "bank": "Atlas",
-      "merchant": "ISDIN",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "fe634cdcde77de91",
-      "bank": "Atlas",
-      "merchant": "Jack & Jones",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "5fc8df91c88c8650",
-      "bank": "Atlas",
-      "merchant": "Mango",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "05fd7e38d4cc6ac7",
-      "bank": "Atlas",
-      "merchant": "Pedro del Hierro",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
       "id": "dd57615188aaaac1",
       "bank": "Atlas",
       "merchant": "Sfera",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "1fbf2d0a7cd30f80",
-      "bank": "Atlas",
-      "merchant": "Springfield",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "af134f0de4d0e996",
-      "bank": "Atlas",
-      "merchant": "women'secret",
       "issues": [
         "validity_unconfirmed"
       ],

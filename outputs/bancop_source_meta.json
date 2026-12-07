@@ -1,10 +1,20 @@
 {
   "status": "partial",
-  "catalog_discovered": 62,
+  "catalog_discovered": 64,
   "skipped": [
     {
-      "id": "559",
-      "title": "CYBER MONDAY NISSEI",
+      "id": "564",
+      "title": "CASA DE CUBIERTAS",
+      "reason": "new_campaign_requires_review"
+    },
+    {
+      "id": "562",
+      "title": "PROMO VERANO",
+      "reason": "new_campaign_requires_review"
+    },
+    {
+      "id": "563",
+      "title": "PROMO PEAJE",
       "reason": "new_campaign_requires_review"
     },
     {
@@ -61,6 +71,6 @@
   "coverage_complete": false,
   "reason": "All 58 initial cards individually reviewed. Missing-year and wrong-merchant documents quarantined; changed/new campaigns require review.",
   "bank": "bancop",
-  "attempted_at": "2026-12-06T16:25:07.643719+00:00",
+  "attempted_at": "2026-12-07T20:48:06.276864+00:00",
   "rows": 66
 }

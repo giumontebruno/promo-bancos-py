@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T16:25:33.565507+00:00",
-  "promotion_count": 4517,
+  "generated_at": "2026-12-07T20:48:36.332628+00:00",
+  "promotion_count": 4507,
   "banks": [
     "Atlas",
     "BNF",
@@ -1766,7 +1766,15 @@
     "8d89ae969eb7721b": "6b361360013e9390",
     "b89d12700f21e3ff": "b5d5c2bf0deba0dd",
     "4bb81430244d2318": "0b5e740d8fe8350d",
-    "0d3143b64f95a841": "027b6f56111799bd"
+    "c0c20d2749b946ea": "f33ae1339564bcaf",
+    "795362e2b469a39a": "8d361d640884c0e9",
+    "d0c9936a9d8199fc": "069fd5a1cbc00a62",
+    "cc19bc6fa0068bd5": "f06e4bba4fa3eee4",
+    "fe634cdcde77de91": "0c41f152052ec83a",
+    "5fc8df91c88c8650": "4954945f12cae4f1",
+    "05fd7e38d4cc6ac7": "a05712dd33e6d78a",
+    "1fbf2d0a7cd30f80": "8ca258c90804d203",
+    "af134f0de4d0e996": "1192ac8724e8d428"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {
@@ -4778,6 +4786,13 @@
       "merchant_name": "Navidad – Pelus & Spa",
       "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/703",
       "last_known_ends_on": "2026-12-31"
+    },
+    "027b6f56111799bd": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Días M Navidad",
+      "source_url": "https://www.bancoatlas.com.py/web//Historia_Adheridos_VIERNES.jpg",
+      "last_known_ends_on": null
     }
   },
   "schema_version": 2
