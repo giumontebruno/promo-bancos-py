@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:24:15.504042+00:00",
+  "generated_at": "2026-12-10T14:00:45.442507+00:00",
   "promotion_count": 4507,
   "banks": [
     "Atlas",
@@ -1774,7 +1774,9 @@
     "5fc8df91c88c8650": "4954945f12cae4f1",
     "05fd7e38d4cc6ac7": "a05712dd33e6d78a",
     "1fbf2d0a7cd30f80": "8ca258c90804d203",
-    "af134f0de4d0e996": "1192ac8724e8d428"
+    "af134f0de4d0e996": "1192ac8724e8d428",
+    "495d411f25f6ecc3": "8fe98e8250ef1431",
+    "4a5143b8fa80bf54": "a9ebe08487fabc07"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {
@@ -4744,20 +4746,6 @@
       "merchant_name": "Nueva Americana",
       "source_url": "https://www.bancoatlas.com.py/web/beneficios",
       "last_known_ends_on": null
-    },
-    "8fe98e8250ef1431": {
-      "reason": "not_in_current_sources",
-      "bank": "Interfisa",
-      "merchant_name": "MC DONALD'S",
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC_Mcdonalds.pdf",
-      "last_known_ends_on": "2027-06-01"
-    },
-    "a9ebe08487fabc07": {
-      "reason": "not_in_current_sources",
-      "bank": "Interfisa",
-      "merchant_name": "MC DONALD'S",
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC_Mcdonalds.pdf",
-      "last_known_ends_on": "2027-06-01"
     },
     "9b6b28345faca6a0": {
       "reason": "not_in_current_sources",

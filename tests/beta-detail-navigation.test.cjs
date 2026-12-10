@@ -147,5 +147,12 @@ test('real McDonalds inventories are source-scoped, with no invented map coordin
  const familiar=promos.filter(p=>p.bank==='Familiar' && p.merchant_name.startsWith("McDonald's -"));assert.equal(familiar.length,6);
  for(const p of familiar){assert.equal(c.getDocumentedDetailPlaces(p).length,1);assert.equal(c.getDetailPlaces(p).length,0);}
  const interfisa=promos.filter(p=>p.bank==='Interfisa' && p.merchant_name==="MC DONALD'S");assert.equal(interfisa.length,2);
- for(const p of interfisa){assert.equal(c.getDocumentedDetailPlaces(p).length,30);assert.equal(c.getDetailPlaces(p).length,0);}
+ assert.deepEqual(interfisa.map(p=>p.id).sort(), ['8fe98e8250ef1431','a9ebe08487fabc07']);
+ for(const p of interfisa){
+   const places=c.getDocumentedDetailPlaces(p);
+   assert.equal(places.length,32);
+   assert.equal(new Set(places.map(place=>place.address)).size,32);
+   assert.ok(places.every(place=>place.source_url===p.source_url && place.participation_document_sha256==='a7c4a924203c564bc80fd97d15c6a1596c940c06a05f9713fc6d05307daf70a8'));
+   assert.equal(c.getDetailPlaces(p).length,0);
+ }
 });

@@ -4,13 +4,13 @@
       "key": "interfisa-7",
       "bank": "Interfisa",
       "merchant_name": "MC DONALD'S",
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC_Mcdonalds.pdf",
-      "pdf_sha256": "f4b1bf09cc0f90a1e5e5a981d7488e3fe29f905c18ff90f7d50d5a1b620fd4c3",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20MCDONALS.pdf",
+      "pdf_sha256": "a7c4a924203c564bc80fd97d15c6a1596c940c06a05f9713fc6d05307daf70a8",
       "starts_on": "2026-06-05",
       "ends_on": "2027-06-01",
       "offers": {
-        "8fe98e8250ef1431": "ea3f74b2ce5560084c414a600b1aae4e2b3de7ab522d6f10aaaf09938596f935",
-        "a9ebe08487fabc07": "d29637a541b3fec8806da794be51121c68d9e09c44d8ab44ef68be0ff256e14a"
+        "8fe98e8250ef1431": "4e28afaca233dfcd2dbdbb7b77f9bc27f93adc4c1efde2971ba169bea8cf28ee",
+        "a9ebe08487fabc07": "c6a7d29172438cfb86046ff035e09c9d201b0c43dc78a0b7925dcaaf0cf3953e"
       },
       "branches": [
         {
@@ -131,6 +131,14 @@
         },
         {
           "address": "AVDA ENRIQUE VON POLESKI – VILLA ELISA",
+          "page": 2
+        },
+        {
+          "address": "RUTA MCAL ESTIGARRIBIA KM.7 ESQ 1° DE MARZO",
+          "page": 2
+        },
+        {
+          "address": "RUTA PY 02 ESQ. C. STA. CRUZ ADORNO - CAPIATA",
           "page": 2
         }
       ]

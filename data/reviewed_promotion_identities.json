@@ -104,5 +104,23 @@
     "detail_sha256": "8b4a165cd42703c5c253d70839f2eb37c20126f06a32b09dbe90b9ccb6fbd92a",
     "checked_at": "2026-10-21",
     "reason": "Same Arete Peron campaign and card scope; official page now lists only remaining 25 October date."
+  },
+  {
+    "generated_id": "495d411f25f6ecc3",
+    "stable_id": "8fe98e8250ef1431",
+    "bank": "Interfisa",
+    "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20MCDONALS.pdf",
+    "detail_sha256": "4e28afaca233dfcd2dbdbb7b77f9bc27f93adc4c1efde2971ba169bea8cf28ee",
+    "checked_at": "2026-12-10",
+    "reason": "Same Interfisa McDonalds tier and purchase terms; updated official document adds two participating addresses."
+  },
+  {
+    "generated_id": "4a5143b8fa80bf54",
+    "stable_id": "a9ebe08487fabc07",
+    "bank": "Interfisa",
+    "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20MCDONALS.pdf",
+    "detail_sha256": "c6a7d29172438cfb86046ff035e09c9d201b0c43dc78a0b7925dcaaf0cf3953e",
+    "checked_at": "2026-12-10",
+    "reason": "Same Interfisa McDonalds tier and purchase terms; updated official document adds two participating addresses."
   }
 ]
