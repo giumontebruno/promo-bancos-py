@@ -122,5 +122,14 @@
     "detail_sha256": "c6a7d29172438cfb86046ff035e09c9d201b0c43dc78a0b7925dcaaf0cf3953e",
     "checked_at": "2026-12-10",
     "reason": "Same Interfisa McDonalds tier and purchase terms; updated official document adds two participating addresses."
+  },
+  {
+    "generated_id": "e02bda946630a271",
+    "stable_id": "820f8f6f97bf831c",
+    "bank": "Continental",
+    "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1",
+    "detail_sha256": "9e25bc79beef4f9509a5c3d43bc41847fb533d9a306119218c755d3857d1b32e",
+    "checked_at": "2026-12-10",
+    "reason": "Same reviewed Contimarket 10 December card; weekday and validity labels corrected without breaking favorites."
   }
 ]
