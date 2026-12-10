@@ -67,7 +67,7 @@ Total de beneficios/comercios: 820
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
-| Contimarket - 25% | 25% de reintegro | 2026-11-26 | Vigente hasta el 31 de diciembre de 2026 | Todo el país |
+| Contimarket - 25% | 25% de reintegro | 2026-12-10 | 10 de diciembre de 2026 | Todo el país |
 | Contimarket.com | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 31 de diciembre de 2026 | Todo el país |
 
 ## Courier (2)
