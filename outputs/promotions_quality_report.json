@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T14:07:29.306604+00:00",
-  "input_count": 3293,
-  "promotion_count": 4507,
+  "generated_at": "2026-12-11T00:03:46.069290+00:00",
+  "input_count": 3296,
+  "promotion_count": 4510,
   "duplicates_removed": -1214,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
@@ -1626,11 +1626,11 @@
     "Interfisa": 218,
     "Itaú": 740,
     "Solar": 54,
-    "Sudameris": 377,
+    "Sudameris": 380,
     "ueno bank": 696
   },
   "issue_counts": {
-    "source_verification_pending": 372,
+    "source_verification_pending": 375,
     "limits_unconfirmed": 474,
     "validity_unconfirmed": 52,
     "multiple_purchase_limits": 340,
@@ -5923,6 +5923,15 @@
       "source_url": "https://www.sudameris.com.py/personas/beneficios/kube-octubre-2026"
     },
     {
+      "id": "6c37e9a9859a04b6",
+      "bank": "Sudameris",
+      "merchant": "LINEAS INTERIORES",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/lineas-interiores"
+    },
+    {
       "id": "efd35f36432b2546",
       "bank": "Sudameris",
       "merchant": "Napy",
@@ -5933,6 +5942,15 @@
       "source_url": "https://www.sudameris.com.py/personas/beneficios/napy"
     },
     {
+      "id": "bf4a1e2a28c421fb",
+      "bank": "Sudameris",
+      "merchant": "Natuzzi",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/natuzzi"
+    },
+    {
       "id": "c45cb540abf08fd6",
       "bank": "Sudameris",
       "merchant": "Nissei",
@@ -5941,6 +5959,15 @@
         "validity_unconfirmed"
       ],
       "source_url": "https://www.sudameris.com.py/personas/beneficios/nissei"
+    },
+    {
+      "id": "c87138c8fef3de4b",
+      "bank": "Sudameris",
+      "merchant": "Red Week – Sudameris GO",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/red-week-sudameris-go"
     },
     {
       "id": "2da3024a6a0d70eb",

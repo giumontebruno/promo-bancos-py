@@ -1,10 +1,10 @@
 {
   "status": "partial",
-  "catalog_discovered": 64,
+  "catalog_discovered": 65,
   "skipped": [
     {
-      "id": "564",
-      "title": "CASA DE CUBIERTAS",
+      "id": "563",
+      "title": "PROMO PEAJE",
       "reason": "new_campaign_requires_review"
     },
     {
@@ -13,8 +13,13 @@
       "reason": "new_campaign_requires_review"
     },
     {
-      "id": "563",
-      "title": "PROMO PEAJE",
+      "id": "564",
+      "title": "CASA DE CUBIERTAS",
+      "reason": "new_campaign_requires_review"
+    },
+    {
+      "id": "565",
+      "title": "PROMO FIN DE AÑO",
       "reason": "new_campaign_requires_review"
     },
     {
@@ -63,14 +68,14 @@
       "reason": "PDF omite el año de vigencia (1 septiembre a 31 diciembre)."
     },
     {
-      "id": "561",
-      "title": "HIPER COLONIAS UNIDAS - AGRODINÁMICA",
+      "id": "566",
+      "title": "BOUTIQUE DEYSI",
       "reason": "new_campaign_requires_review"
     }
   ],
   "coverage_complete": false,
   "reason": "All 58 initial cards individually reviewed. Missing-year and wrong-merchant documents quarantined; changed/new campaigns require review.",
   "bank": "bancop",
-  "attempted_at": "2026-12-09T22:23:41.105206+00:00",
+  "attempted_at": "2026-12-11T00:03:19.471730+00:00",
   "rows": 66
 }
