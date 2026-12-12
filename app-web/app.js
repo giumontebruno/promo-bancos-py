@@ -35,7 +35,7 @@ function addReviewedRows(base, additions) {
   })];
 }
 
-function appendVerifiedDecember(base) { const bnf = globalThis.PaybackBnfDecember?.add(base) || base; return globalThis.PaybackBasaShopping?.add(bnf) || bnf; }
+function appendVerifiedBankOffers(base) { const bnf = globalThis.PaybackBnfDecember?.add(base) || base; const basa = globalThis.PaybackBasaShopping?.add(bnf) || bnf; return globalThis.PaybackFamiliarTravel?.add(basa) || basa; }
 
 function appendReviewedPromotions(base, additions) {
   // A live listing or explicit withholding from the shared refresh takes precedence.
@@ -3456,7 +3456,7 @@ async function loadPromotions() {
     state.lastUpdated = manifest.generated_at || "";
     state.favoriteAliases = manifest.favorite_aliases || {};
   }
-  state.promotions = uniquePromos(PaybackEligibility.apply(PaybackCampaigns.apply(appendVerifiedDecember(appendReviewedPromotions(await response.json(), review?.promotions || [])).map(promo => globalThis.PaybackGnbChristmas?.apply(promo) || promo).flatMap(promo => globalThis.PaybackMerchantSchedules?.expand(promo) || [promo]).flatMap(promo => globalThis.PaybackAtlasShopping?.expand(promo) || [promo]))).filter(promo => isDisplayablePromotion(promo) && promo.source_verification !== "unconfirmed" && !promo.terms?.conflicting_dates && promo.terms?.ends_on >= PaybackDates.today()));
+  state.promotions = uniquePromos(PaybackEligibility.apply(PaybackCampaigns.apply(appendVerifiedBankOffers(appendReviewedPromotions(await response.json(), review?.promotions || [])).map(promo => globalThis.PaybackGnbChristmas?.apply(promo) || promo).flatMap(promo => globalThis.PaybackMerchantSchedules?.expand(promo) || [promo]).flatMap(promo => globalThis.PaybackAtlasShopping?.expand(promo) || [promo]))).filter(promo => isDisplayablePromotion(promo) && promo.source_verification !== "unconfirmed" && !promo.terms?.conflicting_dates && promo.terms?.ends_on >= PaybackDates.today()));
   populatePilotCards();
   state.favorites = normalizeFavoriteIds(state.favorites);
   if (!window.PaybackBeta?.current) saveStoredJson(STORAGE_KEYS.favorites, [...state.favorites]);
