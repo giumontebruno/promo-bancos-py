@@ -2436,7 +2436,7 @@
     if (!promo.gnb702Merchants || query.length < 3) return [];
     return promo.gnb702Merchants
       .map(([key, merchant]) => ({key, merchant}))
-      .filter(({key}) => (" " + key + " ").includes(" " + query + " "))
+      .filter(({key, merchant}) => (" " + key + " ").includes(" " + query + " ") || merchant.exactSearchAliases?.includes(query))
       .sort((a, b) => (b.key === query) - (a.key === query))
       .map(({merchant}) => merchant);
   }

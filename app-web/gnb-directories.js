@@ -631,7 +631,7 @@
 ["instituto sagrada familia","INSTITUTO SAGRADA FAMILIA"],
 ["inst sup san patricio de irl del norte","INST SUP SAN PATRICIO DE IRL DEL NORTE"],
  ];
- const educationIndex=education.map(([key,name])=>[key,{name,scopes:["Según el listado oficial; no incluye automáticamente todas las sedes"]}]);
+ const educationIndex=education.map(([key,name])=>[key,{name,...(key==="universidad central del py"?{exactSearchAliases:["universidad central del paraguay"]}:{}),scopes:["Según el listado oficial; no incluye automáticamente todas las sedes"]}]);
  const base="https://www.beneficiosbancognb.com.py/";
  const configs={
   ff90f5c159ceaa37:[14,"3655_listado-de-comercios-agencia-de-viajes-2026.pdf",travel,18],
