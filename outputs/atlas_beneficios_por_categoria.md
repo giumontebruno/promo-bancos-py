@@ -2,7 +2,7 @@
 
 Fuente: https://www.bancoatlas.com.py/web/beneficios
 
-Total de beneficios: 41
+Total de beneficios: 44
 
 ## Bienestar
 
@@ -37,14 +37,16 @@ Total de beneficios: 41
 | Beneficios Spa y Peluquerías | 25% de reintegro; 20% de reintegro | Todos los Sábados | Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjeta de crédito Visa Infinite, Gs. 800.000 para tarjetas de crédito Visa Signature y Mastercard Black y Gs. 500.000 para tarjetas de crédito Clásica y  |
 | Biggie Farma | 20% de descuento; +10% de reintegro | Todos los Lunes | Monto mínimo de compra Gs. 50.000.Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Visa Signature y Mastercard Black, Gs. 500.000 para tarjetas de crédito Clásica y Oro |
 | Bodega Boutique | 25% de reintegro; 20% de reintegro | 29 y 30 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 para TC Visa Infinite y Gs. 2.000.000 para TC Visa Signature, Mastercard Black, Visa Clásica y Visa Oro. Válido para transacciones realizadas a través del POS  |
+| Corazón de melón | 20% de reintegro; 6 cuotas sin intereses | 17 al 23 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 para TC Visa Infinite y Gs. 1.800.000 para TC MasterCard Black, Visa Signature, Oro y Clásicas. La cantidad de cuotas debe ser solicitada en caja para compras  |
 | DG Market | 25% de reintegro; 20% de reintegro | 21 al 23 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 para TC Visa Infinite y Gs. 2.000.000 para TC Visa Signature, Mastercard Black, Visa Clásica y Visa Oro. Válido para transacciones realizadas a través del POS  |
 | Estaciones de Servicio | 25% de reintegro; 20% de reintegro | Todos los Martes | Mínimo de compra Gs. 200.000. Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Visa Signature y Mastercard Black, Gs. 700.000 para tarjetas de crédito Clásica y Oro en  |
 | Impuestos al día | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas se solicita en caja, hasta 12 cuotas sin intereses para compras a partir de Gs. 1.000.000 a través del POS de la Red Infonet en comercios adheridos a los rubros mencionados. Beneficio exclusivo para |
-| Johnnie Walker delSol | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 23 al 31 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 para TC Visa Signature delSol y Gs. 1.000.000 para TC Visa Clásica delSol. Válido para transacciones realizadas a través del POS de la Red Infonet. Se excluyen |
+| Johnnie Walker | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 23 al 31 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 2.000.000 para TC Visa Infinite y Gs. 1.000.000 para TC MasterCard Black, Visa Signature, Oro y Clásicas. Válido para transacciones realizadas a través del POS de la Red |
 | L'uomo | 6 cuotas sin intereses | Todos los días | Desde 2026-06-01 hasta 2026-12-31 |
 | Pinedo Shopping | 20% de descuento; 3 cuotas sin intereses | Todos los viernes | El descuento se realiza en caja. La cantidad de cuotas se solicita en caja, hasta 3 cuotas sin intereses para compras a partir de Gs. 200.000 a través del POS de la Red Infonet. Aplica para tiendas adheridas a la promoci |
 | Promo Verano | 25% de reintegro; 20% de reintegro | del 5 de diciembre al 14 de febrero | Monto mínimo de compra Gs. 50.000. Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Gs. 800.000 para tarjetas Visa Signature y Mastercard Black y Gs. 400.000 para tarje |
 | Promo Verano | 25% de reintegro; 20% de reintegro | 5 de diciembre al 14 de febrero | Mínimo de compra para todas las afinidades Gs. 200.000. Tope de compra acumulado para cuenta de tarjeta Gs. 1.000.000 para TC Visa Infinite, Gs. 800.000 para TC MasterCard Black y Visa Signature, Gs. 500.000 para TC Visa |
+| TiquiLand | 20% de reintegro; 6 cuotas sin intereses | 17 al 23 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 para TC Visa Infinite y Gs. 1.800.000 para TC MasterCard Black, Visa Signature, Oro y Clásicas. La cantidad de cuotas debe ser solicitada en caja para compras  |
 | delSol | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas debe ser solicitada en caja para compras a partir de Gs. 200.000 y transacciones realizadas a través del POS de la red Infonet. Promoción válida todos los días para tarjetas afinidad delSol en todos |
 
 ## Hogar
@@ -67,6 +69,7 @@ Total de beneficios: 41
 |---|---|---|---|
 | H&M | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas se solicita en caja para compras a partir de Gs. 1.000.000 para compras realizadas a través del POS de la Red Infonet .Válido para las sucursales de Paseo La Galería, Distrito Perseverancia y su E-  |
 | Miércoles Mariscal | 20% de descuento; Hasta 3 cuotas sin intereses | Todos los Miércoles | El descuento se realiza en caja. Aplica para tiendas adheridas a la promoción y pagos realizados a través del POS de la Red Infonet. La cantidad de cuotas se solicita en caja, hasta 3 cuotas sin intereses para compras a  |
+| Navidad Anticipada | 30% de descuento; +10% de reintegro; 12 cuotas sin intereses | 10 al 14 de diciembre | El descuento se aplica en caja. Tope de compra para el reintegro acumulado por cuenta de tarjeta Gs. 10.000.000 en el conjunto de locales adheridos. La cantidad de cuotas debe ser solicitado en caja para compras a partir |
 | Sfera | 20% de reintegro; Exclusivo para pagos con QR; 12 cuotas sin intereses | Todos los Sábados | Valido para la tienda Sfera de Distrito Perseverancia. Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 para las tarjetas de crédito Visa Infinite, Visa Signature, Mastercard Black, Visa Clásica y Visa Oro. P |
 
 ## Supermercados

@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-10T23:55:32.277849+00:00",
+  "checked_at": "2026-12-12T00:20:49.676501+00:00",
   "source": "GNB card catalog displayed in Chrome; representation checked against reviewed app data",
-  "total_source_cards": 193,
-  "already_represented_source_cards": 188,
+  "total_source_cards": 182,
+  "already_represented_source_cards": 177,
   "source_cards_not_yet_in_app": [
     688,
     52,
@@ -24,11 +24,6 @@
     {
       "id": 414,
       "name": "Delimarket",
-      "flags": "source_start_date_stale"
-    },
-    {
-      "id": 426,
-      "name": "Universidades",
       "flags": "source_start_date_stale"
     },
     {

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T00:03:46.069290+00:00",
-  "promotion_count": 4510,
+  "generated_at": "2026-12-12T00:29:41.138642+00:00",
+  "promotion_count": 4502,
   "banks": [
     "Atlas",
     "BNF",
@@ -748,8 +748,6 @@
     "aaa195def32729e7": "b0cba8ecc760973e",
     "d219155b536469b7": "f110f596cd079972",
     "2a5fb9213ecea3c1": "8104f6ef015ed9d5",
-    "da8236378ceeab89": "41d5c0d463e4e232",
-    "887d5445bdf170f9": "1386d72122933057",
     "0fe589e188ff1c0f": "fbc04b6d36368401",
     "bffd03adf51fa1d7": "775cad7539d4721b",
     "b5778f8974e900a1": "7eaf15691962e5c2",
@@ -787,7 +785,6 @@
     "14175a82cfb6803d": "c90772321ea3f872",
     "e245d22e6772daa2": "4c957c7e4cd6a1cd",
     "fddf6bb44f70c131": "2229aa69e5bb0f5c",
-    "e658363f92c16334": "a90ba59f52b96139",
     "5755b9610c4fdd89": "d20584c94c861ffe",
     "1c58e73cdc94d9ed": "50be00a8c9d40aa7",
     "871c77e0b01bb6fa": "48f8214d5d136173",
@@ -4782,6 +4779,146 @@
       "merchant_name": "Días M Navidad",
       "source_url": "https://www.bancoatlas.com.py/web//Historia_Adheridos_VIERNES.jpg",
       "last_known_ends_on": null
+    },
+    "5d2d29fb61706dde": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Johnnie Walker delSol",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "1d24e10e1e7e0221": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Tu Almacén FD",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/128",
+      "last_known_ends_on": "2026-12-25"
+    },
+    "677628dbac8a50f2": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Tu Almacén FD",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/128",
+      "last_known_ends_on": "2026-12-25"
+    },
+    "921178a26ce8d627": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Tu Almacén FD",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/128",
+      "last_known_ends_on": "2026-12-25"
+    },
+    "ef03a990b9127197": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Ares",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/692",
+      "last_known_ends_on": "2027-01-25"
+    },
+    "1cf0de04057cfc54": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Ares",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/692",
+      "last_known_ends_on": "2027-01-25"
+    },
+    "41d5c0d463e4e232": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "BM Comercial",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/649",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "1386d72122933057": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Baume",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/650",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "328037b38d8ec700": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Boxes Casual Shoes",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/110",
+      "last_known_ends_on": "2026-12-26"
+    },
+    "0987fc3e4d4f8299": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Boxes Casual Shoes",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/110",
+      "last_known_ends_on": "2026-12-26"
+    },
+    "696a2f2dbe1ed98c": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Boxes Casual Shoes",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/110",
+      "last_known_ends_on": "2026-12-26"
+    },
+    "b04baa733f449427": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Cerogrado",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/603",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "8e3ed254742b2023": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Cerogrado",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/603",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "97ffc2216b3569d1": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Gun´s Urban Wear",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/682",
+      "last_known_ends_on": "2027-01-28"
+    },
+    "6504f7e902531548": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Gun´s Urban Wear",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/682",
+      "last_known_ends_on": "2027-01-28"
+    },
+    "a90ba59f52b96139": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Liberato",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/671",
+      "last_known_ends_on": "2027-01-29"
+    },
+    "7373b5cb1391b352": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Moni Shuss",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/684",
+      "last_known_ends_on": "2027-01-15"
+    },
+    "cb87887457268628": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Moni Shuss",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/684",
+      "last_known_ends_on": "2027-01-15"
+    },
+    "8b176df9d9e9489f": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Tienda Piccolino",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/299",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "19d0d1ca4db971d1": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Tienda Piccolino",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/299",
+      "last_known_ends_on": "2026-12-31"
     }
   },
   "schema_version": 2

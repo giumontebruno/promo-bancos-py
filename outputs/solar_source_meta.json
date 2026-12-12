@@ -1,6 +1,6 @@
 {
   "status": "partial",
-  "catalog_discovered": 32,
+  "catalog_discovered": 33,
   "catalog_reviewed": 29,
   "catalog_review_complete": false,
   "verified_campaigns": 17,
@@ -10,6 +10,10 @@
     {
       "id": 101,
       "status": "verified"
+    },
+    {
+      "id": 137,
+      "status": "new_campaign_requires_review"
     },
     {
       "id": 136,
@@ -138,6 +142,10 @@
   ],
   "skipped": [
     {
+      "id": 137,
+      "reason": "new_campaign_requires_review"
+    },
+    {
       "id": 136,
       "reason": "new_campaign_requires_review"
     },
@@ -201,6 +209,6 @@
   "coverage_complete": false,
   "reason": "All known catalog campaigns individually reviewed; expired/ineligible and specific ambiguous campaigns excluded. Changed sources fail closed.",
   "bank": "solar",
-  "attempted_at": "2026-12-11T00:03:38.473885+00:00",
+  "attempted_at": "2026-12-12T00:29:29.652252+00:00",
   "rows": 51
 }

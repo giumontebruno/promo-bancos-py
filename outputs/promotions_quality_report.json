@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-11T00:03:46.069290+00:00",
-  "input_count": 3296,
-  "promotion_count": 4510,
-  "duplicates_removed": -1214,
+  "generated_at": "2026-12-12T00:29:41.138642+00:00",
+  "input_count": 3283,
+  "promotion_count": 4502,
+  "duplicates_removed": -1219,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -583,8 +583,6 @@
     "aaa195def32729e7": "b0cba8ecc760973e",
     "d219155b536469b7": "f110f596cd079972",
     "2a5fb9213ecea3c1": "8104f6ef015ed9d5",
-    "da8236378ceeab89": "41d5c0d463e4e232",
-    "887d5445bdf170f9": "1386d72122933057",
     "0fe589e188ff1c0f": "fbc04b6d36368401",
     "bffd03adf51fa1d7": "775cad7539d4721b",
     "b5778f8974e900a1": "7eaf15691962e5c2",
@@ -622,7 +620,6 @@
     "14175a82cfb6803d": "c90772321ea3f872",
     "e245d22e6772daa2": "4c957c7e4cd6a1cd",
     "fddf6bb44f70c131": "2229aa69e5bb0f5c",
-    "e658363f92c16334": "a90ba59f52b96139",
     "5755b9610c4fdd89": "d20584c94c861ffe",
     "1c58e73cdc94d9ed": "50be00a8c9d40aa7",
     "871c77e0b01bb6fa": "48f8214d5d136173",
@@ -1615,23 +1612,23 @@
     "e02bda946630a271": "820f8f6f97bf831c"
   },
   "by_bank": {
-    "Atlas": 63,
+    "Atlas": 66,
     "BNF": 142,
     "Bancop": 68,
     "Basa": 91,
     "Continental": 973,
     "Coop. Universitaria": 73,
     "Familiar": 420,
-    "GNB": 592,
-    "Interfisa": 218,
+    "GNB": 573,
+    "Interfisa": 219,
     "Itaú": 740,
     "Solar": 54,
-    "Sudameris": 380,
+    "Sudameris": 387,
     "ueno bank": 696
   },
   "issue_counts": {
-    "source_verification_pending": 375,
-    "limits_unconfirmed": 474,
+    "source_verification_pending": 382,
+    "limits_unconfirmed": 476,
     "validity_unconfirmed": 52,
     "multiple_purchase_limits": 340,
     "source_amount_conflict": 20,
@@ -1723,6 +1720,15 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
+      "id": "40d98bc3bef6abb2",
+      "bank": "Atlas",
+      "merchant": "Corazón de melón",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
       "id": "b7c2cef1917f3a65",
       "bank": "Atlas",
       "merchant": "DG Market",
@@ -1742,9 +1748,9 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
-      "id": "5d2d29fb61706dde",
+      "id": "15736bbf13c749f6",
       "bank": "Atlas",
-      "merchant": "Johnnie Walker delSol",
+      "merchant": "Johnnie Walker",
       "issues": [
         "validity_unconfirmed",
         "limits_unconfirmed"
@@ -1768,6 +1774,15 @@
         "validity_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web//Estaciones%20de%20servicio%20Promo%20Verano.jpg"
+    },
+    {
+      "id": "389a12a60df90cb4",
+      "bank": "Atlas",
+      "merchant": "TiquiLand",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
       "id": "5f25d91d35d7793d",
@@ -4604,16 +4619,6 @@
       "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20NICOLE%20NOVEDADES.pdf"
     },
     {
-      "id": "854db08c951c9c6c",
-      "bank": "Interfisa",
-      "merchant": "ROCKIT",
-      "issues": [
-        "source_verification_pending",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PROMOCIONES/BYC%20ROCKIT%203.pdf"
-    },
-    {
       "id": "0286e24458798298",
       "bank": "Interfisa",
       "merchant": "AVANZA DENTAL",
@@ -5905,6 +5910,33 @@
       "source_url": "https://www.sudameris.com.py/personas/beneficios/black-shopping-weekend-noviembre-2026"
     },
     {
+      "id": "5a69fcf090f4b8ae",
+      "bank": "Sudameris",
+      "merchant": "Calle 11",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/calle-11"
+    },
+    {
+      "id": "50882c3f73668979",
+      "bank": "Sudameris",
+      "merchant": "Carolina Zárate",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/carolina-zarate"
+    },
+    {
+      "id": "7ef07705e9d3b818",
+      "bank": "Sudameris",
+      "merchant": "Hugo Boss",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/hugo-boss"
+    },
+    {
       "id": "cf2fdd843d4f1d57",
       "bank": "Sudameris",
       "merchant": "Impacto home",
@@ -5912,6 +5944,15 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.sudameris.com.py/personas/beneficios/impacto"
+    },
+    {
+      "id": "1790a65eb95bb5c5",
+      "bank": "Sudameris",
+      "merchant": "JANIE AND JACK",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/janie-and-jack"
     },
     {
       "id": "cdee4fe3f20bf0ae",
@@ -5930,6 +5971,15 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.sudameris.com.py/personas/beneficios/lineas-interiores"
+    },
+    {
+      "id": "e83843182d6489d8",
+      "bank": "Sudameris",
+      "merchant": "LOFTMARKS",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/loftmarks"
     },
     {
       "id": "efd35f36432b2546",
@@ -5988,6 +6038,15 @@
       "source_url": "https://www.sudameris.com.py/beneficios/destacado/928/detalle"
     },
     {
+      "id": "274f5273576fc3a5",
+      "bank": "Sudameris",
+      "merchant": "SAX",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/sax"
+    },
+    {
       "id": "60aa1a077736b630",
       "bank": "Sudameris",
       "merchant": "SAX – Fashion sale",
@@ -6022,6 +6081,15 @@
         "validity_unconfirmed"
       ],
       "source_url": "https://www.sudameris.com.py/beneficios/destacado/650/detalle"
+    },
+    {
+      "id": "fce89eeee0ccd869",
+      "bank": "Sudameris",
+      "merchant": "Óptica uno",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/optica-uno"
     },
     {
       "id": "133178b0d6a1e722",
@@ -9704,6 +9772,16 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.ueno.com.py/wp-content/uploads/2026/10/Beneficio-de-Reintegro-BLACK-VIAJES-_-NOV-2026v1.pdf"
+    },
+    {
+      "id": "854db08c951c9c6c",
+      "bank": "Interfisa",
+      "merchant": "ROCKIT",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PROMOCIONES/BYC%20ROCKIT%203.pdf"
     },
     {
       "id": "151ed079a7e986f6",
