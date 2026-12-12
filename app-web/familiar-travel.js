@@ -2280,7 +2280,7 @@
       benefit_type:"cuotas_sin_intereses",benefit_summary:"Hasta "+installments+" cuotas sin intereses",
       percentages:[],verified_cards:card,offer_label:card,
       raw_detail:scope+" "+exclusions[0],caps_and_minimums:"",
-      validity:"Desde 2026-01-01 hasta 2026-12-31",promotion_days:["todos los dias"],day_text:"Todos los días",
+      validity:"Desde 2026-01-01 hasta 2026-12-31",promotion_days:["lunes","martes","miércoles","jueves","viernes","sábado","domingo"],day_text:"Todos los días",
       source_url:source,source_page_url:source,source_document_url:pdf,source_verification:"verified",
       month_days:[],ordinal_weekdays:[],last_days_of_month:0,gnb702Merchants:merchants,
       terms:{version:1,starts_on:start,ends_on:end,conflicting_dates:false,cards:[card],limits:[],
