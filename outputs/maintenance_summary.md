@@ -1,10 +1,10 @@
 ## Payback daily maintenance
 
-Catalog: 2026-12-12T00:29:41.138642+00:00 · 4502 records
+Catalog: 2026-12-12T23:14:19.351554+00:00 · 4502 records
 Data commit: allowed (partial coverage may remain)
 Health: attention required
 
-Records added: 12; modified: 607; removed: 20. Removed does not necessarily mean expired.
+Records added: 0; modified: 603; removed: 0. Removed does not necessarily mean expired.
 
 - WARNING: GNB: no complete successful retrieval within 36 hours.
 - WARNING: GNB: partial; coverage is not complete.
@@ -30,7 +30,6 @@ Records added: 12; modified: 607; removed: 20. Removed does not necessarily mean
 - WARNING: ueno bank: no complete successful retrieval within 36 hours.
 - WARNING: ueno bank: failed; coverage is not complete.
 - WARNING: ueno bank: no complete successful extraction within 72 hours.
-- WARNING: Basa: no complete successful retrieval within 36 hours.
 - WARNING: Basa: partial; coverage is not complete.
 - WARNING: Basa: no complete successful extraction within 72 hours.
 - WARNING: Interfisa: partial; coverage is not complete.
