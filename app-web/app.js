@@ -818,6 +818,7 @@ function getMainBenefit(promo, variant = null) {
 }
 
 function getBenefitLines(promo, variant = null) {
+  if (promo.bank === "Atlas" && promo.gnb702Merchants && /^Hasta \d+ cuotas sin intereses$/i.test(promo.benefit_summary || "")) return [promo.benefit_summary];
   if (promo.bank === "Continental" && promo.campaign_name === "Financiación" &&
       promo.benefit_type === "cuotas_sin_intereses" &&
       /^Hasta \d+ cuotas sin intereses$/i.test(promo.benefit_summary || "")) return [promo.benefit_summary];
@@ -3452,7 +3453,7 @@ async function loadPromotions() {
     state.lastUpdated = manifest.generated_at || "";
     state.favoriteAliases = manifest.favorite_aliases || {};
   }
-  state.promotions = uniquePromos(PaybackEligibility.apply(PaybackCampaigns.apply(appendReviewedPromotions(await response.json(), review?.promotions || []).map(promo => globalThis.PaybackGnbChristmas?.apply(promo) || promo).flatMap(promo => globalThis.PaybackMerchantSchedules?.expand(promo) || [promo]))).filter(promo => isDisplayablePromotion(promo) && promo.source_verification !== "unconfirmed" && !promo.terms?.conflicting_dates && promo.terms?.ends_on >= PaybackDates.today()));
+  state.promotions = uniquePromos(PaybackEligibility.apply(PaybackCampaigns.apply(appendReviewedPromotions(await response.json(), review?.promotions || []).map(promo => globalThis.PaybackGnbChristmas?.apply(promo) || promo).flatMap(promo => globalThis.PaybackMerchantSchedules?.expand(promo) || [promo]).flatMap(promo => globalThis.PaybackAtlasShopping?.expand(promo) || [promo]))).filter(promo => isDisplayablePromotion(promo) && promo.source_verification !== "unconfirmed" && !promo.terms?.conflicting_dates && promo.terms?.ends_on >= PaybackDates.today()));
   populatePilotCards();
   state.favorites = normalizeFavoriteIds(state.favorites);
   if (!window.PaybackBeta?.current) saveStoredJson(STORAGE_KEYS.favorites, [...state.favorites]);

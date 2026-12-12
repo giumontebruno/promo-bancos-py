@@ -1,0 +1,60 @@
+[
+  {
+    "id": "e5e058339b15df8e",
+    "bank": "Atlas",
+    "source_url": "https://www.bancoatlas.com.py/web/Tiendas%20adheridas%20Pinedo.jpg",
+    "merchant_name": "Pinedo Shopping",
+    "promotion_days": [
+      "viernes"
+    ],
+    "terms": {
+      "version": 1,
+      "starts_on": "2026-03-20",
+      "ends_on": "2027-02-26",
+      "conflicting_dates": false,
+      "limits": [],
+      "cards": [
+        "Tarjetas de crédito en tiendas adheridas El descuento se realiza en caja"
+      ],
+      "exclusions": [
+        "Se excluyen tarjetas de crédito prepagas, corporativas, gourmet card y gift card"
+      ],
+      "additional": [
+        "La cantidad de cuotas se solicita en caja, hasta 3 cuotas sin intereses para compras a partir de Gs. 200.000 a través del POS de la Red Infonet"
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% de descuento; 3 cuotas sin intereses",
+    "raw_detail": "con tarjetas de crédito en tiendas adheridas El descuento se realiza en caja. La cantidad de cuotas se solicita en caja, hasta 3 cuotas sin intereses para compras a partir de Gs. 200.000 a través del POS de la Red Infonet. Aplica para tiendas adheridas a la promoción. Beneficio exclusivo para consumo personal. Vigente todos los viernes, a partir del 20 de marzo de 2026 al 26 de febrero de 2027. Se excluyen tarjetas de crédito prepagas, corporativas, gourmet card y gift card."
+  },
+  {
+    "id": "9719137a3d56ccbb",
+    "bank": "Atlas",
+    "source_url": "https://www.bancoatlas.com.py/web/Tiendas%20adheridas%20Mariscal.jpg",
+    "merchant_name": "Miércoles Mariscal",
+    "promotion_days": [
+      "miércoles"
+    ],
+    "terms": {
+      "version": 1,
+      "starts_on": "2026-02-04",
+      "ends_on": "2027-01-27",
+      "conflicting_dates": false,
+      "limits": [],
+      "cards": [
+        "Tarjetas de crédito El descuento se realiza en caja"
+      ],
+      "exclusions": [
+        "Se excluyen tarjetas de crédito prepagas, corporativas, gourmet card y gift card"
+      ],
+      "additional": [
+        "Aplica para tiendas adheridas a la promoción y pagos realizados a través del POS de la Red Infonet"
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% de descuento; Hasta 3 cuotas sin intereses",
+    "raw_detail": "con tarjetas de crédito El descuento se realiza en caja. Aplica para tiendas adheridas a la promoción y pagos realizados a través del POS de la Red Infonet. La cantidad de cuotas se solicita en caja, hasta 3 cuotas sin intereses para compras a partir de Gs. 200.000. Vigente todos los miércoles, a partir del 4 de febrero de 2026 al 27 de enero de 2027. Se excluyen tarjetas de crédito prepagas, corporativas, gourmet card y gift card."
+  }
+]
