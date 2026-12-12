@@ -1,0 +1,276 @@
+[
+  {
+    "id": "25e28165f24c6588",
+    "bank": "Continental",
+    "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1",
+    "merchant_name": "Delimarket - Miércoles de Supermercados",
+    "raw_detail": "Los miércoles, en Delimarket. - 25% de reintegro, con Black, Infinite y Privilege. - 20% de reintegro, con Dinelco, Clásica, Oro. Límite de compra semanal de hasta Gs. 1.000.000 por cuenta de tarjeta, en conjunto para todos los supermercados adheridos a la promoción de \"Miércoles de Supermercados\". Además, todos los días: - Hasta 18 cuotas sin intereses. Límite de compra mensual de hasta Gs. 50.000.000 por cuenta de tarjeta. Válido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco. Aplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR. No aplica para pagos online, a través de links de pago o POS virtuales. Vigente hasta el 31 de diciembre de 2026. (*) No aplica para compras en patios de comida. (*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal. No acumulable con otras promociones. ( ) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente.\" ( *) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos. ( ) Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
+    "benefit_type": "reintegro",
+    "benefit_summary": "20%; Hasta 18 cuotas sin intereses; 25% de reintegro; 20% de reintegro",
+    "promotion_days": [
+      "lunes",
+      "martes",
+      "miércoles",
+      "jueves",
+      "viernes",
+      "sábado",
+      "domingo"
+    ],
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-12-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "semanal",
+          "evidence": "Límite de compra semanal de hasta Gs. 1.000.000 por cuenta de tarjeta, en conjunto para todos los supermercados adheridos a la promoción de \"Miércoles de Supermercados\""
+        },
+        {
+          "kind": "purchase",
+          "amount": 50000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Límite de compra mensual de hasta Gs. 50.000.000 por cuenta de tarjeta"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Continental"
+      ],
+      "exclusions": [
+        "No aplica para pagos online, a través de links de pago o POS virtuales",
+        "No aplica para compras en patios de comida"
+      ],
+      "additional": [
+        "Exclusivo en POS Dinelco",
+        "Aplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR"
+      ],
+      "issues": [
+        "multiple_purchase_limits"
+      ],
+      "status": "needs_review"
+    }
+  },
+  {
+    "id": "cd051846e780891d",
+    "bank": "Continental",
+    "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1",
+    "merchant_name": "La Bomba Supermercados - Miércoles de Supermercados",
+    "raw_detail": "Los miércoles, en La Bomba Supermercados. - 20% de reintegro, pagando con las tarjetas de crédito Continental. Límite de compra semanal de hasta Gs. 1.000.000 por cuenta de tarjeta, en conjunto para todos los supermercados adheridos a la promoción de \"Miércoles de Supermercados\". Además, todos los días: - Hasta 6 cuotas sin intereses. Límite de compra mensual de hasta Gs. 50.000.000 por cuenta de tarjeta. Válido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco. Aplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR. No aplica para pagos online, a través de links de pago o POS virtuales. Vigente hasta el 30 de diciembre de 2026. (*) No aplica para compras en patios de comida. (*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal. No acumulable con otras promociones. ( ) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente. ( *) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos. ( ) Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
+    "benefit_type": "reintegro",
+    "benefit_summary": "20%; Hasta 6 cuotas sin intereses; 20% de reintegro",
+    "promotion_days": [
+      "lunes",
+      "martes",
+      "miércoles",
+      "jueves",
+      "viernes",
+      "sábado",
+      "domingo"
+    ],
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-12-30",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "semanal",
+          "evidence": "Límite de compra semanal de hasta Gs. 1.000.000 por cuenta de tarjeta, en conjunto para todos los supermercados adheridos a la promoción de \"Miércoles de Supermercados\""
+        },
+        {
+          "kind": "purchase",
+          "amount": 50000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Límite de compra mensual de hasta Gs. 50.000.000 por cuenta de tarjeta"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Continental"
+      ],
+      "exclusions": [
+        "No aplica para pagos online, a través de links de pago o POS virtuales",
+        "No aplica para compras en patios de comida"
+      ],
+      "additional": [
+        "Exclusivo en POS Dinelco",
+        "Aplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR"
+      ],
+      "issues": [
+        "multiple_purchase_limits"
+      ],
+      "status": "needs_review"
+    }
+  },
+  {
+    "id": "572903aafb76889d",
+    "bank": "Continental",
+    "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1",
+    "merchant_name": "Stock Supermercados - Miércoles de Supermercados",
+    "raw_detail": "Los miércoles, en Stock Supermercados. - 20% de reintegro. Límite de compra semanal de hasta Gs. 1.000.000 por cuenta de tarjeta, en conjunto para todos los supermercados adheridos a la promoción de \"Miércoles de Supermercados\". Además, todos los días: - Hasta 18 cuotas sin intereses. Límite de compra mensual de hasta Gs. 50.000.000 por cuenta de tarjeta. Válido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco. Aplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR. No aplica para pagos online, a través de links de pago o POS virtuales. Vigente hasta el 31 de diciembre de 2026. (*) No aplica para compras en patios de comida. (*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal. No acumulable con otras promociones. ( ) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente. ( *) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos. ( ) Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
+    "benefit_type": "reintegro",
+    "benefit_summary": "20%; Hasta 18 cuotas sin intereses; 20% de reintegro",
+    "promotion_days": [
+      "lunes",
+      "martes",
+      "miércoles",
+      "jueves",
+      "viernes",
+      "sábado",
+      "domingo"
+    ],
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-12-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "semanal",
+          "evidence": "Límite de compra semanal de hasta Gs. 1.000.000 por cuenta de tarjeta, en conjunto para todos los supermercados adheridos a la promoción de \"Miércoles de Supermercados\""
+        },
+        {
+          "kind": "purchase",
+          "amount": 50000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Límite de compra mensual de hasta Gs. 50.000.000 por cuenta de tarjeta"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Continental"
+      ],
+      "exclusions": [
+        "No aplica para pagos online, a través de links de pago o POS virtuales",
+        "No aplica para compras en patios de comida"
+      ],
+      "additional": [
+        "Exclusivo en POS Dinelco",
+        "Aplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR"
+      ],
+      "issues": [
+        "multiple_purchase_limits"
+      ],
+      "status": "needs_review"
+    }
+  },
+  {
+    "id": "861711f1939249eb",
+    "bank": "Continental",
+    "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1",
+    "merchant_name": "Supermercado Salemma - Miércoles de supermercados",
+    "raw_detail": "Los miércoles, en Supermercados Salemma. - 30% de reintegro. Límite de compra semanal de hasta Gs. 1.000.000 por cuenta de tarjeta, en conjunto para todos los supermercados adheridos a la promoción de \"Miércoles de Supermercados\". Además, todos los días: - Hasta 12 cuotas sin intereses. Límite de compra mensual de hasta Gs. 50.000.000 por cuenta de tarjeta. Válido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco y Dinelco Checkout. Aplica para compras o pagos presenciales vía POS físico, con tarjeta física o QR, y para compras online realizadas a través de Dinelco Checkout. Vigente hasta el 07 de abril de 2027. Sucursales: - Asunción - San Lorenzo - Ciudad del Este (*) No aplica para compras en patios de comida. (*) No participan las tarjetas Prepagas, Gourmet Card ni Cabal. No acumulable con otras promociones. ( ) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente. ( *) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos. ( ) Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
+    "benefit_type": "reintegro",
+    "benefit_summary": "30%; Hasta 12 cuotas sin intereses; 30% de reintegro",
+    "promotion_days": [
+      "lunes",
+      "martes",
+      "miércoles",
+      "jueves",
+      "viernes",
+      "sábado",
+      "domingo"
+    ],
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2027-04-07",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "semanal",
+          "evidence": "Límite de compra semanal de hasta Gs. 1.000.000 por cuenta de tarjeta, en conjunto para todos los supermercados adheridos a la promoción de \"Miércoles de Supermercados\""
+        },
+        {
+          "kind": "purchase",
+          "amount": 50000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Límite de compra mensual de hasta Gs. 50.000.000 por cuenta de tarjeta"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Continental"
+      ],
+      "exclusions": [
+        "No aplica para compras en patios de comida"
+      ],
+      "additional": [
+        "Exclusivo en POS Dinelco y Dinelco Checkout",
+        "Aplica para compras o pagos presenciales vía POS físico, con tarjeta física o QR, y para compras online realizadas a través de Dinelco Checkout"
+      ],
+      "issues": [
+        "multiple_purchase_limits"
+      ],
+      "status": "needs_review"
+    }
+  },
+  {
+    "id": "2714e6eeb09f82d8",
+    "bank": "Continental",
+    "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1",
+    "merchant_name": "Superseis - Miércoles de Supermercados",
+    "raw_detail": "Los miércoles, en Superseis. - 20% de reintegro. Límite de compra semanal de hasta Gs. 1.000.000 por cuenta de tarjeta, en conjunto para todos los supermercados adheridos a la promoción de \"Miércoles de Supermercados\". Además, todos los días: - Hasta 18 cuotas sin intereses. Límite de compra mensual de Gs. 50.000.000 por cuenta de tarjeta. Válido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco. Aplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR. No aplica para pagos online, a través de links de pago o POS virtuales. Vigente hasta el 31 de diciembre de 2026. (*) No aplica para compras en patios de comida. (*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal. No acumulable con otras promociones. ( ) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente. ( *) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos. ( ) Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
+    "benefit_type": "reintegro",
+    "benefit_summary": "20%; Hasta 18 cuotas sin intereses; 20% de reintegro",
+    "promotion_days": [
+      "lunes",
+      "martes",
+      "miércoles",
+      "jueves",
+      "viernes",
+      "sábado",
+      "domingo"
+    ],
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-12-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "semanal",
+          "evidence": "Límite de compra semanal de hasta Gs. 1.000.000 por cuenta de tarjeta, en conjunto para todos los supermercados adheridos a la promoción de \"Miércoles de Supermercados\""
+        },
+        {
+          "kind": "purchase",
+          "amount": 50000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Límite de compra mensual de Gs. 50.000.000 por cuenta de tarjeta"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Continental"
+      ],
+      "exclusions": [
+        "No aplica para pagos online, a través de links de pago o POS virtuales",
+        "No aplica para compras en patios de comida"
+      ],
+      "additional": [
+        "Exclusivo en POS Dinelco",
+        "Aplica únicamente para compras o pagos presenciales vía POS físico, con tarjeta física o QR"
+      ],
+      "issues": [
+        "multiple_purchase_limits"
+      ],
+      "status": "needs_review"
+    }
+  }
+]

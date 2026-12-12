@@ -1100,7 +1100,11 @@ function percentNear(text, needles) {
 }
 
 function getPromoTitle(promo) {
-  return normalizeDisplayName(promo.merchant_name || promo.category || "Promoción");
+  const query = typeof state === "undefined" ? "" : state.query;
+  const names = globalThis.PaybackGnbChristmas?.merchantsForQuery(promo, query) || [];
+  const exact = names.find((row) => normalizeDayName(row.name) === normalizeDayName(query));
+  const actualMerchant = exact || (names.length === 1 ? names[0] : null);
+  return normalizeDisplayName(actualMerchant?.name || promo.merchant_name || promo.category || "Promoción");
 }
 
 function appliesToSelectedDay(promo, selectedDay, dateOverride = null) {
@@ -1216,6 +1220,7 @@ function matchesQuery(promo) {
     /farma|drugstore/.test(normalizeDayName(promo.merchant_name)) ? "farmacia" : "",
     promo.bank,
     promo.benefit_summary,
+    promo.campaign_name,
     promo.caps_and_minimums,
     promo.level_rules,
     promo.merchant_locations_or_group,
@@ -3444,7 +3449,7 @@ async function loadPromotions() {
     state.lastUpdated = manifest.generated_at || "";
     state.favoriteAliases = manifest.favorite_aliases || {};
   }
-  state.promotions = uniquePromos(PaybackEligibility.apply(PaybackCampaigns.apply(appendReviewedPromotions(await response.json(), review?.promotions || []).map(promo => globalThis.PaybackGnbChristmas?.apply(promo) || promo))).filter(promo => isDisplayablePromotion(promo) && promo.source_verification !== "unconfirmed" && !promo.terms?.conflicting_dates && promo.terms?.ends_on >= PaybackDates.today()));
+  state.promotions = uniquePromos(PaybackEligibility.apply(PaybackCampaigns.apply(appendReviewedPromotions(await response.json(), review?.promotions || []).map(promo => globalThis.PaybackGnbChristmas?.apply(promo) || promo).flatMap(promo => globalThis.PaybackMerchantSchedules?.expand(promo) || [promo]))).filter(promo => isDisplayablePromotion(promo) && promo.source_verification !== "unconfirmed" && !promo.terms?.conflicting_dates && promo.terms?.ends_on >= PaybackDates.today()));
   populatePilotCards();
   state.favorites = normalizeFavoriteIds(state.favorites);
   if (!window.PaybackBeta?.current) saveStoredJson(STORAGE_KEYS.favorites, [...state.favorites]);
