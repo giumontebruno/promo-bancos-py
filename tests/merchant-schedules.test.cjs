@@ -31,5 +31,5 @@ test("an exact merchant search displays the real GNB merchant, not the campaign 
   const ctx={state:{query:"TecnoStore"},PaybackGnbChristmas:gnb,normalizeDisplayName:x=>x,normalizeDayName:x=>String(x||"").toLowerCase()};
   vm.runInNewContext(js.slice(js.indexOf("function getPromoTitle("),js.indexOf("function appliesToSelectedDay(")),ctx);
   assert.equal(ctx.getPromoTitle(p),"TecnoStore");
-  ctx.state.query="";assert.equal(ctx.getPromoTitle(p),source.merchant_name);
+  ctx.state.query="";assert.equal(ctx.getPromoTitle(p),"Comercios adheridos");
 });

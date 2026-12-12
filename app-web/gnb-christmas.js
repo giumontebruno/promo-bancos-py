@@ -1250,10 +1250,1178 @@
 ["Paseo la Galería"]}];
   const norm = (value) => String(value || "").normalize("NFKD").replace(/\p{M}/gu, "")
     .toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-  const indexed = merchantData.map((merchant) => [norm(merchant.name), merchant]);
+  const routeData = [
+  {
+    "name": "836",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Acuarela",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Al Vuelo",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Almacen De Pizzas",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Almacen De Sushi",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Asia Pop",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Bar Leo",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Bar San Roque",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Bellini Pasta",
+    "scopes": [
+      "Paseo Carmelitas, Shopping del Sol, Shopping Mariscal, Paseo La Galería, Shopping Mariano, Shopping Pinedo, Shopping San Lorenzo, Fuente Shopping de Salemma, Shopping Multiplaza, Calle Palma, Sajonia y Estación Los Jardines Luque"
+    ]
+  },
+  {
+    "name": "Bolsi",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Brasa Y Leña",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Brujas Resto",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Bucca Pastas",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Burger King",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Cacerola",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Carlitos Ways",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Casa Lorenzo",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Chino Rich – Sushi & Wok",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Churrasquería America Grill Encarnación",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Cien Montaditos",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Costa Colón",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Del Vecchio",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Don Vito",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "El Café Frances – San Bernardino",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "El Legado",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "El Molino Confitería",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "El Toque Aleman Steak Haus",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Ese Lugar",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Fabric Sushi",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Frida",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Grosso",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Guay Rooftop",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Hanna Healthy Food",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Heladería Paris",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Hiroshima Asunción",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Hiroshima Encarnación",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Honey",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Il Capo – Pastas De Verdad",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Il Mercato Bellini",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Javorai",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Josephine De Talleyrand",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Juan Valdez",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Kessel",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Kessel Sky Bar",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Kfc",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "La Cabrera",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "La Casa Pederzani",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "La Cava – Hotel Villamorra Suites",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "La Estación – Restaurante Hotel La Candelaria",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "La Maria",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "La Nutry",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "La Paraguayita",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "La Piccola Romanaccio",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "La Preferida",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "La Vienesa",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Le Sommelier Bar Restaurante",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Lido Bar",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Margarita Resto Bar – Vista Alegre",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Maurice De Talleyrand",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Mburuvicha - Cde – Restaurante Hotel Acaray",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Mburuvicha - Encarnación – Restautante Hotel Casino Acaray",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Mc Donald´S",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Milord - Restaurante Del Hotel Mi Lord - Encarnación",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Morado",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Moshi Moshi",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Mostaza",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Mume Resto Bar",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Naturissima",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Negroni",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Ña Eustaquia",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Ña Virginia",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "O Gaucho",
+    "scopes": [
+      "Asunción",
+      "San Bernardino"
+    ]
+  },
+  {
+    "name": "Pan Y Circo Villarrica",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Papillon – Bella Vista",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Paraqvria – Restaurante Hotal La Misión",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "PAULISTA GRILL (Suc. San Martín y Suc. Fdo. de la Mora)",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Pederzani Caffè Bistro",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Pizza Hut",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Porchetta",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Puerto Pira",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Quattro D",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Rayuela Bistro",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Rodizio Churrasqueria",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Sabores De Mi Tierra",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "San Miguel- Asunción",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "San Miguel- Cde",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "San Pietro",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Sawasdee – Authentic Thai Cuisine",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Sbarro",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Shangri-La – Restaurant Chino",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Stilo Campo Grill",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Sul Brasil Churrasquería",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Sushi House",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Sushi Pop",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "TABERNA ESPAÑOLA (Las Mercedes)",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Takuare´E Resto – Restaurante Del Hotel Bisini - Cde",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Takuare´E Resto – Restaurante Del Hotel Dazzler",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Takuare´E Resto – Restaurante Del Hotel Esplendor",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Talleyrand",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Tempo Resto Colletion",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Terracota – Areguá",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Tgi Fridays",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "The Clover Pub",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Todo Rico Café & Comidas",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Toro Resto",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Tr Café Cotidiano Bar",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Treffen Bistró Fusión",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Tu Sushi",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Westfalia",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Xumaq",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  },
+  {
+    "name": "Yasyreta - Restaurante Del Hotel Guaraní",
+    "scopes": [
+      "Locales indicados en las bases"
+    ]
+  }
+];
+  const spaData = [
+  {
+    "name": "Adri Rolon Studio",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "AG Esthetic Center",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Amano Spa",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "AS Lab Color",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Ava Club",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Bacan Barberia y Peluquería",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Barberia Macuto",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Bellisima",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Bellmont Barbería",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Bendito Spa",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Biolaser Medicina Estética",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Bomo",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Bonica",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Bucci",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Carolina Zarate",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Centro Estético Jourdan",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Clínica Galego",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Coco Beauty Center",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Depelle",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Depyless",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Dermalaser",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Dermobeauty",
+    "scopes": [
+      "Casa Central, Paseo La Galería, Shopping del Sol, Barrio Jara, San Lorenzo, Fuente Shopping, Mburucuyá, Century Plaza, Barrio Herrera, Sajonia y Luque"
+    ]
+  },
+  {
+    "name": "Diana Apodaca",
+    "scopes": [
+      "Asunción",
+      "Encarnación"
+    ]
+  },
+  {
+    "name": "Didonna",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Dino Haute Coiffure",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Estudio Nuvia",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Galana",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "La Guarida",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "La Pelu Hair Studio",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Layane",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Leotattobarber",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Lila Grassi",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Lu Almada Nails Spa",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Lumina Clinica Estética",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Luna Glam Hair Studio",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Maison Men",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Maison Mint",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Martiderm",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Namaste Spa",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Nutrifit Spa y Belleza",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Peluqueria y Spa Damas Club Centenario",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Raio Bemba",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Rossie Beauty Center",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Royal Beauty Sthetic",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Sally Coiffure",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Saona Spa",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Sauna Caballeros Club Centenario",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Serendipia Spa",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "SG Clinic",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Soham",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Tajos",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Thaya Clinic Spa",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Velours",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Wellness Clinic",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Younique",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Zenclass",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "ZIC Peluquería",
+    "scopes": [
+      "Asunción"
+    ]
+  },
+  {
+    "name": "Alto Estilo Chelo",
+    "scopes": [
+      "Campo 9"
+    ]
+  },
+  {
+    "name": "Cubans",
+    "scopes": [
+      "Campo 9"
+    ]
+  },
+  {
+    "name": "Maggi Beauty Salon",
+    "scopes": [
+      "Campo 9"
+    ]
+  },
+  {
+    "name": "Espacio Alfa",
+    "scopes": [
+      "Ciudad del Este"
+    ]
+  },
+  {
+    "name": "Junior Schmechel Salon De Belleza",
+    "scopes": [
+      "Ciudad del Este",
+      "Santa Rita"
+    ]
+  },
+  {
+    "name": "Pretty Station",
+    "scopes": [
+      "Ciudad del Este"
+    ]
+  },
+  {
+    "name": "Rita´s Cabelereiras",
+    "scopes": [
+      "Ciudad del Este"
+    ]
+  },
+  {
+    "name": "Rommy Femenino/Masculino",
+    "scopes": [
+      "Ciudad del Este"
+    ]
+  },
+  {
+    "name": "Sienna Spa",
+    "scopes": [
+      "Ciudad del Este"
+    ]
+  },
+  {
+    "name": "Centro Estetico Aida Ayala",
+    "scopes": [
+      "Concepción"
+    ]
+  },
+  {
+    "name": "Chino Barberia",
+    "scopes": [
+      "Concepción"
+    ]
+  },
+  {
+    "name": "Estetica Nataly",
+    "scopes": [
+      "Concepción"
+    ]
+  },
+  {
+    "name": "Piel Canela Spa",
+    "scopes": [
+      "Concepción"
+    ]
+  },
+  {
+    "name": "AGF Dermatología",
+    "scopes": [
+      "Encarnación"
+    ]
+  },
+  {
+    "name": "Carmelitas Spa",
+    "scopes": [
+      "Encarnación"
+    ]
+  },
+  {
+    "name": "Joseph Coiffure",
+    "scopes": [
+      "Encarnación"
+    ]
+  },
+  {
+    "name": "Romi Coiffure",
+    "scopes": [
+      "Loma Plata"
+    ]
+  },
+  {
+    "name": "Bless Boutique Salón",
+    "scopes": [
+      "Loma Plata"
+    ]
+  },
+  {
+    "name": "Ivysco",
+    "scopes": [
+      "Obligado"
+    ]
+  },
+  {
+    "name": "Yessica Steimberger",
+    "scopes": [
+      "Obligado"
+    ]
+  },
+  {
+    "name": "Spa Adriana Morel",
+    "scopes": [
+      "Salto del Guairá"
+    ]
+  },
+  {
+    "name": "Thalia Kehl Estetica",
+    "scopes": [
+      "Santa Rita"
+    ]
+  },
+  {
+    "name": "Marilyn Coiffure",
+    "scopes": [
+      "Villarrica"
+    ]
+  },
+  {
+    "name": "Rick Rod Hair Desing",
+    "scopes": [
+      "Villarrica"
+    ]
+  }
+];
+  const index = (list) => list.map((merchant) => [norm(merchant.name), merchant]);
+  const indexed = index(merchantData), route = index(routeData), spa = index(spaData);
+  const routeIds = new Set(["31e13cfc5c82f251", "f1dab9236fdae7a2"]);
+  const spaIds = new Set(["056a54bf825c7d21", "62bbc6cc7d1e0419", "4a8d64a061eeac15"]);
+  const routeDocument = "https://www.beneficiosbancognb.com.py/imagenes/5458_gnb-navidad-01-b%26c-ruta-gastro.pdf";
+  const spaDocument = "https://www.beneficiosbancognb.com.py/imagenes/5456_bases-y-condiciones-navidad-todos-los-dias-peluqueriasspa-v2.pdf";
   function apply(promo) {
-    if (promo.bank !== "GNB" || promo.source_url !== sourcePage ||
-        !reviewedIds.has(promo.id) || promo.terms?.ends_on !== "2026-12-31") return promo;
+    if (promo.bank !== "GNB" || promo.terms?.ends_on !== "2026-12-31") return promo;
+    const isRoute = promo.source_url === sourcePage.replace(/702$/, "701") && routeIds.has(promo.id);
+    const isSpa = promo.source_url === sourcePage.replace(/702$/, "703") && spaIds.has(promo.id);
+    if (isRoute || isSpa) return {...promo, source_document_url: isRoute ? routeDocument : spaDocument,
+      gnb702Merchants: isRoute ? route : spa, terms:{...promo.terms, starts_on:"2026-12-10"}};
+    if (promo.source_url !== sourcePage || !reviewedIds.has(promo.id)) return promo;
     const onlyInstallments = promo.id === "712f1e2d35601b04";
     const limits = (promo.terms.limits || []).filter((limit) => !(onlyInstallments &&
       limit.kind === "minimum" && limit.amount === 250000 && /reintegro/i.test(limit.evidence)));

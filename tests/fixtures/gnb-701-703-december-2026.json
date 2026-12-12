@@ -1,0 +1,166 @@
+[
+  {
+    "id": "31e13cfc5c82f251",
+    "bank": "GNB",
+    "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/701",
+    "merchant_name": "Navidad - Ruta Gastronómica",
+    "raw_detail": "Hasta 25% de reintegro para pagos con tarjetas de crédito Mastercard Black, Black Premier y Metalcard Premier y Visa Platinum e Infinite Premier del Banco GNB Paraguay. No participan de la promoción las tarjetas de débito; tarjetas de crédito de afinidades Empresariales, Corporativas, Gift Card, Gourmet Card y Prepagas. Ticket mínimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción. Tope de compra por el periodo de la promoción en el conjunto de locales adheridos: Gs. 2.000.000 (guaranies dos millones) por cuenta de tarjeta de crédito (incluye titulares y adicionales). La promoción aplica para pagos realizados a través del delivery propio de los locales",
+    "caps_and_minimums": "Ticket mínimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción.; Tope de compra por el periodo de la promoción en el conjunto de locales adheridos: Gs. 2.000.000 (guaranies dos millones) por cuenta de tarjeta de crédito (incluye titulares y adicionales).",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-12-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "minimum",
+          "amount": 250000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Mínimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción"
+        },
+        {
+          "kind": "purchase",
+          "amount": 2000000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Tope de compra por el periodo de la promoción en el conjunto de locales adheridos: Gs. 2.000.000 (guaranies dos millones) por cuenta de tarjeta de crédito (incluye titulares y adicionales)"
+        }
+      ],
+      "cards": [
+        "tarjetas de crédito Mastercard Black, Black Premier y Metalcard Premier y Visa Platinum e Infinite Premier del Banco GNB Paraguay"
+      ],
+      "exclusions": [],
+      "additional": [],
+      "issues": [],
+      "status": "parsed"
+    }
+  },
+  {
+    "id": "f1dab9236fdae7a2",
+    "bank": "GNB",
+    "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/701",
+    "merchant_name": "Navidad - Ruta Gastronómica",
+    "raw_detail": "20% de reintegro para pagos con tarjetas de crédito Mastercard Clásica y Oro y Visa Clásicas, Oro y Experience del Banco GNB Paraguay. No participan de la promoción las tarjetas de débito; tarjetas de crédito de afinidades Empresariales, Corporativas, Gift Card, Gourmet Card y Prepagas. Ticket mínimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción. Tope de compra por el periodo de la promoción en el conjunto de locales adheridos: Gs. 2.000.000 (guaranies dos millones) por cuenta de tarjeta de crédito (incluye titulares y adicionales). La promoción aplica para pagos realizados a través del delivery propio de los locales",
+    "caps_and_minimums": "Ticket mínimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción.; Tope de compra por el periodo de la promoción en el conjunto de locales adheridos: Gs. 2.000.000 (guaranies dos millones) por cuenta de tarjeta de crédito (incluye titulares y adicionales).",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-12-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "minimum",
+          "amount": 250000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Mínimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción"
+        },
+        {
+          "kind": "purchase",
+          "amount": 2000000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Tope de compra por el periodo de la promoción en el conjunto de locales adheridos: Gs. 2.000.000 (guaranies dos millones) por cuenta de tarjeta de crédito (incluye titulares y adicionales)"
+        }
+      ],
+      "cards": [
+        "tarjetas de crédito Mastercard Clásica y Oro y Visa Clásicas, Oro y Experience del Banco GNB Paraguay"
+      ],
+      "exclusions": [],
+      "additional": [],
+      "issues": [],
+      "status": "parsed"
+    }
+  },
+  {
+    "id": "056a54bf825c7d21",
+    "bank": "GNB",
+    "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/703",
+    "merchant_name": "Navidad – Peluquerías & Spa",
+    "raw_detail": "Hasta 25% de reintegro para pagos con tarjetas de crédito Mastercard Black, Black Premier y Metalcard Premier y Visa Platinum e Infinite Premier del Banco GNB Paraguay. No participan de la promoción las tarjetas de débito y crédito de afinidades Empresariales, Corporativas, Gift Card, Gourmet y Prepagas. Tope de compra por periodo de la promoción: Gs. 1.500.000 (guaraníes un millón quinientos mil) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos",
+    "caps_and_minimums": "Tope de compra por periodo de la promoción: Gs. 1.500.000 (guaraníes un millón quinientos mil) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos.",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-12-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Tope de compra por periodo de la promoción: Gs. 1.500.000 (guaraníes un millón quinientos mil) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos"
+        }
+      ],
+      "cards": [
+        "tarjetas de crédito Mastercard Black, Black Premier y Metalcard Premier y Visa Platinum e Infinite Premier del Banco GNB Paraguay"
+      ],
+      "exclusions": [],
+      "additional": [],
+      "issues": [],
+      "status": "parsed"
+    }
+  },
+  {
+    "id": "62bbc6cc7d1e0419",
+    "bank": "GNB",
+    "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/703",
+    "merchant_name": "Navidad – Peluquerías & Spa",
+    "raw_detail": "Hasta 20% de reintegro para pagos con tarjetas de crédito Mastercard Clásicas y Oro, y Visa Clásicas, Oro y Experience del Banco GNB Paraguay. No participan de la promoción las tarjetas de débito y crédito de afinidades Empresariales, Corporativas, Gift Card, Gourmet y Prepagas. Tope de compra por periodo de la promoción: Gs. 1.500.000 (guaraníes un millón quinientos mil) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos",
+    "caps_and_minimums": "Tope de compra por periodo de la promoción: Gs. 1.500.000 (guaraníes un millón quinientos mil) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos.",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-12-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Tope de compra por periodo de la promoción: Gs. 1.500.000 (guaraníes un millón quinientos mil) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos"
+        }
+      ],
+      "cards": [
+        "tarjetas de crédito Mastercard Clásicas y Oro, y Visa Clásicas, Oro y Experience del Banco GNB Paraguay"
+      ],
+      "exclusions": [],
+      "additional": [],
+      "issues": [],
+      "status": "parsed"
+    }
+  },
+  {
+    "id": "4a8d64a061eeac15",
+    "bank": "GNB",
+    "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/703",
+    "merchant_name": "Navidad – Peluquerías & Spa",
+    "raw_detail": "Hasta 3 cuotas sin intereses para pagos con tarjetas de crédito del Banco GNB Paraguay. Las cuotas se solicitan al momento del pago. No participan de la promoción las tarjetas de débito y crédito de afinidades Empresariales, Corporativas, Gift Card, Gourmet y Prepagas. Tope de compra por periodo de la promoción: Gs. 1.500.000 (guaraníes un millón quinientos mil) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos",
+    "caps_and_minimums": "Tope de compra por periodo de la promoción: Gs. 1.500.000 (guaraníes un millón quinientos mil) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos.",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-12-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Tope de compra por periodo de la promoción: Gs. 1.500.000 (guaraníes un millón quinientos mil) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos"
+        }
+      ],
+      "cards": [
+        "tarjetas de crédito del Banco GNB Paraguay"
+      ],
+      "exclusions": [],
+      "additional": [],
+      "issues": [],
+      "status": "parsed"
+    }
+  }
+]

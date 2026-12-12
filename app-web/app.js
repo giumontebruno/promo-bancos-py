@@ -818,6 +818,9 @@ function getMainBenefit(promo, variant = null) {
 }
 
 function getBenefitLines(promo, variant = null) {
+  if (promo.bank === "Continental" && promo.campaign_name === "Financiación" &&
+      promo.benefit_type === "cuotas_sin_intereses" &&
+      /^Hasta \d+ cuotas sin intereses$/i.test(promo.benefit_summary || "")) return [promo.benefit_summary];
   const text = String(getMainBenefit(promo, variant) || promo.benefit_summary || "Ver detalle");
   if (promo.bank === 'Itaú' && promo.effective_percent && /Google Pay|Apple Pay/i.test(text)) return [text];
   if (promo.bank === "Itaú" && normalizeDayName(promo.merchant_name || "") === "punto farma" && /hasta\s+35%/i.test(text)) {
@@ -1104,7 +1107,7 @@ function getPromoTitle(promo) {
   const names = globalThis.PaybackGnbChristmas?.merchantsForQuery(promo, query) || [];
   const exact = names.find((row) => normalizeDayName(row.name) === normalizeDayName(query));
   const actualMerchant = exact || (names.length === 1 ? names[0] : null);
-  return normalizeDisplayName(actualMerchant?.name || promo.merchant_name || promo.category || "Promoción");
+  return normalizeDisplayName(actualMerchant?.name || (promo.gnb702Merchants ? "Comercios adheridos" : promo.merchant_name) || promo.category || "Promoción");
 }
 
 function appliesToSelectedDay(promo, selectedDay, dateOverride = null) {

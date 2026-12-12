@@ -40,3 +40,18 @@ test("production matchesQuery wires verified aliases without altering Continenta
   assert.equal(ctx.matchesQuery(gnb.apply(continental)),true);
   assert.equal(gnb.apply(continental),continental);
 });
+
+test("restaurant and spa directories remain campaign-scoped with different shared caps", () => {
+  const extra = require("./fixtures/gnb-701-703-december-2026.json");
+  assert.equal(extra.length, 5);
+  for(const r of extra) {
+    const row = gnb.apply(r);
+    const food = row.source_url.endsWith("/701");
+    assert.equal(row.terms.starts_on, "2026-12-10");
+    assert.equal(row.terms.ends_on, "2026-12-31");
+    assert.deepEqual(row.terms.limits.filter(x=>x.kind==="purchase").map(x=>x.amount), [food?2000000:1500000]);
+    assert.equal(gnb.merchantsForQuery(row, "O Gaucho").length, food?1:0);
+    assert.equal(gnb.merchantsForQuery(row, "Dermobeauty").length, food?0:1);
+    if(food) assert.match(gnb.merchantDetail(row,"O Gaucho"), /Asunción, San Bernardino/);
+  }
+});
