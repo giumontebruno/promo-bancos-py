@@ -35,6 +35,8 @@ function addReviewedRows(base, additions) {
   })];
 }
 
+function appendBnfDecember(base) { return globalThis.PaybackBnfDecember?.add(base) || base; }
+
 function appendReviewedPromotions(base, additions) {
   // A live listing or explicit withholding from the shared refresh takes precedence.
   const campaignKey = row => [row.bank, row.merchant_name].map(v => String(v).trim().toLowerCase()).join("|");
@@ -818,6 +820,7 @@ function getMainBenefit(promo, variant = null) {
 }
 
 function getBenefitLines(promo, variant = null) {
+  if (promo.bnfReviewedQr) return String(promo.benefit_summary).split("; ");
   if (promo.bank === "Atlas" && promo.gnb702Merchants && /^Hasta \d+ cuotas sin intereses$/i.test(promo.benefit_summary || "")) return [promo.benefit_summary];
   if (promo.bank === "Continental" && promo.campaign_name === "Financiación" &&
       promo.benefit_type === "cuotas_sin_intereses" &&
@@ -3453,7 +3456,7 @@ async function loadPromotions() {
     state.lastUpdated = manifest.generated_at || "";
     state.favoriteAliases = manifest.favorite_aliases || {};
   }
-  state.promotions = uniquePromos(PaybackEligibility.apply(PaybackCampaigns.apply(appendReviewedPromotions(await response.json(), review?.promotions || []).map(promo => globalThis.PaybackGnbChristmas?.apply(promo) || promo).flatMap(promo => globalThis.PaybackMerchantSchedules?.expand(promo) || [promo]).flatMap(promo => globalThis.PaybackAtlasShopping?.expand(promo) || [promo]))).filter(promo => isDisplayablePromotion(promo) && promo.source_verification !== "unconfirmed" && !promo.terms?.conflicting_dates && promo.terms?.ends_on >= PaybackDates.today()));
+  state.promotions = uniquePromos(PaybackEligibility.apply(PaybackCampaigns.apply(appendBnfDecember(appendReviewedPromotions(await response.json(), review?.promotions || [])).map(promo => globalThis.PaybackGnbChristmas?.apply(promo) || promo).flatMap(promo => globalThis.PaybackMerchantSchedules?.expand(promo) || [promo]).flatMap(promo => globalThis.PaybackAtlasShopping?.expand(promo) || [promo]))).filter(promo => isDisplayablePromotion(promo) && promo.source_verification !== "unconfirmed" && !promo.terms?.conflicting_dates && promo.terms?.ends_on >= PaybackDates.today()));
   populatePilotCards();
   state.favorites = normalizeFavoriteIds(state.favorites);
   if (!window.PaybackBeta?.current) saveStoredJson(STORAGE_KEYS.favorites, [...state.favorites]);
