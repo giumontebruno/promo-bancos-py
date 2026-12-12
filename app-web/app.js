@@ -35,7 +35,7 @@ function addReviewedRows(base, additions) {
   })];
 }
 
-function appendVerifiedBankOffers(base) { const bnf = globalThis.PaybackBnfDecember?.add(base) || base; const basa = globalThis.PaybackBasaShopping?.add(bnf) || bnf; return globalThis.PaybackFamiliarTravel?.add(basa) || basa; }
+function appendVerifiedBankOffers(base) { const bnf = globalThis.PaybackBnfDecember?.add(base) || base; const basa = globalThis.PaybackBasaShopping?.add(bnf) || bnf; const familiar = globalThis.PaybackFamiliarTravel?.add(basa) || basa; return globalThis.PaybackFamiliarGastro?.add(familiar) || familiar; }
 
 function appendReviewedPromotions(base, additions) {
   // A live listing or explicit withholding from the shared refresh takes precedence.
