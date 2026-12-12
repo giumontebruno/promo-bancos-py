@@ -1,0 +1,154 @@
+[
+  {
+    "id": "d646ca28116eaefc",
+    "bank": "Continental",
+    "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1",
+    "merchant_name": "Tecnostore",
+    "raw_detail": "Todos los días, en TecnoStore. - Hasta 12 cuotas sin intereses. Límite de compra mensual de hasta Gs. 50.000.000 por cuenta de tarjeta. Válido pagando con tarjetas de crédito Continental. Exclusivo en POS Dinelco. Aplica únicamente para compras o pagos presenciales, vía POS físico. No aplican para pagos online, a través links de pago o POS virtuales. Vigente hasta el 24 de junio de 2027. (*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal. No acumulable con otras promociones. ( ) El Banco Continental S.A.E.C.A. se reserva el derecho de modificar o dar por finalizada la continuidad de esta u otra promoción en cualquier momento, de manera unilateral, sin incurrir en reclamo alguno por parte del cliente. ( *) Beneficio exclusivo para clientes del Banco Continental y para uso personal de los mismos. ( ) Para beneficiarse de la promoción, la factura del producto o servicio adquirido deberá ser emitida a nombre del titular o adicional de la tarjeta con la cual se abonó el pago.",
+    "caps_and_minimums": "Límite de compra mensual de hasta Gs; Gs. 50.000.000",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2027-06-24",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 50000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Límite de compra mensual de hasta Gs. 50.000.000 por cuenta de tarjeta"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Continental"
+      ],
+      "exclusions": [
+        "No aplican para pagos online, a través links de pago o POS virtuales"
+      ],
+      "additional": [
+        "Exclusivo en POS Dinelco",
+        "Aplica únicamente para compras o pagos presenciales, vía POS físico"
+      ],
+      "issues": [],
+      "status": "parsed"
+    }
+  },
+  {
+    "id": "b1f6bf045c6d08e8",
+    "bank": "GNB",
+    "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/702",
+    "merchant_name": "Navidad – Tiendas & Electrónica",
+    "raw_detail": "Hasta 25% de reintegro para pagos con tarjetas de crédito Mastercard Black, Black Premier y Metalcard Premier y Visa Platinum e Infinite Premier del Banco GNB Paraguay. No participan de la promoción las tarjetas de débito y crédito de afinidades Empresariales, Corporativas, Gift Card, Gourmet y Prepagas. Ticket minimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción. Tope de compra por periodo de la promoción: Gs. 5.000.000 (guaraníes cinco millones) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos. No aplica compras realizadas a través de plataformas de terceros y/o e-commerce",
+    "caps_and_minimums": "Ticket minimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción; Tope de compra por periodo de la promoción: Gs. 5.000.000 (guaraníes cinco millones) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos.",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-12-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "minimum",
+          "amount": 250000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Minimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción"
+        },
+        {
+          "kind": "purchase",
+          "amount": 5000000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Tope de compra por periodo de la promoción: Gs. 5.000.000 (guaraníes cinco millones) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos"
+        }
+      ],
+      "cards": [
+        "tarjetas de crédito Mastercard Black, Black Premier y Metalcard Premier y Visa Platinum e Infinite Premier del Banco GNB Paraguay"
+      ],
+      "exclusions": [
+        "No aplica compras realizadas a través de plataformas de terceros y/o e-commerce"
+      ],
+      "additional": [],
+      "issues": [],
+      "status": "parsed"
+    }
+  },
+  {
+    "id": "df494abe25608b57",
+    "bank": "GNB",
+    "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/702",
+    "merchant_name": "Navidad – Tiendas & Electrónica",
+    "raw_detail": "Hasta 20% de reintegro para pagos con tarjetas de crédito Mastercard Clásicas y Oro, y Visa Clásicas, Oro y Experience del Banco GNB Paraguay. No participan de la promoción las tarjetas de débito y crédito de afinidades Empresariales, Corporativas, Gift Card, Gourmet y Prepagas. Ticket minimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción. Tope de compra por periodo de la promoción: Gs. 5.000.000 (guaraníes cinco millones) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos. No aplica compras realizadas a través de plataformas de terceros y/o e-commerce",
+    "caps_and_minimums": "Ticket minimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción; Tope de compra por periodo de la promoción: Gs. 5.000.000 (guaraníes cinco millones) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos.",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-12-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "minimum",
+          "amount": 250000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Minimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción"
+        },
+        {
+          "kind": "purchase",
+          "amount": 5000000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Tope de compra por periodo de la promoción: Gs. 5.000.000 (guaraníes cinco millones) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos"
+        }
+      ],
+      "cards": [
+        "tarjetas de crédito Mastercard Clásicas y Oro, y Visa Clásicas, Oro y Experience del Banco GNB Paraguay"
+      ],
+      "exclusions": [
+        "No aplica compras realizadas a través de plataformas de terceros y/o e-commerce"
+      ],
+      "additional": [],
+      "issues": [],
+      "status": "parsed"
+    }
+  },
+  {
+    "id": "712f1e2d35601b04",
+    "bank": "GNB",
+    "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/702",
+    "merchant_name": "Navidad – Tiendas & Electrónica",
+    "raw_detail": "Hasta 18 cuotas sin intereses para pagos con tarjetas de crédito del Banco GNB Paraguay. Las cuotas se solicitan al momento del pago. No participan de la promoción las tarjetas de débito y crédito de afinidades Empresariales, Corporativas, Gift Card, Gourmet y Prepagas. Ticket minimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción. Tope de compra por periodo de la promoción: Gs. 5.000.000 (guaraníes cinco millones) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos. No aplica compras realizadas a través de plataformas de terceros y/o e-commerce",
+    "caps_and_minimums": "Ticket minimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción; Tope de compra por periodo de la promoción: Gs. 5.000.000 (guaraníes cinco millones) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos.",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-12-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "minimum",
+          "amount": 250000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Minimo de compra: Gs. 250.000 (guaraníes doscientos cincuenta mil) para aplicar al reintegro, compras menores no aplican a la promoción"
+        },
+        {
+          "kind": "purchase",
+          "amount": 5000000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Tope de compra por periodo de la promoción: Gs. 5.000.000 (guaraníes cinco millones) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos"
+        }
+      ],
+      "cards": [
+        "tarjetas de crédito del Banco GNB Paraguay"
+      ],
+      "exclusions": [
+        "No aplica compras realizadas a través de plataformas de terceros y/o e-commerce"
+      ],
+      "additional": [],
+      "issues": [],
+      "status": "parsed"
+    }
+  }
+]

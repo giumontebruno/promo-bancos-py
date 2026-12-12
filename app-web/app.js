@@ -1209,6 +1209,7 @@ function getFirstDayOfMonthDateLegacy(year, month, day) {
 function matchesQuery(promo) {
   const query = normalizeDayName(state.query).replace(/\bfarmacias?\b/g, "farmacia");
   if (!query) return true;
+  if (globalThis.PaybackGnbChristmas?.merchantsForQuery(promo, query).length) return true;
   const haystack = normalizeDayName([
     promo.merchant_name,
     promo.category,
@@ -2804,6 +2805,8 @@ function getDetailRows(promo, variant = null) {
 }
 
 function getMerchantDetail(promo) {
+  const reviewedDetail = globalThis.PaybackGnbChristmas?.merchantDetail(promo, state.query);
+  if (reviewedDetail) return reviewedDetail;
   const group = cleanSentence(promo.merchant_locations_or_group || promo.merchant_name || "");
   if (!group) return "";
   const directGroup = group.match(/^(\d+)\s+locales?\s+adheridos?\s+de\s+(.+)$/i);
@@ -3441,7 +3444,7 @@ async function loadPromotions() {
     state.lastUpdated = manifest.generated_at || "";
     state.favoriteAliases = manifest.favorite_aliases || {};
   }
-  state.promotions = uniquePromos(PaybackEligibility.apply(PaybackCampaigns.apply(appendReviewedPromotions(await response.json(), review?.promotions || []))).filter(promo => isDisplayablePromotion(promo) && promo.source_verification !== "unconfirmed" && !promo.terms?.conflicting_dates && promo.terms?.ends_on >= PaybackDates.today()));
+  state.promotions = uniquePromos(PaybackEligibility.apply(PaybackCampaigns.apply(appendReviewedPromotions(await response.json(), review?.promotions || []).map(promo => globalThis.PaybackGnbChristmas?.apply(promo) || promo))).filter(promo => isDisplayablePromotion(promo) && promo.source_verification !== "unconfirmed" && !promo.terms?.conflicting_dates && promo.terms?.ends_on >= PaybackDates.today()));
   populatePilotCards();
   state.favorites = normalizeFavoriteIds(state.favorites);
   if (!window.PaybackBeta?.current) saveStoredJson(STORAGE_KEYS.favorites, [...state.favorites]);
