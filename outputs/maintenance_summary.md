@@ -1,6 +1,6 @@
 ## Payback daily maintenance
 
-Catalog: 2026-12-12T23:14:19.351554+00:00 · 4502 records
+Catalog: 2026-12-13T22:55:51.678309+00:00 · 4502 records
 Data commit: allowed (partial coverage may remain)
 Health: attention required
 
