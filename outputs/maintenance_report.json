@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T22:55:52.707Z",
+  "checked_at": "2026-12-14T02:22:14.185Z",
   "safe_to_commit": true,
   "healthy": false,
   "errors": [],
@@ -40,12 +40,12 @@
     "Zeta: blocked; coverage is not complete.",
     "Zeta: no complete successful extraction within 72 hours."
   ],
-  "catalog_generated_at": "2026-12-13T22:55:51.678309+00:00",
+  "catalog_generated_at": "2026-12-14T02:22:13.287606+00:00",
   "records": 4502,
   "changes": {
     "added": 0,
     "removed": 0,
-    "modified": 603
+    "modified": 282
   },
   "sources": [
     {
@@ -56,7 +56,7 @@
       "checked_at": "2026-10-26T14:04:23.468427+00:00",
       "last_successful_fetch_at": "2026-10-26T14:04:23.468427+00:00",
       "retrieval_status": "partial",
-      "attempted_at": "2026-12-13T22:44:01.274145+00:00"
+      "attempted_at": "2026-12-14T02:22:06.758302+00:00"
     },
     {
       "bank": "Familiar",

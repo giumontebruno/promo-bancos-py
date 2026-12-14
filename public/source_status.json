@@ -175,7 +175,7 @@
   "GNB": {
     "status": "partial",
     "records": 287,
-    "attempted_at": "2026-12-13T22:44:01.274145+00:00",
+    "attempted_at": "2026-12-14T02:22:06.758302+00:00",
     "checked_at": "2026-10-26T14:04:23.468427+00:00",
     "retrieval_status": "partial",
     "last_successful_fetch_at": "2026-10-26T14:04:23.468427+00:00",
@@ -195,7 +195,7 @@
       {
         "id": 688,
         "source_url": "https://www.beneficiosbancognb.com.py/imagenes/5405_bases-y-condiciones-casa-rica-fiestas-ricas-sorteo-0-km.pdf",
-        "attempted_at": "2026-12-13T22:44:00.954013+00:00",
+        "attempted_at": "2026-12-14T02:22:06.425569+00:00",
         "reason": "document_fetch_failed",
         "error_type": "HTTPError",
         "http_status": 403
@@ -203,7 +203,7 @@
       {
         "id": 52,
         "source_url": "https://www.beneficiosbancognb.com.py/imagenes/2543_bases-y-condiciones-tonina-julio.pdf",
-        "attempted_at": "2026-12-13T22:44:01.050962+00:00",
+        "attempted_at": "2026-12-14T02:22:06.535225+00:00",
         "reason": "document_fetch_failed",
         "error_type": "HTTPError",
         "http_status": 403
