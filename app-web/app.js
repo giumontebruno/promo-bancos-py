@@ -298,6 +298,19 @@ const CATEGORY_ICONS = {
   Todas: "spark",
   Supermercados: "cart",
   Combustible: "fuel",
+  "Estaciones de servicio": "fuel",
+  "Electrodom\u00e9sticos": "device",
+  "Indumentaria": "bag",
+  "Belleza": "heart",
+  "Hogar": "home",
+  "Educaci\u00f3n": "briefcase",
+  "Automotores": "briefcase",
+  "Deportes": "ticket",
+  "Ferreter\u00edas": "home",
+  "Bodegas": "bag",
+  "Hoteles": "plane",
+  "Joyer\u00edas": "bag",
+  "Construcci\u00f3n": "home",
   Farmacias: "pill",
   Gastronomía: "fork",
   Tiendas: "bag",
@@ -2697,6 +2710,19 @@ function getCategories() {
 }
 
 function getPromoCategoryGroup(promo) {
+  // Tarjetea is category evidence only: do not replace offers or financial terms.
+  const categoryKey = String(promo.merchant_name || "").toLowerCase().normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
+  const directory = globalThis.PaybackTarjeteaCategories;
+  const observedCategories = directory?.merchantCategories;
+  // GNB's nearby offer with this name is Puma Energy, not the clothing brand.
+  if (directory && categoryKey === "puma" && promo.bank === "GNB"
+      && promo.source_url === "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/579") {
+    return "Estaciones de servicio";
+  }
+  if (observedCategories && Object.hasOwn(observedCategories, categoryKey)) {
+    return observedCategories[categoryKey];
+  }
   const merchant = normalizeDayName(promo.merchant_name);
   if (/farma|drugstore|perfumeria/.test(merchant)) return "Farmacias";
   const findGroup = (text) => {
@@ -2704,14 +2730,23 @@ function getPromoCategoryGroup(promo) {
     const exact = groups.find(([, needles]) => needles.some((needle) => text === normalizeDayName(needle)));
     return (exact || groups.find(([, needles]) => needles.some((needle) => text.includes(normalizeDayName(needle)))))?.[0];
   };
-  const categoryGroup = findGroup(normalizeDayName(promo.category));
-  if (categoryGroup && categoryGroup !== "Especiales") return categoryGroup;
-  return findGroup(normalizeDayName([merchant, promo.merchant_locations_or_group].join(" "))) || "Especiales";
+  const sourceCategory = normalizeDayName(promo.category);
+  const exactDirectoryCategory = directory?.categoryOrder.find(category => normalizeDayName(category) === sourceCategory);
+  if (exactDirectoryCategory) return exactDirectoryCategory;
+  const categoryGroup = findGroup(sourceCategory);
+  const fallback = categoryGroup && categoryGroup !== "Especiales"
+    ? categoryGroup
+    : (findGroup(normalizeDayName([merchant, promo.merchant_locations_or_group].join(" "))) || "Especiales");
+  // Same broad sector, different label; do not guess narrower missing categories.
+  return directory && fallback === "Combustible" ? "Estaciones de servicio" : fallback;
 }
 
 function getCategoryOrder(category) {
+  const directoryOrder = globalThis.PaybackTarjeteaCategories?.categoryOrder || [];
+  const exact = directoryOrder.indexOf(category);
+  if (exact !== -1) return exact;
   const index = CATEGORY_GROUPS.findIndex(([group]) => group === category);
-  return index === -1 ? 999 : index;
+  return index === -1 ? 999 : directoryOrder.length + index;
 }
 
 function renderCategoryIcon(category) {
