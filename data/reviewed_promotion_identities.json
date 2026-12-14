@@ -131,5 +131,14 @@
     "detail_sha256": "9e25bc79beef4f9509a5c3d43bc41847fb533d9a306119218c755d3857d1b32e",
     "checked_at": "2026-12-10",
     "reason": "Same reviewed Contimarket 10 December card; weekday and validity labels corrected without breaking favorites."
+  },
+  {
+    "generated_id": "7cf1cc24243bda51",
+    "stable_id": "ce84ef9f687b38be",
+    "bank": "GNB",
+    "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/364",
+    "detail_sha256": "4fd600daa59ed033466cccc294c50a4e475629fb2a5892902232256078716fb8",
+    "checked_at": "2026-12-13",
+    "reason": "Same GNB offer; corrected category without changing saved promotion identity."
   }
 ]

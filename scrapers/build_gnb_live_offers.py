@@ -26,7 +26,7 @@ def compact(value):
 def category(title, summary):
     value = f"{title} {summary}".casefold()
     rules = [
-        ("Combustible", ("petrobras", "petrochaco", "petrosur", "puma", "copetrol", "combustible", "estaciones de servicio")),
+        ("Combustible", ("petrobras", "petrochaco", "petrosur", "copetrol", "combustible", "estaciones de servicio")),
         ("Farmacias", ("farmacenter", "farmatotal", "farmalife", "farmavip", "farma", "farmacia", "drugstore", "dermocosmética", "isdin")),
         ("Supermercados", ("supermercado", "ahorramás", "jullito", "areté", "festa")),
         ("Gastronomía", ("gastronómica", "café", "restó", "bistro", "grill", "sushi", "poke", "restaurante", "burger king", "subway", "popeyes", "almacén fd", "asado benitez", "malandras")),
@@ -37,8 +37,10 @@ def category(title, summary):
         ("Hogar y construcción", ("muebles", "hogar", "ferrex", "ferre", "jardín", "decoración")),
         ("Salud y belleza", ("spa", "peluquería", "belleza", "bienestar", "óptica", "clínica", "odontología")),
     ]
+    # Match the fuel brand as a word: CompuMarket contains "puma".
+    puma_fuel_brand = bool(re.search(r"\bpuma\b", value))
     for name, words in rules:
-        if any(word in value for word in words):
+        if (name == "Combustible" and puma_fuel_brand) or any(word in value for word in words):
             return name
     return "Tiendas"
 
