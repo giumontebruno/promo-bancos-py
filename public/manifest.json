@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T02:22:13.287606+00:00",
-  "promotion_count": 4502,
+  "generated_at": "2026-12-15T03:44:55.273490+00:00",
+  "promotion_count": 4539,
   "banks": [
     "Atlas",
     "BNF",
@@ -49,6 +49,7 @@
     "Cuotas y tarjetas",
     "Deportes",
     "Deportes y clubes",
+    "Derma Boutique",
     "Educación",
     "Electrodomésticos",
     "Electrónica",
@@ -64,7 +65,6 @@
     "Estética",
     "Eventos",
     "Exclusivo tienda Online",
-    "FERIA ASUNCION",
     "Farmacias",
     "Farmacias y Perfumerías",
     "Fast Food",
@@ -135,6 +135,7 @@
     "Teatro",
     "Tecnología",
     "Tienda Movil",
+    "Tienda Móvil",
     "Tiendas",
     "Tiendas de Moda",
     "Universidad",
@@ -1758,7 +1759,6 @@
     "c118bd5acbe2ca88": "aec873cd5d3a977d",
     "469b1f37739f73d6": "a1c46f42481f1f7d",
     "ab5816cc2c83d701": "17edcb6c3b4f84ce",
-    "2c139621d5eca701": "d482354c19639f98",
     "3523a34dfd4b4a7c": "b94a9436e8f12299",
     "8d89ae969eb7721b": "6b361360013e9390",
     "b89d12700f21e3ff": "b5d5c2bf0deba0dd",
@@ -1774,7 +1774,11 @@
     "af134f0de4d0e996": "1192ac8724e8d428",
     "495d411f25f6ecc3": "8fe98e8250ef1431",
     "4a5143b8fa80bf54": "a9ebe08487fabc07",
-    "e02bda946630a271": "820f8f6f97bf831c"
+    "e02bda946630a271": "820f8f6f97bf831c",
+    "d482354c19639f98": "2c139621d5eca701",
+    "04c259228b3feae2": "9719da5c4684333f",
+    "a38bc78cec7415b5": "15460147f991fbb2",
+    "f4766510f49aee07": "560f3834ff9095b4"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {

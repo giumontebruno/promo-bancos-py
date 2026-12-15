@@ -2,7 +2,7 @@
 
 Fuente: https://www.bancoatlas.com.py/web/beneficios
 
-Total de beneficios: 44
+Total de beneficios: 43
 
 ## Bienestar
 
@@ -33,7 +33,7 @@ Total de beneficios: 44
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
-| Atlas Week delSol Shopping | 30% de reintegro; +20% de reintegro; 12 cuotas sin intereses | 17 al 20 de diciembre | Promoción válida en locales adheridos, para transacciones realizadas a través de POS de la Red Bancard. Tope de compra Gs. 30.000.000 por cuenta de tarjeta en el conjunto de locales adheridos a la promoción. La cantidad  |
+| Atlas Week delSol Shopping | 30% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 17 al 20 de diciembre | Promoción válida en locales adheridos, para transacciones realizadas a través de POS de la Red Bancard. Tope de compra Gs. 30.000.000 por cuenta de tarjeta en el conjunto de locales adheridos a la promoción. La cantidad  |
 | Beneficios Spa y Peluquerías | 25% de reintegro; 20% de reintegro | Todos los Sábados | Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjeta de crédito Visa Infinite, Gs. 800.000 para tarjetas de crédito Visa Signature y Mastercard Black y Gs. 500.000 para tarjetas de crédito Clásica y  |
 | Biggie Farma | 20% de descuento; +10% de reintegro | Todos los Lunes | Monto mínimo de compra Gs. 50.000.Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Visa Signature y Mastercard Black, Gs. 500.000 para tarjetas de crédito Clásica y Oro |
 | Bodega Boutique | 25% de reintegro; 20% de reintegro | 29 y 30 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 para TC Visa Infinite y Gs. 2.000.000 para TC Visa Signature, Mastercard Black, Visa Clásica y Visa Oro. Válido para transacciones realizadas a través del POS  |
@@ -69,7 +69,6 @@ Total de beneficios: 44
 |---|---|---|---|
 | H&M | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas se solicita en caja para compras a partir de Gs. 1.000.000 para compras realizadas a través del POS de la Red Infonet .Válido para las sucursales de Paseo La Galería, Distrito Perseverancia y su E-  |
 | Miércoles Mariscal | 20% de descuento; Hasta 3 cuotas sin intereses | Todos los Miércoles | El descuento se realiza en caja. Aplica para tiendas adheridas a la promoción y pagos realizados a través del POS de la Red Infonet. La cantidad de cuotas se solicita en caja, hasta 3 cuotas sin intereses para compras a  |
-| Navidad Anticipada | 30% de descuento; +10% de reintegro; 12 cuotas sin intereses | 10 al 14 de diciembre | El descuento se aplica en caja. Tope de compra para el reintegro acumulado por cuenta de tarjeta Gs. 10.000.000 en el conjunto de locales adheridos. La cantidad de cuotas debe ser solicitado en caja para compras a partir |
 | Sfera | 20% de reintegro; Exclusivo para pagos con QR; 12 cuotas sin intereses | Todos los Sábados | Valido para la tienda Sfera de Distrito Perseverancia. Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 para las tarjetas de crédito Visa Infinite, Visa Signature, Mastercard Black, Visa Clásica y Visa Oro. P |
 
 ## Supermercados

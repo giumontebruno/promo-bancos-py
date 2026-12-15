@@ -2,7 +2,7 @@
 
 Fuente: https://www.universitaria.coop/promociones
 
-Total de beneficios verificados: 66
+Total de beneficios verificados: 62
 
 ## Electrodomésticos
 
@@ -27,12 +27,6 @@ Total de beneficios verificados: 66
 |---|---|---|---|---|
 | Estaciones ENERGY | 20% de reintegro con QR | todos los miércoles | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1791460732.pdf) |
 | Estaciones ENERGY | 10% de reintegro con tarjeta física | todos los miércoles | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1791460732.pdf) |
-
-## Estética
-
-| Comercio/Promoción | Beneficio | Día | Vigencia | Bases |
-|---|---|---|---|---|
-| BELLMONT BARBERÍA | 20% de descuento en servicios | Todos los Días | Vigencia Desde el 24 de noviembre de 2025 hasta el 24 de noviembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/1764702833.pdf) |
 
 ## Farmacias
 
@@ -91,7 +85,6 @@ Total de beneficios verificados: 66
 | Avenida Autocentro | Hasta 6 cuotas sin intereses | Todos los días | Vigencia Desde el 09 de junio de 2026 hasta el 09 de junio de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1783513098.pdf) |
 | GRUPO SAJA - BAJAJ | 10% de descuento en modelos participantes | Todos los Días | Vigencia Desde el 08 de julio de 2026 hasta el 08 de julio de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/1786111849.pdf) |
 | NEUMATEC | 10% de descuento | Todos los días | Vigencia Desde el 01 de abril de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1781007551.pdf) |
-| SCORECAR | 10% de descuento todos los días | todos los días | Vigencia Desde el 9 de diciembre de 2025 hasta el 9 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/1770216818.pdf) |
 | Todo Cubierta | 5% de descuento en cubiertas | Lunes, martes y jueves | Vigencia Desde el 01 de mayo de 2026 hasta el 01 de mayo de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1783514643.pdf) |
 | Todo Cubierta | 10% de descuento en cubiertas | Miércoles y viernes | Vigencia Desde el 01 de mayo de 2026 hasta el 01 de mayo de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1783514643.pdf) |
 | Todo Cubierta | 20% de descuento en alineación, balanceo y rotación | Todos los días | Vigencia Desde el 01 de mayo de 2026 hasta el 01 de mayo de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1783514643.pdf) |
@@ -151,11 +144,9 @@ Total de beneficios verificados: 66
 | JOSE A. CARRON | 5% de descuento en lentes de contacto descartables | Todos los días | Vigencia Desde el 25 de febrero de 2019 hasta el 25 de febrero de 2020 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1770649913.pdf) |
 | Meister | 15% de descuento | Todos los días | Vigencia Desde el 04 de junio de 2018 hasta el 04 de junio de 2019, con renovación automática | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1687871721.pdf) |
 | ÓPTICA B&E - CDE | 10% de descuento en armazones y cristales | Todos los días | Vigencia Desde 02 de octubre de 2019, con renovación automática | [PDF](https://www.universitaria.coop/assets_front/img/promos/1752158977.pdf) |
-| ÓPTICA CARRON | 20% de descuento en armazones con cristales o armazones de sol | Todos los días | Vigencia Desde el 21 de octubre de 2025 hasta el 21 de octubre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1761940310.pdf) |
-| ÓPTICA CARRON | 15% de descuento en cristales solamente | Todos los días | Vigencia Desde el 21 de octubre de 2025 hasta el 21 de octubre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1761940310.pdf) |
 | ÓPTICA LUCE | hasta 6 cuotas sin intereses | todos los días | Vigencia Desde el 24 de setiembre de 2026 hasta el 24 de septiembre de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1796300148.pdf) |
 | ÓPTICA VISIÓN | 20% de descuento en anteojos ópticos | Todos los Días | Vigencia Desde el 14 de abril de 2026 hasta el 14 de abril de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/1786456992.pdf) |
 | ÓPTICA VISIÓN | 15% de descuento en lentes de contacto | Todos los Días | Vigencia Desde el 14 de abril de 2026 hasta el 14 de abril de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/1786456992.pdf) |
 | ÓPTICA VISIÓN | 15% de descuento en monturas solares | Todos los Días | Vigencia Desde el 14 de abril de 2026 hasta el 14 de abril de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/1786456992.pdf) |
-| ÓPTICA jNESSI | 15% de descuento en armazones y lentes de sol | todos los días | Vigencia Desde el 20 de noviembre de 2025 hasta el 20 de noviembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1786454633.pdf) |
-| ÓPTICA jNESSI | 5% de descuento en cristales | todos los días | Vigencia Desde el 20 de noviembre de 2025 hasta el 20 de noviembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1786454633.pdf) |
+| ÓPTICA jNESSI | 15% de descuento en armazones y lentes de sol | todos los días | Vigencia Desde el 20 de noviembre de 2025 hasta el 20 de noviembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797270137.pdf) |
+| ÓPTICA jNESSI | 5% de descuento en cristales | todos los días | Vigencia Desde el 20 de noviembre de 2025 hasta el 20 de noviembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797270137.pdf) |

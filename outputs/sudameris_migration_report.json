@@ -1,7 +1,22 @@
 {
-  "checked_at": "2026-12-13T22:44:38.312845+00:00",
-  "campaigns": 74,
+  "checked_at": "2026-12-15T03:26:09.051726+00:00",
+  "campaigns": 76,
   "failures": [
+    {
+      "campaign": "FIN DE AÑO 2026",
+      "url": "https://www.sudameris.com.py/personas/beneficios/fin-de-ano-2026",
+      "reason": "No quantified benefit on official page; retained in staging only"
+    },
+    {
+      "campaign": "FIN DE AÑO 2026 – DISTRITO PERSEVERANCIA",
+      "url": "https://www.sudameris.com.py/personas/beneficios/fin-de-ano-2026-distrito-perseverancia",
+      "reason": "No quantified benefit on official page; retained in staging only"
+    },
+    {
+      "campaign": "FIN DE AÑO 2026 – THE TOWN",
+      "url": "https://www.sudameris.com.py/personas/beneficios/fin-de-ano-2026-the-town",
+      "reason": "No quantified benefit on official page; retained in staging only"
+    },
     {
       "campaign": "Asunción y Gran Asunción",
       "url": "https://www.sudameris.com.py/personas/beneficios/zona-central-asuncion-y-gran-asuncion",
