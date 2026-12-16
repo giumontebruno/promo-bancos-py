@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T03:05:00.951854+00:00",
-  "promotion_count": 4520,
+  "generated_at": "2026-12-16T18:05:07.019261+00:00",
+  "promotion_count": 4504,
   "banks": [
     "Atlas",
     "BNF",
@@ -47,9 +47,9 @@
     "Cualquier comercio",
     "Cuotas sin intereses",
     "Cuotas y tarjetas",
+    "Decathlon",
     "Deportes",
     "Deportes y clubes",
-    "Derma Boutique",
     "Educación",
     "Electrodomésticos",
     "Electrónica",
@@ -134,7 +134,6 @@
     "Teatro",
     "Tecnología",
     "Tienda Movil",
-    "Tienda Móvil",
     "Tiendas",
     "Tiendas de Moda",
     "Universidad",
@@ -148,6 +147,7 @@
     "Viajes",
     "Viajes y turismo",
     "Villarrica",
+    "ZARA HOME",
     "Óptica",
     "Ópticas",
     "Últimos días"
@@ -1777,7 +1777,32 @@
     "d482354c19639f98": "2c139621d5eca701",
     "04c259228b3feae2": "9719da5c4684333f",
     "a38bc78cec7415b5": "15460147f991fbb2",
-    "f4766510f49aee07": "560f3834ff9095b4"
+    "f4766510f49aee07": "560f3834ff9095b4",
+    "df1e4fa4f6bd51b6": "2b51fc476124ce7c",
+    "38f2f794ce17fa2f": "95b6705005f59258",
+    "0f76abedfa6ea1c9": "b7538169ef76f067",
+    "92393d4658d01ad5": "7e8f8e0aad683528",
+    "fab24d7d5b23d785": "1e79fddee531916e",
+    "ff92548110347316": "85c9ebf95b50b363",
+    "e070ae539a320cf2": "c85143fb82c72896",
+    "0261d6fab3eb8e09": "b0498ff88f7a5064",
+    "f08896d21b06b5b6": "a1cc026a399433b2",
+    "41668be1c06b3e3b": "a3e0c2d7dced22ac",
+    "1799051e23e97769": "133272e16a9e9f2f",
+    "7fa2033546dd76e9": "4ab0e670f8b82ba7",
+    "bcc7de531f6bdc47": "dd28ee9e777954f6",
+    "f65e0a02f43681ae": "b13d3f74e823bebb",
+    "7bbd6787259e63f0": "3402247e324f2556",
+    "79f78a9d331da0c5": "e0536800e451f32e",
+    "f33f7ea546150f4a": "f68859e9aef38615",
+    "4623bad39e159b7c": "de276d4aa50b7d19",
+    "fd0a4bc1b0ef565f": "52c7aa7f621ed2d7",
+    "bb9771c8b4266dab": "ce4596b2888a7ba4",
+    "7b9df5d75cb326b0": "ebd2ffb401744b44",
+    "864e80128d4539f6": "df4a5b79b6b93786",
+    "12f1369718f0fa67": "a5976ad1c8140706",
+    "8bc09243fff2097b": "6fd2178d3abfc05b",
+    "59e10e5f2b53fd96": "0e1b0f7fd222787d"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {
@@ -5117,6 +5142,202 @@
       "bank": "Bancop",
       "merchant_name": "TIGO",
       "source_url": "https://www.bancop.com.py:443/public/46a987455a1b4d66cc5bc0c23045d8b4.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "100d01025ab0eb05": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "Bernardino Hamburguesas",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/modificacion%20byc%20vencidas%20junio%20sin%20tarjetas/Basa_Alianzas_Bases-Y-Condiciones_Bernardino%20Hamburguesas.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "5ff656c7b8c3deb3": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "Bernardino Hamburguesas",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/modificacion%20byc%20vencidas%20junio%20sin%20tarjetas/Basa_Alianzas_Bases-Y-Condiciones_Bernardino%20Hamburguesas.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "2e841d591c13c1ae": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "ALAIA ALEGRIA DEL CERRO",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/hoteles.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "4b41b31833c71edf": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "ALAIA ALEGRIA DEL CERRO",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/hoteles.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "11b97edf9e308c3c": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "ALOFT",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/hoteles.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "bfed0bd3c6d6156a": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "ALOFT",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/hoteles.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "2cab225d3f4ae79c": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "HILTON GARDEN",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/hoteles.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "3c1ad9d680431561": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "HILTON GARDEN",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/hoteles.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "43d867ba57b11e4e": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "SHERATON",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/hoteles.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "0a812399e2857e32": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "SHERATON",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/hoteles.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "e46f27f1667c5364": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "YACHT Y GOLF CLUB PARAGUAYO",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/hoteles.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "5f16186605cf1a85": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "YACHT Y GOLF CLUB PARAGUAYO",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/hoteles.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "881988e02872a1ba": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "Box",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "664cbdbef97e2ab1": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "Box",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "a800cca2f48f6050": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "El Pueblo",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "eb6eb008b9fc4b68": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "El Pueblo",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "9991a22e703ad70e": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "La Preferida",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "cd0710c518c88ad6": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "La Preferida",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "a656d4dd00cba601": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "La Rosarina",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "b06675b7afc5d33f": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "La Rosarina",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "e5dba9fbf5e4d03f": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "Los Jardines",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "27a6bef6a1b94b7b": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "Los Jardines",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "55aaf9c11e8d19d0": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "Real",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "92eed580013761c2": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "Real",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "18e4b5249d8ed05f": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "Salemma",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "922342cdb6d6d594": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "Salemma",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "b93b0cedb7e9dad8": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "Villa Sofia",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "1b62bb435f7fb8a0": {
+      "reason": "not_in_current_sources",
+      "bank": "Basa",
+      "merchant_name": "Villa Sofia",
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
       "last_known_ends_on": "2026-12-31"
     }
   },

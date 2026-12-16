@@ -2,7 +2,7 @@
 
 Fuente: https://www.itau.com.py/beneficios
 
-Total de beneficios: 470
+Total de beneficios: 472
 
 ## Alemania Cell
 
@@ -147,11 +147,11 @@ Total de beneficios: 470
 | La tienda de Rosita | 20 % 6 Cuotas sin intereses; 20% de reintegro y hasta 6 cuotas sin intereses. | Aplica jueves, viernes y sábado | 2025-08-18 hasta 2026-12-31 |
 | RODRIGUEZ GRAD | 10 % 10 Cuotas sin intereses; 10% de ahorro y hasta 10 cuotas sin intereses | No especificado | 2025-08-08 hasta 2026-12-31 |
 
-## Derma Boutique
+## Decathlon
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
-| Derma | 6 Cuotas sin intereses 10 %; 20% de ahorro y hasta 6 cuotas sin intereses. | No especificado | 2024-03-19 hasta 2026-12-18 |
+| Decathlon | 20 % 10 Cuotas sin intereses; 20% de reintegro y hasta 10 cuotas sin intereses. | No especificado | 2026-02-06 hasta 2026-12-20 |
 
 ## Encarnación
 
@@ -298,7 +298,6 @@ Total de beneficios: 470
 | LAS PEPAS | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses. | No especificado | 2026-11-24 hasta 2026-12-31 |
 | SAX | 10 Cuotas sin intereses 15 %; Tenés 15% de ahorro + 5% BILLETERAS y hasta 10 cuotas sin intereses | No especificado | 2024-05-09 hasta 2026-12-20 |
 | Todo Costura | 12 Cuotas sin intereses; Hasta 12 cuotas sin intereses. | No especificado | 2026-01-12 hasta 2026-12-31 |
-| Zora | 6 Cuotas sin intereses 25 % Hasta; Tenes 20% de ahorro con tarjeta de crédito Itaú + 5% pagando con GPAY y APPLE PAY + hasta 6 cuotas sin intereses | No especificado | 2026-11-05 hasta 2026-12-19 |
 
 ## Itaú Personal Bank
 
@@ -401,21 +400,21 @@ Total de beneficios: 470
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
 | Almacen De Pizzas | 20 %; 20% de ahorro. | Lunes a Viernes | 2022-04-30 hasta 2027-01-31 |
-| Bellini | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
-| Delice de France | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
-| El Café de aca | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
-| Hanna | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
-| Heladería Paris | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
-| Il Capo | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
-| Juan Valdez | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
-| KFC | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
-| Mostaza | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
-| PEDERZANI | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
-| Pizza Hut | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
-| Quattro D | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
-| Shangri La | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
-| Starbucks | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
-| Sushi Pop | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2026-12-31 |
+| Bellini | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
+| Delice de France | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
+| El Café de aca | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
+| Hanna | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
+| Heladería Paris | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
+| Il Capo | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
+| Juan Valdez | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
+| KFC | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
+| Mostaza | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
+| PEDERZANI | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
+| Pizza Hut | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
+| Quattro D | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
+| Shangri La | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
+| Starbucks | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
+| Sushi Pop | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
 
 ## Neuland
 
@@ -504,7 +503,6 @@ Total de beneficios: 470
 |---|---|---|---|
 | Areté | 15 %; Tenes 15% de ahorro. | Aplica los domingos | 2026-01-04 hasta 2026-12-31 |
 | CASA GRUTTER | 15 % Hasta; Tenes 10% de reintegro para todas las Tarjetas de crédito y 15% para tarjetas de crédito Personal Bank VISA INFINITE y AMEX PLATINUM | No especificado | 2026-08-04 hasta 2027-02-04 |
-| Delimarket | 30 %; Tenes 30% de reintegro. | No especificado | 2026-01-03 hasta 2026-12-19 |
 | Delimarket | 20% de reintegro. | sábados | Desde 2026-03-07 hasta 2026-12-31 |
 | Delimarket | 20% de reintegro. | sábados | Desde 2026-03-07 hasta 2026-12-31 |
 | Salones Chortitzer | 20 % Hasta; Tenes 15% de reintegro + 5% reintegro con PERSONAL BANK | No especificado | 2026-11-19 hasta 2026-12-29 |
@@ -526,13 +524,8 @@ Total de beneficios: 470
 | Compumarket | 15 Cuotas sin intereses; hasta 15 cuotas sin intereses. | No especificado | 2024-12-09 hasta 2026-12-31 |
 | Hp Store | 25 % 10 Cuotas sin intereses; Tenes hasta 25% de descuento y hasta 10 cuotas sin intereses. | No especificado | 2025-01-02 hasta 2026-12-31 |
 | Personal | 12 Cuotas sin intereses; hasta 12 cuotas sin intereses. | No especificado | 2024-04-05 hasta 2026-12-31 |
-| Tigo | 12 Cuotas sin intereses; Hasta 12 cuotas sin intereses. | No especificado | 2026-01-07 hasta 2026-12-31 |
-
-## Tienda Móvil
-
-| Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
-|---|---|---|---|
 | Tienda Móvil | 18 Cuotas sin intereses; Tenes hasta 18 cuotas sin intereses. | No especificado | 2024-02-10 hasta 2026-12-24 |
+| Tigo | 12 Cuotas sin intereses; Hasta 12 cuotas sin intereses. | No especificado | 2026-01-07 hasta 2026-12-31 |
 
 ## Varios
 
@@ -540,12 +533,10 @@ Total de beneficios: 470
 |---|---|---|---|
 | Almacen de Mascotas | 6 Cuotas sin intereses 15 %; 15% de ahorro y hasta 6 cuotas sin intereses. | Aplica los sábados | 2024-09-24 hasta 2026-12-26 |
 | BELLA AURORA | 12 Cuotas sin intereses; Tenes hasta 12 cuotas sin intereses. | No especificado | 2026-06-26 hasta 2026-12-31 |
-| CEDIVEP | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses | No especificado | 2026-08-06 hasta 2026-12-19 |
 | Casa Corbellani | 20 % 10 Cuotas sin intereses; 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2025-05-10 hasta 2026-12-31 |
 | Colegios y Universidades de Py | 10 Cuotas sin intereses; Hasta 10 cuotas sin intereses. | No especificado | 2022-01-25 hasta 2027-06-30 |
 | Condor | 15 % 6 Cuotas sin intereses; Tenes 15% de ahorro con Tarjeta de Crédito + Hasta 6 cuotas sin intereses. | No especificado | 2026-10-16 hasta 2026-12-31 |
 | Decodepot | 10 Cuotas sin intereses 20 %; Tenes 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2024-08-20 hasta 2026-12-24 |
-| E-Cycles | 25 % Hasta 6 Cuotas sin intereses; Tenés 20% de ahorro + 5% pagando con GPAY y APPLE PAY y hasta 6 cuotas sin intereses | No especificado | 2024-08-13 hasta 2026-12-19 |
 | EXA GOETHE | 6 Cuotas sin intereses; Tenes 6 cuotas sin intereses. | No especificado | 2026-03-05 hasta 2026-12-31 |
 | El Deposito | 10 Cuotas sin intereses 30 % Hasta; Tenes hasta 30% de ahorro y hasta 10 cuotas sin intereses | No especificado | 2025-11-24 hasta 2026-12-31 |
 | Feria Asunción | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses. | No especificado | 2025-03-14 hasta 2026-12-31 |
@@ -560,7 +551,6 @@ Total de beneficios: 470
 | Municipalidad de Misiones | 12 Cuotas sin intereses; Hasta 12 cuotas sin intereses. | No especificado | 2022-01-12 hasta 2027-06-30 |
 | Municipalidad de San Bernardino | 12 Cuotas sin intereses; Hasta 12 cuotas sin intereses. | No especificado | 2022-01-12 hasta 2027-06-30 |
 | Nueva Americana | 20 % 6 Cuotas sin intereses; 20% de ahorro y hasta 6 cuotas sin intereses. | No especificado | 2024-07-06 hasta 2026-12-26 |
-| PIK | 20 %; 20% de reintegro con tus tarjetas de crédito Itaú | No especificado | 2026-07-21 hasta 2026-12-19 |
 | Shell | 20% de reintegro. | lunes | Desde 2026-02-23 hasta 2026-12-31 |
 | Shell | 20% de reintegro. | lunes | Desde 2026-02-23 hasta 2026-12-31 |
 | Toni Gie | 15 % 6 Cuotas sin intereses; Tenes 15% de ahorro y hasta 6 cuotas sin intereses. | No especificado | 2025-10-27 hasta 2026-12-25 |
@@ -647,15 +637,27 @@ Total de beneficios: 470
 | UG Hogar | 10 % 10 Cuotas sin intereses; Tenes 10% de reintegro y hasta 10 cuotas sin intereses | Aplica LUNES A VIERNES; LUNES A VIERNES | 2023-04-28 hasta 2026-12-31 |
 | Valerie | 30 % 6 Cuotas sin intereses; 10% de ahorro y hasta 10 cuotas sin intereses. | Aplica JUEVES, VIERNES Y SABADOS | 2024-02-02 hasta 2026-12-31 |
 
+## ZARA HOME
+
+| Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
+|---|---|---|---|
+| Zara Home | 10 Cuotas sin intereses 20 %; Tenes 20% de reintegro y hasta 10 cuotas sin intereses. | No especificado | 2025-12-18 hasta 2026-12-19 |
+
 ## Últimos días
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
 | Alma Mare | 6 Cuotas sin intereses 25 % Hasta; Tenes 20% de ahorro + 5% pagando con PERSONAL BANK y hasta 6 cuotas sin intereses. | No especificado | 2026-12-14 hasta 2026-12-16 |
+| CEDIVEP | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses | No especificado | 2026-08-06 hasta 2026-12-19 |
 | Casa rica | 20 %; 20% de ahorro. | No especificado | 2025-12-18 hasta 2026-12-17 |
 | Cootchy Coo | 10 Cuotas sin intereses 25 % Hasta; Tenes 20% de ahorro + 5% adicional con GPAY y APPLE PAY y hasta 10 cuotas sin intereses | No especificado | 2026-01-07 hasta 2026-12-16 |
-| DIVANA | 6 Cuotas sin intereses 10 %; Tenes 10% de ahorro y hasta 6 cuotas sin intereses. | No especificado | 2026-12-14 hasta 2026-12-15 |
-| FAUSTO CULTURAL | 10 Cuotas sin intereses; Tenes 10 cuotas sin intereses. | No especificado | 2026-11-18 hasta 2026-12-15 |
+| Delimarket | 30 %; Tenes 30% de reintegro. | No especificado | 2026-01-03 hasta 2026-12-19 |
+| Derma | 6 Cuotas sin intereses 10 %; 20% de ahorro y hasta 6 cuotas sin intereses. | No especificado | 2024-03-19 hasta 2026-12-18 |
+| Derma | 6 Cuotas sin intereses 10 %; Tenes 10% de reintegro adicional y hasta 6 cuotas sin intereses | No especificado | 2025-05-06 hasta 2026-12-18 |
+| E-Cycles | 25 % Hasta 6 Cuotas sin intereses; Tenés 20% de ahorro + 5% pagando con GPAY y APPLE PAY y hasta 6 cuotas sin intereses | No especificado | 2024-08-13 hasta 2026-12-19 |
 | Maria la Paz | 10 Cuotas sin intereses 25 % Hasta; Tenes 20% de ahorro + 5% adicional con GPAY y APPLE PAY y hasta 10 cuotas sin intereses | No especificado | 2026-01-07 hasta 2026-12-16 |
+| Massimo Dutti | 20 % 10 Cuotas sin intereses; 20% de reintegro y hasta 10 cuotas sin intereses. | No especificado | 2026-06-17 hasta 2026-12-18 |
+| PIK | 20 %; 20% de reintegro con tus tarjetas de crédito Itaú | No especificado | 2026-07-21 hasta 2026-12-19 |
 | Pulsak | 20 % 6 Cuotas sin intereses; Tenes 20% de ahorro y hasta 6 cuotas sin intereses. | No especificado | 2026-04-16 hasta 2026-12-17 |
+| Zora | 6 Cuotas sin intereses 25 % Hasta; Tenes 20% de ahorro con tarjeta de crédito Itaú + 5% pagando con GPAY y APPLE PAY + hasta 6 cuotas sin intereses | No especificado | 2026-11-05 hasta 2026-12-19 |
 

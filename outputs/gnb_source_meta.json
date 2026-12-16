@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-16T02:53:07.603774+00:00",
+  "checked_at": "2026-12-16T17:52:12.731706+00:00",
   "coverage": "183 official cards extracted from GNB's public API; every card retains its official detail and terms links",
-  "records": 289,
+  "records": 291,
   "reviewed_documents": [],
   "document_failures": [
     {
       "id": 688,
       "source_url": "https://www.beneficiosbancognb.com.py/imagenes/5405_bases-y-condiciones-casa-rica-fiestas-ricas-sorteo-0-km.pdf",
-      "attempted_at": "2026-12-16T02:53:08.092662+00:00",
+      "attempted_at": "2026-12-16T17:52:13.242911+00:00",
       "reason": "document_fetch_failed",
       "error_type": "HTTPError",
       "http_status": 403
@@ -15,7 +15,7 @@
     {
       "id": 52,
       "source_url": "https://www.beneficiosbancognb.com.py/imagenes/2543_bases-y-condiciones-tonina-julio.pdf",
-      "attempted_at": "2026-12-16T02:53:08.176767+00:00",
+      "attempted_at": "2026-12-16T17:52:13.325126+00:00",
       "reason": "document_fetch_failed",
       "error_type": "HTTPError",
       "http_status": 403
@@ -25,7 +25,7 @@
     {
       "id": 688,
       "source_url": "https://www.beneficiosbancognb.com.py/imagenes/5405_bases-y-condiciones-casa-rica-fiestas-ricas-sorteo-0-km.pdf",
-      "attempted_at": "2026-12-16T02:53:08.092662+00:00",
+      "attempted_at": "2026-12-16T17:52:13.242911+00:00",
       "reason": "document_fetch_failed",
       "error_type": "HTTPError",
       "http_status": 403
@@ -33,7 +33,7 @@
     {
       "id": 52,
       "source_url": "https://www.beneficiosbancognb.com.py/imagenes/2543_bases-y-condiciones-tonina-julio.pdf",
-      "attempted_at": "2026-12-16T02:53:08.176767+00:00",
+      "attempted_at": "2026-12-16T17:52:13.325126+00:00",
       "reason": "document_fetch_failed",
       "error_type": "HTTPError",
       "http_status": 403
@@ -44,7 +44,7 @@
     {
       "id": 688,
       "source_url": "https://www.beneficiosbancognb.com.py/imagenes/5405_bases-y-condiciones-casa-rica-fiestas-ricas-sorteo-0-km.pdf",
-      "attempted_at": "2026-12-16T02:53:08.092662+00:00",
+      "attempted_at": "2026-12-16T17:52:13.242911+00:00",
       "reason": "document_fetch_failed",
       "error_type": "HTTPError",
       "http_status": 403
@@ -52,7 +52,7 @@
     {
       "id": 52,
       "source_url": "https://www.beneficiosbancognb.com.py/imagenes/2543_bases-y-condiciones-tonina-julio.pdf",
-      "attempted_at": "2026-12-16T02:53:08.176767+00:00",
+      "attempted_at": "2026-12-16T17:52:13.325126+00:00",
       "reason": "document_fetch_failed",
       "error_type": "HTTPError",
       "http_status": 403

@@ -1,7 +1,12 @@
 {
   "status": "partial",
-  "catalog_discovered": 57,
+  "catalog_discovered": 58,
   "skipped": [
+    {
+      "id": "548",
+      "title": "NISSEI - PROMO FIN DE AÑO",
+      "reason": "source_changed_requires_review"
+    },
     {
       "id": "472",
       "title": "AGENCIAS DE VIAJES",
@@ -136,6 +141,6 @@
   "coverage_complete": false,
   "reason": "All 58 initial cards individually reviewed. Missing-year and wrong-merchant documents quarantined; changed/new campaigns require review.",
   "bank": "bancop",
-  "attempted_at": "2026-12-16T03:04:33.093428+00:00",
+  "attempted_at": "2026-12-16T18:04:38.078204+00:00",
   "rows": 42
 }

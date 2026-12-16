@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T03:05:00.951854+00:00",
-  "input_count": 3285,
-  "promotion_count": 4520,
-  "duplicates_removed": -1235,
+  "generated_at": "2026-12-16T18:05:07.019261+00:00",
+  "input_count": 3266,
+  "promotion_count": 4504,
+  "duplicates_removed": -1238,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -1612,28 +1612,53 @@
     "d482354c19639f98": "2c139621d5eca701",
     "04c259228b3feae2": "9719da5c4684333f",
     "a38bc78cec7415b5": "15460147f991fbb2",
-    "f4766510f49aee07": "560f3834ff9095b4"
+    "f4766510f49aee07": "560f3834ff9095b4",
+    "df1e4fa4f6bd51b6": "2b51fc476124ce7c",
+    "38f2f794ce17fa2f": "95b6705005f59258",
+    "0f76abedfa6ea1c9": "b7538169ef76f067",
+    "92393d4658d01ad5": "7e8f8e0aad683528",
+    "fab24d7d5b23d785": "1e79fddee531916e",
+    "ff92548110347316": "85c9ebf95b50b363",
+    "e070ae539a320cf2": "c85143fb82c72896",
+    "0261d6fab3eb8e09": "b0498ff88f7a5064",
+    "f08896d21b06b5b6": "a1cc026a399433b2",
+    "41668be1c06b3e3b": "a3e0c2d7dced22ac",
+    "1799051e23e97769": "133272e16a9e9f2f",
+    "7fa2033546dd76e9": "4ab0e670f8b82ba7",
+    "bcc7de531f6bdc47": "dd28ee9e777954f6",
+    "f65e0a02f43681ae": "b13d3f74e823bebb",
+    "7bbd6787259e63f0": "3402247e324f2556",
+    "79f78a9d331da0c5": "e0536800e451f32e",
+    "f33f7ea546150f4a": "f68859e9aef38615",
+    "4623bad39e159b7c": "de276d4aa50b7d19",
+    "fd0a4bc1b0ef565f": "52c7aa7f621ed2d7",
+    "bb9771c8b4266dab": "ce4596b2888a7ba4",
+    "7b9df5d75cb326b0": "ebd2ffb401744b44",
+    "864e80128d4539f6": "df4a5b79b6b93786",
+    "12f1369718f0fa67": "a5976ad1c8140706",
+    "8bc09243fff2097b": "6fd2178d3abfc05b",
+    "59e10e5f2b53fd96": "0e1b0f7fd222787d"
   },
   "by_bank": {
-    "Atlas": 66,
+    "Atlas": 67,
     "BNF": 142,
     "Bancop": 44,
-    "Basa": 91,
+    "Basa": 66,
     "Continental": 973,
     "Coop. Universitaria": 75,
     "Familiar": 420,
-    "GNB": 575,
-    "Interfisa": 219,
-    "Itaú": 777,
+    "GNB": 577,
+    "Interfisa": 221,
+    "Itaú": 781,
     "Solar": 54,
     "Sudameris": 388,
     "ueno bank": 696
   },
   "issue_counts": {
-    "source_verification_pending": 383,
-    "limits_unconfirmed": 460,
-    "validity_unconfirmed": 52,
-    "multiple_purchase_limits": 341,
+    "source_verification_pending": 384,
+    "limits_unconfirmed": 462,
+    "validity_unconfirmed": 53,
+    "multiple_purchase_limits": 342,
     "source_amount_conflict": 21,
     "multiple_refund_limits": 195,
     "conflicting_dates": 1
@@ -1821,6 +1846,16 @@
       "merchant": "Isalú delSol Shopping",
       "issues": [
         "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "8e62a8c58750156e",
+      "bank": "Atlas",
+      "merchant": "Joolz Aniversario",
+      "issues": [
+        "validity_unconfirmed",
+        "limits_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
@@ -4461,6 +4496,16 @@
       "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20NICOLE%20NOVEDADES.pdf"
     },
     {
+      "id": "73ff3489ddca6103",
+      "bank": "Interfisa",
+      "merchant": "EXTRA SUPERMERCADO MAYORISTA",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PROMOCIONES/byc-promo-extra-dic-1.pdf"
+    },
+    {
       "id": "0286e24458798298",
       "bank": "Interfisa",
       "merchant": "AVANZA DENTAL",
@@ -4936,6 +4981,15 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16790&c=31515"
+    },
+    {
+      "id": "0877e87fde71e756",
+      "bank": "Itaú",
+      "merchant": "Derma",
+      "issues": [
+        "multiple_purchase_limits"
+      ],
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16227&c=30086"
     },
     {
       "id": "910b03e7aa96db46",
