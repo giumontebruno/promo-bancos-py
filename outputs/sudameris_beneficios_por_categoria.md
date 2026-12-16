@@ -1,6 +1,6 @@
 # Sudameris - beneficios por categoria
 
-Total de promociones: 383
+Total de promociones: 384
 
 ## Clubes
 
@@ -295,6 +295,7 @@ Total de promociones: 383
 | 12 cuotas sin interés | Hasta 12 cuotas sin interés en rubros adheridos | Todos los días | Desde 2026-01-01 hasta 2026-12-31 |
 | 360 Consultores S.A. | 20% de reintegro Hasta 12 cuotas sin interés | viernes y sábados | Desde 2026-03-06 hasta 2027-02-27 |
 | 50 Calces | 20% de reintegro Hasta 10 Cuotas sin interés | Viernes y sábados | Desde 2026-03-13 hasta 2027-02-27 |
+| ALTITUDE - NATSU SESSIONS | 20% | No especificado | Desde el 15/12/2026 al 20/12/2026 |
 | Acuario Comercial | 20% de reintegro | Viernes y sábado | Desde 2025-04-11 hasta 2027-02-27 |
 | Acuario Comercial | Hasta 10 cuotas sin interés | Viernes y sábado | Desde 2025-04-11 hasta 2027-02-27 |
 | Algo Distinto | 20% de reintegro | Viernes y sábado | Desde 2026-03-06 hasta 2027-02-27 |

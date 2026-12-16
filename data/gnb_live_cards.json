@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-15T03:25:30.710457+00:00",
-  "total": 182,
+  "checkedAt": "2026-12-16T02:53:07.603774+00:00",
+  "total": 183,
   "cards": [
     {
       "id": 688,
@@ -163,7 +163,7 @@
         "No aplica a pagos posteriores a la fecha ni pagos contra entrega de productos.",
         "Consulte las bases y condiciones para más información acerca del beneficio."
       ],
-      "termsUrl": "https://www.beneficiosbancognb.com.py/imagenes/2301_bases-y-condiciones-arete-dia-gnb-diciembre.pdf",
+      "termsUrl": "https://www.beneficiosbancognb.com.py/imagenes/2589_bases-y-condiciones-arete-dia-gnb-diciembre.pdf",
       "imageUrl": "https://www.beneficiosbancognb.com.py/imagenes/2460_img-arete-festa-diagnbsept.png"
     },
     {
@@ -221,6 +221,25 @@
       ],
       "termsUrl": "https://www.beneficiosbancognb.com.py/imagenes/5446_bases-y-condiciones-paraguay-courier.pdf",
       "imageUrl": "https://www.beneficiosbancognb.com.py/imagenes/5445_paraguay-courier-11-2026-web.png"
+    },
+    {
+      "id": 705,
+      "title": "Purificación García",
+      "startDate": "2026-12-16",
+      "endDate": "2026-12-17",
+      "miniDescription": "25% de descuento y hasta 12 cuotas sin intereses",
+      "category": "Días GNB",
+      "lines": [
+        "25% de descuento y hasta 12 cuotas sin intereses",
+        "Única y exclusivamente el 16 de diciembre del 2026.",
+        "25% de reintegro para pagos con tarjetas de crédito Mastercard Metalcard Premier, Black Premier y Visa Infinite Premier del Banco GNB Paraguay.",
+        "Hasta 12 cuotas sin intereses para pagos con tarjetas de crédito Mastercard Metalcard Premier, Black Premier y Visa Infinite Premier del Banco GNB Paraguay.",
+        "No participan de la promoción las tarjetas de débito; tarjetas de crédito Mastercard Clásicas, Oro, Black, y Visa Clásicas, Oro, Experience, Platinum; de afinidades Empresariales, Corporativas, Gift Card, Gourmet Card y Prepagas.",
+        "Tope de compra por el periodo de la promoción Gs. 20.000.000 (guaranies veinte millones) por cuenta de tarjeta de crédito (incluye titulares y adicionales).",
+        "Beneficio no acumulable con otras promociones."
+      ],
+      "termsUrl": "https://www.beneficiosbancognb.com.py/imagenes/123_bases-y-condiciones-purificacion-garcia-12-2026.pdf",
+      "imageUrl": "https://www.beneficiosbancognb.com.py/imagenes/5461_ch-12-2026-web.png"
     },
     {
       "id": 148,

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T03:44:55.273490+00:00",
-  "promotion_count": 4539,
+  "generated_at": "2026-12-16T03:05:00.951854+00:00",
+  "promotion_count": 4520,
   "banks": [
     "Atlas",
     "BNF",
@@ -71,7 +71,6 @@
     "Ferreterías",
     "Ferreterías y Talleres del País",
     "Filadelfia",
-    "Financiación",
     "Florerías",
     "Frigorificos",
     "Gastronomia",
@@ -4922,6 +4921,202 @@
       "bank": "GNB",
       "merchant_name": "Tienda Piccolino",
       "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/299",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "25f845fe4c66e68e": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Miércoles Plus",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": "2026-12-23"
+    },
+    "e45a31bb3d86a215": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Promo Verano",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "4226ee1528c043c4": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Promo Verano",
+      "source_url": "https://www.bancoatlas.com.py/web//Estaciones%20de%20servicio%20Promo%20Verano.jpg",
+      "last_known_ends_on": null
+    },
+    "9f992ab6a3387678": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Promo Verano",
+      "source_url": "https://www.bancoatlas.com.py/web//Supermercados%20Promo%20Verano.jpg",
+      "last_known_ends_on": null
+    },
+    "4affe11cd2bc2a7c": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "ADELANTO EN EFECTIVO",
+      "source_url": "https://www.bancop.com.py:443/public/c905732edcb852dfde88f1674f49267e.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "4359f5f2907c45e1": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "AGENCIAS DE VIAJES",
+      "source_url": "https://www.bancop.com.py:443/public/c802407fec08089d1bd0ea4dee63fd6f.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "53dfc5e9051e9d62": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "ALEMANIA CELL",
+      "source_url": "https://www.bancop.com.py:443/public/5fa6c198c534a43d07b6060f039a2086.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "5c746686b9fe1847": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "AUTOMOTOR",
+      "source_url": "https://www.bancop.com.py:443/public/284d872121179f72d236e015aab140b7.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "108c4c211f9947c6": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "BOA VISTA",
+      "source_url": "https://www.bancop.com.py:443/public/d61bb9169843b06c5c1633e8bf7c30cf.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "eef09859fffa1266": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "BRAUN",
+      "source_url": "https://www.bancop.com.py:443/public/74d9d07b3c393c0e1f044055c25ef6fd.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "22db4581d690304b": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "FERRETERIA PINDO",
+      "source_url": "https://www.bancop.com.py:443/public/bd40fe0efd69302eb9d1f91b4a58d926.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "3e638aa735ff07e1": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "GARDEN",
+      "source_url": "https://www.bancop.com.py:443/public/4b7a8ebf2753bbeca103e683842e32d5.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "1548bdd36a4f9e97": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "HIPER COLONIAS UNIDAS",
+      "source_url": "https://www.bancop.com.py:443/public/2f78414fae23dbffb2b33056c2cafc9f.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "085e565c267ee3cc": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "INVERFIN",
+      "source_url": "https://www.bancop.com.py:443/public/09d4a859dd0d2f901e727052c5870d7b.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "b69336fc4c6f87b4": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "Neuland — financiación en locales adheridos",
+      "source_url": "https://www.bancop.com.py:443/public/f77351e3015fa5a475ae927a0ff0db9c.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "3cccf4741960002c": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "PANDOLFO",
+      "source_url": "https://www.bancop.com.py:443/public/1141bf93f5b54a03b6f742603b1d0beb.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "6fa0035c7b992773": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "PC HOUSE",
+      "source_url": "https://www.bancop.com.py:443/public/e0437c3d6122bd8ab80a70d85cc4ad3b.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "320adcf4bf15083e": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "REPUESTO PINDO",
+      "source_url": "https://www.bancop.com.py:443/public/5381d4d40bde79465307a9dc9c1f377a.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "d159a1cc764990d8": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "SEGUROS",
+      "source_url": "https://www.bancop.com.py:443/public/f7c3aceb3ed3c3bee2a6cfc6205ac6a4.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "8116155a301d3d2e": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "TRACTO",
+      "source_url": "https://www.bancop.com.py:443/public/982c6a905cc9dc2f406e19ab067d18bf.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "09f69dc3387d1536": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "VISUAR",
+      "source_url": "https://www.bancop.com.py:443/public/c7f76e6b5c50ac7a185ef9576c196c50.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "17206b64738566d9": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "Essen — combos",
+      "source_url": "https://www.bancop.com.py:443/public/c91f508ce818aff58ecfd7add8e49494.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "7f74c6ebc153033c": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "Essen — productos individuales",
+      "source_url": "https://www.bancop.com.py:443/public/c91f508ce818aff58ecfd7add8e49494.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "ee9acbc1fd586312": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "LIBRERIA NEULAND",
+      "source_url": "https://www.bancop.com.py:443/public/f77351e3015fa5a475ae927a0ff0db9c.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "e9e29ba861b87377": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "Minishop Neuland",
+      "source_url": "https://www.bancop.com.py:443/public/f77351e3015fa5a475ae927a0ff0db9c.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "e2c1e3a93c6e7960": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "SUPERMERCADO NEULAND",
+      "source_url": "https://www.bancop.com.py:443/public/f77351e3015fa5a475ae927a0ff0db9c.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "b6c6426e685f6c69": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "SUPERMERCADO NEULAND",
+      "source_url": "https://www.bancop.com.py:443/public/f77351e3015fa5a475ae927a0ff0db9c.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "7811c869b1bd8fab": {
+      "reason": "not_in_current_sources",
+      "bank": "Bancop",
+      "merchant_name": "TIGO",
+      "source_url": "https://www.bancop.com.py:443/public/46a987455a1b4d66cc5bc0c23045d8b4.pdf",
       "last_known_ends_on": "2026-12-31"
     }
   },

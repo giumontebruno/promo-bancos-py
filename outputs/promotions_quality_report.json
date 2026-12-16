@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-15T03:44:55.273490+00:00",
-  "input_count": 3304,
-  "promotion_count": 4539,
+  "generated_at": "2026-12-16T03:05:00.951854+00:00",
+  "input_count": 3285,
+  "promotion_count": 4520,
   "duplicates_removed": -1235,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
@@ -1617,22 +1617,22 @@
   "by_bank": {
     "Atlas": 66,
     "BNF": 142,
-    "Bancop": 68,
+    "Bancop": 44,
     "Basa": 91,
     "Continental": 973,
     "Coop. Universitaria": 75,
     "Familiar": 420,
-    "GNB": 573,
+    "GNB": 575,
     "Interfisa": 219,
-    "Itaú": 775,
+    "Itaú": 777,
     "Solar": 54,
-    "Sudameris": 387,
+    "Sudameris": 388,
     "ueno bank": 696
   },
   "issue_counts": {
-    "source_verification_pending": 382,
-    "limits_unconfirmed": 476,
-    "validity_unconfirmed": 53,
+    "source_verification_pending": 383,
+    "limits_unconfirmed": 460,
+    "validity_unconfirmed": 52,
     "multiple_purchase_limits": 341,
     "source_amount_conflict": 21,
     "multiple_refund_limits": 195,
@@ -1640,13 +1640,13 @@
   },
   "review_queue": [
     {
-      "id": "25f845fe4c66e68e",
+      "id": "8837d62a9b90cc72",
       "bank": "Atlas",
       "merchant": "Miércoles Plus",
       "issues": [
         "source_verification_pending"
       ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+      "source_url": "https://www.bancoatlas.com.py/web//Mi%C3%A9rcoles%20Plus%20Diciembre.jpg"
     },
     {
       "id": "d70ba6f32e9a8624",
@@ -1714,6 +1714,15 @@
       "source_url": "https://www.bancoatlas.com.py/web/Spa%20y%20Peluqueria%20adheridas.png"
     },
     {
+      "id": "db55a22446d824b0",
+      "bank": "Atlas",
+      "merchant": "Biggie - Promo Verano",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
       "id": "ae34df3ac1953550",
       "bank": "Atlas",
       "merchant": "Bodega Boutique",
@@ -1760,24 +1769,6 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "e45a31bb3d86a215",
-      "bank": "Atlas",
-      "merchant": "Promo Verano",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "4226ee1528c043c4",
-      "bank": "Atlas",
-      "merchant": "Promo Verano",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web//Estaciones%20de%20servicio%20Promo%20Verano.jpg"
     },
     {
       "id": "389a12a60df90cb4",
@@ -1861,15 +1852,6 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
-      "id": "9f992ab6a3387678",
-      "bank": "Atlas",
-      "merchant": "Promo Verano",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web//Supermercados%20Promo%20Verano.jpg"
-    },
-    {
       "id": "7cba95e03bdc2337",
       "bank": "Atlas",
       "merchant": "Supermercados",
@@ -1888,6 +1870,15 @@
       "source_url": "https://www.bancoatlas.com.py/web//Supermercados%20Noviembre.jpg"
     },
     {
+      "id": "56f7af8fdb89162a",
+      "bank": "Atlas",
+      "merchant": "Supermercados - Promo Verano",
+      "issues": [
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web//Supermercados%20Promo%20Verano.jpg"
+    },
+    {
       "id": "e77fe8d93e9865f3",
       "bank": "Atlas",
       "merchant": "Tecnología a tu alcance",
@@ -1904,150 +1895,6 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "4affe11cd2bc2a7c",
-      "bank": "Bancop",
-      "merchant": "ADELANTO EN EFECTIVO",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/c905732edcb852dfde88f1674f49267e.pdf"
-    },
-    {
-      "id": "4359f5f2907c45e1",
-      "bank": "Bancop",
-      "merchant": "AGENCIAS DE VIAJES",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/c802407fec08089d1bd0ea4dee63fd6f.pdf"
-    },
-    {
-      "id": "53dfc5e9051e9d62",
-      "bank": "Bancop",
-      "merchant": "ALEMANIA CELL",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/5fa6c198c534a43d07b6060f039a2086.pdf"
-    },
-    {
-      "id": "5c746686b9fe1847",
-      "bank": "Bancop",
-      "merchant": "AUTOMOTOR",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/284d872121179f72d236e015aab140b7.pdf"
-    },
-    {
-      "id": "108c4c211f9947c6",
-      "bank": "Bancop",
-      "merchant": "BOA VISTA",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/d61bb9169843b06c5c1633e8bf7c30cf.pdf"
-    },
-    {
-      "id": "3e638aa735ff07e1",
-      "bank": "Bancop",
-      "merchant": "GARDEN",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/4b7a8ebf2753bbeca103e683842e32d5.pdf"
-    },
-    {
-      "id": "1548bdd36a4f9e97",
-      "bank": "Bancop",
-      "merchant": "HIPER COLONIAS UNIDAS",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/2f78414fae23dbffb2b33056c2cafc9f.pdf"
-    },
-    {
-      "id": "085e565c267ee3cc",
-      "bank": "Bancop",
-      "merchant": "INVERFIN",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/09d4a859dd0d2f901e727052c5870d7b.pdf"
-    },
-    {
-      "id": "b69336fc4c6f87b4",
-      "bank": "Bancop",
-      "merchant": "Neuland — financiación en locales adheridos",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/f77351e3015fa5a475ae927a0ff0db9c.pdf"
-    },
-    {
-      "id": "3cccf4741960002c",
-      "bank": "Bancop",
-      "merchant": "PANDOLFO",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/1141bf93f5b54a03b6f742603b1d0beb.pdf"
-    },
-    {
-      "id": "6fa0035c7b992773",
-      "bank": "Bancop",
-      "merchant": "PC HOUSE",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/e0437c3d6122bd8ab80a70d85cc4ad3b.pdf"
-    },
-    {
-      "id": "d159a1cc764990d8",
-      "bank": "Bancop",
-      "merchant": "SEGUROS",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/f7c3aceb3ed3c3bee2a6cfc6205ac6a4.pdf"
-    },
-    {
-      "id": "8116155a301d3d2e",
-      "bank": "Bancop",
-      "merchant": "TRACTO",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/982c6a905cc9dc2f406e19ab067d18bf.pdf"
-    },
-    {
-      "id": "17206b64738566d9",
-      "bank": "Bancop",
-      "merchant": "Essen — combos",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/c91f508ce818aff58ecfd7add8e49494.pdf"
-    },
-    {
-      "id": "7f74c6ebc153033c",
-      "bank": "Bancop",
-      "merchant": "Essen — productos individuales",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/c91f508ce818aff58ecfd7add8e49494.pdf"
-    },
-    {
-      "id": "7811c869b1bd8fab",
-      "bank": "Bancop",
-      "merchant": "TIGO",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancop.com.py:443/public/46a987455a1b4d66cc5bc0c23045d8b4.pdf"
     },
     {
       "id": "2e7bb42d848d27af",
@@ -6881,6 +6728,15 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.sudameris.com.py/storage/app/media/ByC/bc-zonaestecde-29926.pdf"
+    },
+    {
+      "id": "87730804a84a241d",
+      "bank": "Sudameris",
+      "merchant": "ALTITUDE - NATSU SESSIONS",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/altitude-natsu-sessions"
     },
     {
       "id": "d43b99b47bdee831",

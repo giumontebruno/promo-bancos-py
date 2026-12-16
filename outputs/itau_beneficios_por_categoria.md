@@ -2,7 +2,7 @@
 
 Fuente: https://www.itau.com.py/beneficios
 
-Total de beneficios: 468
+Total de beneficios: 470
 
 ## Alemania Cell
 
@@ -272,6 +272,7 @@ Total de beneficios: 468
 | Corporacion Mercantil | 25 % 10 Cuotas sin intereses; 25% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2026-08-03 hasta 2026-12-31 |
 | Essen | 10 Cuotas sin intereses 30 %; Tenes 30% de ahorro en combos promocionales con tarjeta de crédito Itaú y hasta 10 cuotas sin intereses. | No especificado | 2026-01-07 hasta 2026-12-31 |
 | Ferrex | 10 Cuotas sin intereses; Hasta 10 cuotas sin intereses. | No especificado | 2026-02-27 hasta 2026-12-31 |
+| Gayatri | 20 % 10 Cuotas sin intereses; 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2024-04-01 hasta 2026-12-31 |
 | Gonzalez Gimenez | 15 Cuotas sin intereses; hasta 15 cuotas sin intereses. | No especificado | 2025-11-10 hasta 2026-12-20 |
 | Ipale | 30 % 10 Cuotas sin intereses; Tenes 30% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2026-10-23 hasta 2026-12-24 |
 | Luminotecnia | 10 Cuotas sin intereses 15 %; 15% de ahorro y hasta 10 cuotas sin intereses. | Aplica los sábados | 2026-01-10 hasta 2026-12-26 |
@@ -293,9 +294,9 @@ Total de beneficios: 468
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
-| Hugo | 15 % 10 Cuotas sin intereses; Tenés 15% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2024-09-19 hasta 2026-12-20 |
+| Hugo | 15 % 10 Cuotas sin intereses; Tenés 15% de ahorro + 5% BILLETERAS y hasta 10 cuotas sin intereses. | No especificado | 2024-09-19 hasta 2026-12-20 |
 | LAS PEPAS | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses. | No especificado | 2026-11-24 hasta 2026-12-31 |
-| SAX | 10 Cuotas sin intereses 15 %; Tenés 15% de ahorro y hasta 10 cuotas sin intereses | No especificado | 2024-05-09 hasta 2026-12-20 |
+| SAX | 10 Cuotas sin intereses 15 %; Tenés 15% de ahorro + 5% BILLETERAS y hasta 10 cuotas sin intereses | No especificado | 2024-05-09 hasta 2026-12-20 |
 | Todo Costura | 12 Cuotas sin intereses; Hasta 12 cuotas sin intereses. | No especificado | 2026-01-12 hasta 2026-12-31 |
 | Zora | 6 Cuotas sin intereses 25 % Hasta; Tenes 20% de ahorro con tarjeta de crédito Itaú + 5% pagando con GPAY y APPLE PAY + hasta 6 cuotas sin intereses | No especificado | 2026-11-05 hasta 2026-12-19 |
 
@@ -559,6 +560,7 @@ Total de beneficios: 468
 | Municipalidad de Misiones | 12 Cuotas sin intereses; Hasta 12 cuotas sin intereses. | No especificado | 2022-01-12 hasta 2027-06-30 |
 | Municipalidad de San Bernardino | 12 Cuotas sin intereses; Hasta 12 cuotas sin intereses. | No especificado | 2022-01-12 hasta 2027-06-30 |
 | Nueva Americana | 20 % 6 Cuotas sin intereses; 20% de ahorro y hasta 6 cuotas sin intereses. | No especificado | 2024-07-06 hasta 2026-12-26 |
+| PIK | 20 %; 20% de reintegro con tus tarjetas de crédito Itaú | No especificado | 2026-07-21 hasta 2026-12-19 |
 | Shell | 20% de reintegro. | lunes | Desde 2026-02-23 hasta 2026-12-31 |
 | Shell | 20% de reintegro. | lunes | Desde 2026-02-23 hasta 2026-12-31 |
 | Toni Gie | 15 % 6 Cuotas sin intereses; Tenes 15% de ahorro y hasta 6 cuotas sin intereses. | No especificado | 2025-10-27 hasta 2026-12-25 |

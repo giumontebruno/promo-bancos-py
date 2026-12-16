@@ -1,31 +1,21 @@
 {
   "status": "partial",
-  "catalog_discovered": 65,
+  "catalog_discovered": 57,
   "skipped": [
     {
-      "id": "563",
-      "title": "PROMO PEAJE",
-      "reason": "new_campaign_requires_review"
+      "id": "472",
+      "title": "AGENCIAS DE VIAJES",
+      "reason": "source_changed_requires_review"
     },
     {
-      "id": "562",
-      "title": "PROMO VERANO",
-      "reason": "new_campaign_requires_review"
+      "id": "457",
+      "title": "LIBRERIA NEULAND",
+      "reason": "source_changed_requires_review"
     },
     {
-      "id": "564",
-      "title": "CASA DE CUBIERTAS",
-      "reason": "new_campaign_requires_review"
-    },
-    {
-      "id": "565",
-      "title": "PROMO FIN DE AÑO",
-      "reason": "new_campaign_requires_review"
-    },
-    {
-      "id": "556",
-      "title": "KOALA",
-      "reason": "new_campaign_requires_review"
+      "id": "456",
+      "title": "SUPERMERCADO NEULAND",
+      "reason": "source_changed_requires_review"
     },
     {
       "id": "464",
@@ -38,6 +28,11 @@
       "reason": "PDF omite el año de vigencia (1 septiembre a 31 diciembre)."
     },
     {
+      "id": "469",
+      "title": "HIPER COLONIAS UNIDAS",
+      "reason": "source_changed_requires_review"
+    },
+    {
       "id": "544",
       "title": "LOJA DA MOY",
       "reason": "PDF omite el año de vigencia (1 septiembre a 31 diciembre)."
@@ -48,14 +43,24 @@
       "reason": "PDF omite el año de vigencia (1 septiembre a 31 diciembre)."
     },
     {
+      "id": "491",
+      "title": "PANDOLFO",
+      "reason": "source_changed_requires_review"
+    },
+    {
+      "id": "546",
+      "title": "FERRETERIA PINDO",
+      "reason": "source_changed_requires_review"
+    },
+    {
       "id": "547",
       "title": "FARMACIA VITALMED",
       "reason": "PDF omite el año de vigencia (1 septiembre a 31 diciembre)."
     },
     {
-      "id": "553",
-      "title": "PUBLISPORT",
-      "reason": "new_campaign_requires_review"
+      "id": "486",
+      "title": "ALEMANIA CELL",
+      "reason": "source_changed_requires_review"
     },
     {
       "id": "487",
@@ -63,19 +68,74 @@
       "reason": "source_changed_requires_review"
     },
     {
-      "id": "541",
-      "title": "MUNDO LED",
-      "reason": "PDF omite el año de vigencia (1 septiembre a 31 diciembre)."
+      "id": "505",
+      "title": "TIGO",
+      "reason": "source_changed_requires_review"
     },
     {
-      "id": "566",
-      "title": "BOUTIQUE DEYSI",
+      "id": "512",
+      "title": "VISUAR",
+      "reason": "source_changed_requires_review"
+    },
+    {
+      "id": "545",
+      "title": "KOALA",
       "reason": "new_campaign_requires_review"
+    },
+    {
+      "id": "513",
+      "title": "ESSEN",
+      "reason": "source_changed_requires_review"
+    },
+    {
+      "id": "489",
+      "title": "BOA VISTA",
+      "reason": "source_changed_requires_review"
+    },
+    {
+      "id": "541",
+      "title": "MUNDO LED",
+      "reason": "source_changed_requires_review"
+    },
+    {
+      "id": "531",
+      "title": "PC HOUSE",
+      "reason": "source_changed_requires_review"
+    },
+    {
+      "id": "488",
+      "title": "GARDEN",
+      "reason": "source_changed_requires_review"
+    },
+    {
+      "id": "538",
+      "title": "BRAUN",
+      "reason": "source_changed_requires_review"
+    },
+    {
+      "id": "503",
+      "title": "AUTOMOTOR",
+      "reason": "source_changed_requires_review"
+    },
+    {
+      "id": "504",
+      "title": "TRACTO",
+      "reason": "source_changed_requires_review"
+    },
+    {
+      "id": "495",
+      "title": "ADELANTO EN EFECTIVO",
+      "reason": "source_changed_requires_review"
+    },
+    {
+      "id": "496",
+      "title": "SEGUROS",
+      "reason": "source_changed_requires_review"
     }
   ],
   "coverage_complete": false,
   "reason": "All 58 initial cards individually reviewed. Missing-year and wrong-merchant documents quarantined; changed/new campaigns require review.",
   "bank": "bancop",
-  "attempted_at": "2026-12-15T03:44:24.715172+00:00",
-  "rows": 66
+  "attempted_at": "2026-12-16T03:04:33.093428+00:00",
+  "rows": 42
 }

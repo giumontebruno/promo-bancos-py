@@ -2,10 +2,11 @@
 
 Extraidas desde https://www.sudameris.com.py/personas/beneficios
 
-Total: 76
+Total: 77
 
 | Banco | Comercio/Promocion | Vigencia | Beneficios | URL |
 |---|---|---|---|---|
+| Sudameris | ALTITUDE - NATSU SESSIONS | Desde el 15/12/2026 al 20/12/2026 | • 20% de reintegro directo en extracto pagando con tarjetas de crédito Mastercard Black y Visa Infinite. | https://www.sudameris.com.py/personas/beneficios/altitude-natsu-sessions |
 | Sudameris | FIN DE AÑO 2026 |  | • Descuento en caja del comercio según aplicación de promoción (ver cuadro más abajo). • Reintegro en extracto de tarjeta según aplicación de promoción (ver cuadro más abajo). • Cuotas sin interés según aplicación de pro | https://www.sudameris.com.py/personas/beneficios/fin-de-ano-2026 |
 | Sudameris | FIN DE AÑO 2026 – DISTRITO PERSEVERANCIA | Del 17 al 20 de diciembre | • Descuento en caja del comercio según aplicación de promoción (ver cuadro más abajo). • Reintegro en extracto de tarjeta según aplicación de promoción (ver cuadro más abajo). • Cuotas sin interés según aplicación de pro | https://www.sudameris.com.py/personas/beneficios/fin-de-ano-2026-distrito-perseverancia |
 | Sudameris | FIN DE AÑO 2026 – THE TOWN | Del 17 al 20 de diciembre | • Descuento en caja del comercio según aplicación de promoción (ver cuadro más abajo). • Reintegro en extracto de tarjeta según aplicación de promoción (ver cuadro más) • Cuotas sin interés según aplicación de promoción  | https://www.sudameris.com.py/personas/beneficios/fin-de-ano-2026-the-town |

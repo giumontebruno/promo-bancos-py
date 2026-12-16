@@ -1,10 +1,11 @@
 {
-  "checked_at": "2026-12-15T03:25:30.710457+00:00",
+  "checked_at": "2026-12-16T02:53:07.603774+00:00",
   "source": "GNB card catalog displayed in Chrome; representation checked against reviewed app data",
-  "total_source_cards": 182,
+  "total_source_cards": 183,
   "already_represented_source_cards": 177,
   "source_cards_not_yet_in_app": [
     688,
+    705,
     52,
     297,
     20,
