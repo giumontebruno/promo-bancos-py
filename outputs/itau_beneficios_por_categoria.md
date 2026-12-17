@@ -2,7 +2,7 @@
 
 Fuente: https://www.itau.com.py/beneficios
 
-Total de beneficios: 472
+Total de beneficios: 477
 
 ## Alemania Cell
 
@@ -60,6 +60,7 @@ Total de beneficios: 472
 | Fuschia | 25 % Hasta 6 Cuotas sin intereses; Tenes 20% de ahorro + 5% adicional pagando con VISA via GPAY y APPLE PAY y hasta 6 cuotas sin intereses | Aplica los sábados | 2025-09-27 hasta 2026-12-25 |
 | Koru Estetica & Spa | 10 Cuotas sin intereses 40 % Hasta; hasta 40% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2025-09-01 hasta 2027-01-09 |
 | Match | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses. | No especificado | 2026-01-01 hasta 2027-01-06 |
+| MontBlanc | 5 % 10 Cuotas sin intereses; Tenes 5% adicional pagando con GPAY y APPLE PAY y hasta 10 cuotas sin intereses. | No especificado | 2026-04-09 hasta 2027-01-03 |
 | ODONTOS | 12 Cuotas sin intereses; Tenes 12 cuotas sin intereses | No especificado | 2026-03-27 hasta 2026-12-31 |
 | Punto Farma | 6 Cuotas sin intereses 35 % Pago con QR; Hasta 35% QR de ahorro y hasta 6 cuotas sin intereses. | Todos los Martes; todos los martes | 2024-12-30 hasta 2026-12-31 |
 | Punto Farma | 20 % Pago con QR; 20% de ahorro + 5% VISA y hasta 6 cuotas sin intereses. | viernes a domingo | 2026-01-03 hasta 2026-12-31 |
@@ -273,7 +274,7 @@ Total de beneficios: 472
 | Essen | 10 Cuotas sin intereses 30 %; Tenes 30% de ahorro en combos promocionales con tarjeta de crédito Itaú y hasta 10 cuotas sin intereses. | No especificado | 2026-01-07 hasta 2026-12-31 |
 | Ferrex | 10 Cuotas sin intereses; Hasta 10 cuotas sin intereses. | No especificado | 2026-02-27 hasta 2026-12-31 |
 | Gayatri | 20 % 10 Cuotas sin intereses; 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2024-04-01 hasta 2026-12-31 |
-| Gonzalez Gimenez | 15 Cuotas sin intereses; hasta 15 cuotas sin intereses. | No especificado | 2025-11-10 hasta 2026-12-20 |
+| Gonzalez Gimenez | 18 Cuotas sin intereses; hasta 18 cuotas sin intereses. | No especificado | 2025-11-10 hasta 2026-12-31 |
 | Ipale | 30 % 10 Cuotas sin intereses; Tenes 30% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2026-10-23 hasta 2026-12-24 |
 | Luminotecnia | 10 Cuotas sin intereses 15 %; 15% de ahorro y hasta 10 cuotas sin intereses. | Aplica los sábados | 2026-01-10 hasta 2026-12-26 |
 | Luminotecnia | 6 Cuotas sin intereses; hasta 6 cuotas sin intereses. | No especificado | 2026-01-06 hasta 2026-12-31 |
@@ -294,9 +295,9 @@ Total de beneficios: 472
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
-| Hugo | 15 % 10 Cuotas sin intereses; Tenés 15% de ahorro + 5% BILLETERAS y hasta 10 cuotas sin intereses. | No especificado | 2024-09-19 hasta 2026-12-20 |
+| Cootchy Coo | 10 Cuotas sin intereses 25 % Hasta; Tenes 20% de ahorro + 5% adicional con GPAY y APPLE PAY y hasta 10 cuotas sin intereses | No especificado | 2026-01-07 hasta 2026-12-24 |
 | LAS PEPAS | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses. | No especificado | 2026-11-24 hasta 2026-12-31 |
-| SAX | 10 Cuotas sin intereses 15 %; Tenés 15% de ahorro + 5% BILLETERAS y hasta 10 cuotas sin intereses | No especificado | 2024-05-09 hasta 2026-12-20 |
+| Maria la Paz | 10 Cuotas sin intereses 25 % Hasta; Tenes 20% de ahorro + 5% adicional con GPAY y APPLE PAY y hasta 10 cuotas sin intereses | No especificado | 2026-01-07 hasta 2026-12-24 |
 | Todo Costura | 12 Cuotas sin intereses; Hasta 12 cuotas sin intereses. | No especificado | 2026-01-12 hasta 2026-12-31 |
 
 ## Itaú Personal Bank
@@ -340,6 +341,7 @@ Total de beneficios: 472
 | La Maria Restaurante | 20 %; 20% de reintegro. | miércoles a domingo | 2026-01-01 hasta 2026-12-31 |
 | Levis | 6 Cuotas sin intereses 15 %; 15% de ahorro y hasta 6 cuotas sin intereses. | Todos los jueves | 2025-01-01 hasta 2026-12-31 |
 | Loccitane | 20 % 6 Cuotas sin intereses; Tenes 20% de ahorro y hasta 6 cuotas sin intereses. Aplica los martes. | Aplica los martes | 2025-10-03 hasta 2026-12-31 |
+| Loccitane | 5 % 10 Cuotas sin intereses; Tenes 5% adicional pagando con GPAY y APPLE PAY y hasta 10 cuotas sin intereses. | No especificado | 2025-01-01 hasta 2027-01-03 |
 | Luminotecnia | 20 % 10 Cuotas sin intereses; 20% de ahorro y hasta 10 cuotas sin intereses. | Todos los sábados | 2026-01-10 hasta 2026-12-26 |
 | Marketplace | 20 % 12 Cuotas sin intereses; 20% de ahorro y hasta 12 cuotas sin intereses. | No especificado | 2026-01-13 hasta 2026-12-31 |
 | Maurice | 20 %; 20% de reintegro. | miércoles a domingo | 2026-01-01 hasta 2026-12-31 |
@@ -475,6 +477,12 @@ Total de beneficios: 472
 | Supermercado Primavera | 6 Cuotas sin intereses 20 % Hasta; Tenes 15% de reintegro + 5% pagando con PERSONAL BANK y hasta 6 cuotas sin intereses | Aplica los jueves | 2026-01-15 hasta 2026-12-31 |
 | ZIMMER | 20 % 6 Cuotas sin intereses; Tenes 20% de reintegro y hasta 6 cuotas sin intereses | lunes a miércoles | 2018-03-01 hasta 2026-12-31 |
 
+## Shell
+
+| Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
+|---|---|---|---|
+| Shell | 25 %; 25% de reintegro con tu tarjeta de Crédito | No especificado | 2026-04-30 hasta 2026-12-18 |
+
 ## Spa
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
@@ -532,6 +540,7 @@ Total de beneficios: 472
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
 | Almacen de Mascotas | 6 Cuotas sin intereses 15 %; 15% de ahorro y hasta 6 cuotas sin intereses. | Aplica los sábados | 2024-09-24 hasta 2026-12-26 |
+| Aphrodite | 5 % 10 Cuotas sin intereses; Tenes 5% adicional pagando con GPAY y APPLE PAY y hasta 10 cuotas sin intereses. | No especificado | 2025-11-28 hasta 2027-01-03 |
 | BELLA AURORA | 12 Cuotas sin intereses; Tenes hasta 12 cuotas sin intereses. | No especificado | 2026-06-26 hasta 2026-12-31 |
 | Casa Corbellani | 20 % 10 Cuotas sin intereses; 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2025-05-10 hasta 2026-12-31 |
 | Colegios y Universidades de Py | 10 Cuotas sin intereses; Hasta 10 cuotas sin intereses. | No especificado | 2022-01-25 hasta 2027-06-30 |
@@ -540,7 +549,6 @@ Total de beneficios: 472
 | EXA GOETHE | 6 Cuotas sin intereses; Tenes 6 cuotas sin intereses. | No especificado | 2026-03-05 hasta 2026-12-31 |
 | El Deposito | 10 Cuotas sin intereses 30 % Hasta; Tenes hasta 30% de ahorro y hasta 10 cuotas sin intereses | No especificado | 2025-11-24 hasta 2026-12-31 |
 | Feria Asunción | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses. | No especificado | 2025-03-14 hasta 2026-12-31 |
-| Feria Optimarket | 10 Cuotas sin intereses; Tenés hasta 10 cuotas sin intereses. | No especificado | 2024-09-04 hasta 2026-12-20 |
 | Lomas Padel | 20 %; Tenes 20% de ahorro con APPLE PAY o GOOGLE PAY (billeteras). | No especificado | 2024-04-15 hasta 2026-12-27 |
 | Municipalidad de Asunción | 12 Cuotas sin intereses; Hasta 12 cuotas sin intereses. | No especificado | 2022-01-12 hasta 2027-06-30 |
 | Municipalidad de Caaguazu | 12 Cuotas sin intereses; Hasta 12 cuotas sin intereses. | No especificado | 2022-01-12 hasta 2027-06-30 |
@@ -637,27 +645,24 @@ Total de beneficios: 472
 | UG Hogar | 10 % 10 Cuotas sin intereses; Tenes 10% de reintegro y hasta 10 cuotas sin intereses | Aplica LUNES A VIERNES; LUNES A VIERNES | 2023-04-28 hasta 2026-12-31 |
 | Valerie | 30 % 6 Cuotas sin intereses; 10% de ahorro y hasta 10 cuotas sin intereses. | Aplica JUEVES, VIERNES Y SABADOS | 2024-02-02 hasta 2026-12-31 |
 
-## ZARA HOME
-
-| Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
-|---|---|---|---|
-| Zara Home | 10 Cuotas sin intereses 20 %; Tenes 20% de reintegro y hasta 10 cuotas sin intereses. | No especificado | 2025-12-18 hasta 2026-12-19 |
-
 ## Últimos días
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
-| Alma Mare | 6 Cuotas sin intereses 25 % Hasta; Tenes 20% de ahorro + 5% pagando con PERSONAL BANK y hasta 6 cuotas sin intereses. | No especificado | 2026-12-14 hasta 2026-12-16 |
 | CEDIVEP | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses | No especificado | 2026-08-06 hasta 2026-12-19 |
 | Casa rica | 20 %; 20% de ahorro. | No especificado | 2025-12-18 hasta 2026-12-17 |
-| Cootchy Coo | 10 Cuotas sin intereses 25 % Hasta; Tenes 20% de ahorro + 5% adicional con GPAY y APPLE PAY y hasta 10 cuotas sin intereses | No especificado | 2026-01-07 hasta 2026-12-16 |
 | Delimarket | 30 %; Tenes 30% de reintegro. | No especificado | 2026-01-03 hasta 2026-12-19 |
 | Derma | 6 Cuotas sin intereses 10 %; 20% de ahorro y hasta 6 cuotas sin intereses. | No especificado | 2024-03-19 hasta 2026-12-18 |
 | Derma | 6 Cuotas sin intereses 10 %; Tenes 10% de reintegro adicional y hasta 6 cuotas sin intereses | No especificado | 2025-05-06 hasta 2026-12-18 |
 | E-Cycles | 25 % Hasta 6 Cuotas sin intereses; Tenés 20% de ahorro + 5% pagando con GPAY y APPLE PAY y hasta 6 cuotas sin intereses | No especificado | 2024-08-13 hasta 2026-12-19 |
-| Maria la Paz | 10 Cuotas sin intereses 25 % Hasta; Tenes 20% de ahorro + 5% adicional con GPAY y APPLE PAY y hasta 10 cuotas sin intereses | No especificado | 2026-01-07 hasta 2026-12-16 |
+| Feria Optimarket | 10 Cuotas sin intereses; Tenés hasta 10 cuotas sin intereses. | No especificado | 2024-09-04 hasta 2026-12-20 |
+| Gonzalez Gimenez | 25 % Hasta 18 Cuotas sin intereses; Tenes 20% de reintegro con todas las tarjetas + 5% reintegro con PERSONAL BANK y hasta 18 cuotas sin intereses. | No especificado | 2025-05-13 hasta 2026-12-18 |
+| Hugo | 15 % 10 Cuotas sin intereses; Tenés 15% de ahorro + 5% BILLETERAS y hasta 10 cuotas sin intereses. | No especificado | 2024-09-19 hasta 2026-12-20 |
 | Massimo Dutti | 20 % 10 Cuotas sin intereses; 20% de reintegro y hasta 10 cuotas sin intereses. | No especificado | 2026-06-17 hasta 2026-12-18 |
+| Nueva Americana | 10 Cuotas sin intereses 25 % Hasta; Tenes 20% de reintegro + 5% con AMEX PLATINUM y VISA INFINITE y hasta 10 cuotas sin intereses. | No especificado | 2025-09-25 hasta 2026-12-20 |
 | PIK | 20 %; 20% de reintegro con tus tarjetas de crédito Itaú | No especificado | 2026-07-21 hasta 2026-12-19 |
 | Pulsak | 20 % 6 Cuotas sin intereses; Tenes 20% de ahorro y hasta 6 cuotas sin intereses. | No especificado | 2026-04-16 hasta 2026-12-17 |
+| SAX | 10 Cuotas sin intereses 15 %; Tenés 15% de ahorro + 5% BILLETERAS y hasta 10 cuotas sin intereses | No especificado | 2024-05-09 hasta 2026-12-20 |
+| Zara Home | 10 Cuotas sin intereses 20 %; Tenes 20% de reintegro y hasta 10 cuotas sin intereses. | No especificado | 2025-12-18 hasta 2026-12-19 |
 | Zora | 6 Cuotas sin intereses 25 % Hasta; Tenes 20% de ahorro con tarjeta de crédito Itaú + 5% pagando con GPAY y APPLE PAY + hasta 6 cuotas sin intereses | No especificado | 2026-11-05 hasta 2026-12-19 |
 

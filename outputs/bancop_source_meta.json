@@ -1,10 +1,20 @@
 {
   "status": "partial",
-  "catalog_discovered": 58,
+  "catalog_discovered": 59,
   "skipped": [
     {
       "id": "548",
       "title": "NISSEI - PROMO FIN DE AÑO",
+      "reason": "source_changed_requires_review"
+    },
+    {
+      "id": "551",
+      "title": "KOALA",
+      "reason": "new_campaign_requires_review"
+    },
+    {
+      "id": "550",
+      "title": "COLEGIO Y UNIVERSIDADES",
       "reason": "source_changed_requires_review"
     },
     {
@@ -83,11 +93,6 @@
       "reason": "source_changed_requires_review"
     },
     {
-      "id": "545",
-      "title": "KOALA",
-      "reason": "new_campaign_requires_review"
-    },
-    {
       "id": "513",
       "title": "ESSEN",
       "reason": "source_changed_requires_review"
@@ -141,6 +146,6 @@
   "coverage_complete": false,
   "reason": "All 58 initial cards individually reviewed. Missing-year and wrong-merchant documents quarantined; changed/new campaigns require review.",
   "bank": "bancop",
-  "attempted_at": "2026-12-16T18:04:38.078204+00:00",
+  "attempted_at": "2026-12-17T14:20:18.594176+00:00",
   "rows": 42
 }

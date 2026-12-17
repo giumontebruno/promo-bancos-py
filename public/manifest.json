@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T18:05:07.019261+00:00",
-  "promotion_count": 4504,
+  "generated_at": "2026-12-17T14:20:44.341119+00:00",
+  "promotion_count": 4515,
   "banks": [
     "Atlas",
     "BNF",
@@ -147,7 +147,6 @@
     "Viajes",
     "Viajes y turismo",
     "Villarrica",
-    "ZARA HOME",
     "Óptica",
     "Ópticas",
     "Últimos días"
@@ -1802,7 +1801,11 @@
     "864e80128d4539f6": "df4a5b79b6b93786",
     "12f1369718f0fa67": "a5976ad1c8140706",
     "8bc09243fff2097b": "6fd2178d3abfc05b",
-    "59e10e5f2b53fd96": "0e1b0f7fd222787d"
+    "59e10e5f2b53fd96": "0e1b0f7fd222787d",
+    "82dc7b245fb238cb": "35c18a4a72fe5570",
+    "f354c172bfb8c389": "a271dc07ec2f3e0c",
+    "92123a05ae227620": "edefbc3b78bc9a61",
+    "112d24f302b101e5": "d6671e1813178371"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {
@@ -5339,6 +5342,27 @@
       "merchant_name": "Villa Sofia",
       "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/OCTUBRE%202026/jueves%20de%20supermercado.pdf",
       "last_known_ends_on": "2026-12-31"
+    },
+    "d8bbe54a019f5d69": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Atlas Week delSol Shopping",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "490b8d86b9225588": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Isalú delSol Shopping",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "1ccd7c769f98a206": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "Gonzalez Gimenez",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16795&c=1028",
+      "last_known_ends_on": "2026-12-20"
     }
   },
   "schema_version": 2

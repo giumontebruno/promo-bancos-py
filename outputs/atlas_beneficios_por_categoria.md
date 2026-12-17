@@ -2,7 +2,7 @@
 
 Fuente: https://www.bancoatlas.com.py/web/beneficios
 
-Total de beneficios: 43
+Total de beneficios: 42
 
 ## Bienestar
 
@@ -33,7 +33,7 @@ Total de beneficios: 43
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
-| Atlas Week delSol Shopping | 30% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 17 al 20 de diciembre | Promoción válida en locales adheridos, para transacciones realizadas a través de POS de la Red Bancard. Tope de compra Gs. 30.000.000 por cuenta de tarjeta en el conjunto de locales adheridos a la promoción. La cantidad  |
+| Atlas Week Christmas Edition | 30% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 17 al 20 de diciembre | Promoción válida en locales adheridos, para transacciones realizadas a través de POS de la Red Bancard. Tope de compra Gs. 30.000.000 por cuenta de tarjeta en el conjunto de locales adheridos a la promoción. La cantidad  |
 | Beneficios Spa y Peluquerías | 25% de reintegro; 20% de reintegro | Todos los Sábados | Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjeta de crédito Visa Infinite, Gs. 800.000 para tarjetas de crédito Visa Signature y Mastercard Black y Gs. 500.000 para tarjetas de crédito Clásica y  |
 | Biggie - Promo Verano | 25% de reintegro; 20% de reintegro | del 5 de diciembre al 14 de febrero | Monto mínimo de compra Gs. 50.000. Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Gs. 800.000 para tarjetas Visa Signature y Mastercard Black y Gs. 400.000 para tarje |
 | Biggie Farma | 20% de descuento; +10% de reintegro | Todos los Lunes | Monto mínimo de compra Gs. 50.000.Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Visa Signature y Mastercard Black, Gs. 500.000 para tarjetas de crédito Clásica y Oro |
@@ -61,7 +61,6 @@ Total de beneficios: 43
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
-| Isalú delSol Shopping | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 15 y 16 de diciembre | Tope de compra por cuenta de tarjeta Gs. 2.500.000 para las tarjetas Visa Signature delSol y Visa Clásica delSol. La cantidad de cuotas se solicita en caja para compras a partir de Gs. 200.000 y transacciones realizadas  |
 | Joolz Aniversario | 35% de reintegro; 12 cuotas sin intereses | 21 de diciembre | La cantidad de cuotas debe ser solicitada en caja para compras a partir de Gs. 200.000 y transacciones realizadas a través del POS de la Red Infonet (Bancard). Tope de compra por cuenta de tarjeta Gs. 1.500.000 para TC S |
 
 ## Moda

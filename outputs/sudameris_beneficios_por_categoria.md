@@ -1,6 +1,6 @@
 # Sudameris - beneficios por categoria
 
-Total de promociones: 384
+Total de promociones: 385
 
 ## Clubes
 
@@ -123,7 +123,7 @@ Total de promociones: 384
 | Hugo Boss | 20%; 25%; Hasta 12 cuotas sin interés | No especificado | • Desde 11 hasta el 15 de diciembre 2026. |
 | Impacto home | 20%; 25%; Hasta 15 cuotas sin intereses | No especificado | • Desde el 16 hasta el 30 de noviembre de 2026 |
 | JANIE AND JACK | 20%; 25%; Hasta 12 cuotas sin interés | No especificado | • Desde 11 hasta el 15 de diciembre 2026. |
-| Kube | 20%; 25%; Hasta 15 cuotas sin intereses | No especificado | • Desde el 19 al 25 de noviembre 2026. |
+| Kube | 20%; 25%; Hasta 15 cuotas sin intereses | No especificado | • Desde el 16 al 23 de diciembre 2026. |
 | LINEAS INTERIORES | 20%; Hasta 18 cuotas sin interés | No especificado | • Del 09 al 23 de diciembre de 2026. |
 | LOFTMARKS | 25%; 30%; Hasta 12 cuotas sin interés | No especificado | • Desde 11 hasta el 15 de diciembre 2026. |
 | Napy | 20%; 25%; Hasta 12 cuotas sin intereses | No especificado | • Jueves 5 de noviembre 2026. |
@@ -143,6 +143,7 @@ Total de promociones: 384
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
+| CIT - Club Internacional de tenis | 10%; 20%; 5%; hasta 12 cuotas sin interés | No especificado | • Hasta el 30 de noviembre del 2029 |
 | LIVE FITNESS | 20%; hasta 12 cuotas sin intereses | Todos los días | Desde el 27 de abril hasta el 31 de diciembre 2026. |
 
 ## Educación

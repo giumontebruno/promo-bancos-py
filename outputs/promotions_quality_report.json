@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T18:05:07.019261+00:00",
-  "input_count": 3266,
-  "promotion_count": 4504,
-  "duplicates_removed": -1238,
+  "generated_at": "2026-12-17T14:20:44.341119+00:00",
+  "input_count": 3273,
+  "promotion_count": 4515,
+  "duplicates_removed": -1242,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -1637,27 +1637,31 @@
     "864e80128d4539f6": "df4a5b79b6b93786",
     "12f1369718f0fa67": "a5976ad1c8140706",
     "8bc09243fff2097b": "6fd2178d3abfc05b",
-    "59e10e5f2b53fd96": "0e1b0f7fd222787d"
+    "59e10e5f2b53fd96": "0e1b0f7fd222787d",
+    "82dc7b245fb238cb": "35c18a4a72fe5570",
+    "f354c172bfb8c389": "a271dc07ec2f3e0c",
+    "92123a05ae227620": "edefbc3b78bc9a61",
+    "112d24f302b101e5": "d6671e1813178371"
   },
   "by_bank": {
-    "Atlas": 67,
+    "Atlas": 66,
     "BNF": 142,
     "Bancop": 44,
     "Basa": 66,
     "Continental": 973,
     "Coop. Universitaria": 75,
     "Familiar": 420,
-    "GNB": 577,
+    "GNB": 579,
     "Interfisa": 221,
-    "Itaú": 781,
+    "Itaú": 789,
     "Solar": 54,
-    "Sudameris": 388,
+    "Sudameris": 390,
     "ueno bank": 696
   },
   "issue_counts": {
-    "source_verification_pending": 384,
+    "source_verification_pending": 386,
     "limits_unconfirmed": 462,
-    "validity_unconfirmed": 53,
+    "validity_unconfirmed": 52,
     "multiple_purchase_limits": 342,
     "source_amount_conflict": 21,
     "multiple_refund_limits": 195,
@@ -1721,13 +1725,13 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
-      "id": "d8bbe54a019f5d69",
+      "id": "e451afd3e21b81c2",
       "bank": "Atlas",
-      "merchant": "Atlas Week delSol Shopping",
+      "merchant": "Atlas Week Christmas Edition",
       "issues": [
         "validity_unconfirmed"
       ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+      "source_url": "https://www.delsol.com.py/eventos/atlas-week-christmas-edition"
     },
     {
       "id": "eac8290daab7da6e",
@@ -1835,15 +1839,6 @@
       "id": "e55296617ce9ac58",
       "bank": "Atlas",
       "merchant": "SUEÑOLAR",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "490b8d86b9225588",
-      "bank": "Atlas",
-      "merchant": "Isalú delSol Shopping",
       "issues": [
         "validity_unconfirmed"
       ],
@@ -5869,7 +5864,7 @@
       "source_url": "https://www.sudameris.com.py/personas/beneficios/janie-and-jack"
     },
     {
-      "id": "cdee4fe3f20bf0ae",
+      "id": "f54656f97a696b27",
       "bank": "Sudameris",
       "merchant": "Kube",
       "issues": [
@@ -6004,6 +5999,15 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.sudameris.com.py/personas/beneficios/optica-uno"
+    },
+    {
+      "id": "92ecd8d777971e7d",
+      "bank": "Sudameris",
+      "merchant": "CIT - Club Internacional de tenis",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/cit-club-internacional-de-tenis"
     },
     {
       "id": "133178b0d6a1e722",
@@ -9697,6 +9701,15 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.ueno.com.py/wp-content/uploads/2026/10/Beneficio-de-Reintegro-BLACK-VIAJES-_-NOV-2026v1.pdf"
+    },
+    {
+      "id": "cdee4fe3f20bf0ae",
+      "bank": "Sudameris",
+      "merchant": "Kube",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/kube-octubre-2026"
     },
     {
       "id": "0a64b8f4f3e4e702",
