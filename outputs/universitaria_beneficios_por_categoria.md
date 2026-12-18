@@ -2,7 +2,7 @@
 
 Fuente: https://www.universitaria.coop/promociones
 
-Total de beneficios verificados: 62
+Total de beneficios verificados: 67
 
 ## Electrodomésticos
 
@@ -67,8 +67,13 @@ Total de beneficios verificados: 62
 
 | Comercio/Promoción | Beneficio | Día | Vigencia | Bases |
 |---|---|---|---|---|
+| UNIVERSIDAD AUTÓNOMA DE ASUNCIÓN | 20% de descuento; 10% de descuento | Todos los días | Vigencia Desde el 14 de febrero de 2019 hasta el 14 de febrero de 2020, con RENOVACIÓN AUTOMÁTICA | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797538690.pdf) |
+| UNIVERSIDAD BAUTISTA | 10% de descuento; 15% de descuento; 20% de descuento | Todos los días | Vigencia Desde el 23 de febrero de 2023 hasta el 23 de febrero de 2024, con RENOVACIÓN AUTOMÁTICA | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797538952.pdf) |
 | UNIVERSIDAD CATÓLICA | 10% de descuento en cuotas | del 1 al 5 de cada mes | Vigencia: Desde el 20 de febrero de 2026 hasta el 20 de febrero de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1784911866.pdf) |
 | UNIVERSIDAD CATÓLICA | Hasta 10 cuotas sin intereses | del 1 al 5 de cada mes | Vigencia: Desde el 20 de febrero de 2026 hasta el 20 de febrero de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1784911866.pdf) |
+| UNIVERSIDAD CENTRAL | 30% de descuento | Todos los días | Vigencia Desde el 22 de enero de 2018 hasta el 22 de enero de 2019, con RENOVACIÓN AUTOMÁTICA | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797539038.pdf) |
+| UNIVERSIDAD UCOM | 10% de descuento; 5% de descuento | Todos los días | Vigencia Desde el 25 de julio de 2023 hasta el 25 de julio de 2024, con RENOVACIÓN AUTOMÁTICA | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797539457.pdf) |
+| UNIVERSIDAD UPAP | 25% de descuento | Todos los días | Vigencia Desde el 25 de marzo de 2026 hasta el 25 de marzo de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797539559.pdf) |
 
 ## Laboratorios
 

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-17T14:20:44.341119+00:00",
-  "input_count": 3273,
-  "promotion_count": 4515,
-  "duplicates_removed": -1242,
+  "generated_at": "2026-12-18T13:55:02.898646+00:00",
+  "input_count": 3277,
+  "promotion_count": 4524,
+  "duplicates_removed": -1247,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -1641,7 +1641,8 @@
     "82dc7b245fb238cb": "35c18a4a72fe5570",
     "f354c172bfb8c389": "a271dc07ec2f3e0c",
     "92123a05ae227620": "edefbc3b78bc9a61",
-    "112d24f302b101e5": "d6671e1813178371"
+    "112d24f302b101e5": "d6671e1813178371",
+    "e451afd3e21b81c2": "7a9e0655e1f6249e"
   },
   "by_bank": {
     "Atlas": 66,
@@ -1649,18 +1650,18 @@
     "Bancop": 44,
     "Basa": 66,
     "Continental": 973,
-    "Coop. Universitaria": 75,
+    "Coop. Universitaria": 80,
     "Familiar": 420,
-    "GNB": 579,
-    "Interfisa": 221,
+    "GNB": 581,
+    "Interfisa": 224,
     "Itaú": 789,
-    "Solar": 54,
-    "Sudameris": 390,
+    "Solar": 51,
+    "Sudameris": 392,
     "ueno bank": 696
   },
   "issue_counts": {
-    "source_verification_pending": 386,
-    "limits_unconfirmed": 462,
+    "source_verification_pending": 389,
+    "limits_unconfirmed": 468,
     "validity_unconfirmed": 52,
     "multiple_purchase_limits": 342,
     "source_amount_conflict": 21,
@@ -1725,13 +1726,13 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
-      "id": "e451afd3e21b81c2",
+      "id": "7a9e0655e1f6249e",
       "bank": "Atlas",
       "merchant": "Atlas Week Christmas Edition",
       "issues": [
         "validity_unconfirmed"
       ],
-      "source_url": "https://www.delsol.com.py/eventos/atlas-week-christmas-edition"
+      "source_url": "https://www.bancoatlas.com.py/web//Grilla%20de%20adheridos%20Atlas%20Week.jpeg"
     },
     {
       "id": "eac8290daab7da6e",
@@ -3920,6 +3921,51 @@
       "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1784914714.pdf"
     },
     {
+      "id": "4f24e18704355078",
+      "bank": "Coop. Universitaria",
+      "merchant": "UNIVERSIDAD AUTÓNOMA DE ASUNCIÓN",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797538690.pdf"
+    },
+    {
+      "id": "53b33ff1fba6e73a",
+      "bank": "Coop. Universitaria",
+      "merchant": "UNIVERSIDAD BAUTISTA",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797538952.pdf"
+    },
+    {
+      "id": "f40d75a09443b223",
+      "bank": "Coop. Universitaria",
+      "merchant": "UNIVERSIDAD CENTRAL",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797539038.pdf"
+    },
+    {
+      "id": "7159591747254e5c",
+      "bank": "Coop. Universitaria",
+      "merchant": "UNIVERSIDAD UCOM",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797539457.pdf"
+    },
+    {
+      "id": "e6cda06d6519b3b4",
+      "bank": "Coop. Universitaria",
+      "merchant": "UNIVERSIDAD UPAP",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797539559.pdf"
+    },
+    {
       "id": "4c924ca696ab8d1e",
       "bank": "Coop. Universitaria",
       "merchant": "Biogenic",
@@ -4409,6 +4455,16 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-cimon-3.pdf"
+    },
+    {
+      "id": "dc88b2baf0835426",
+      "bank": "Interfisa",
+      "merchant": "BREEZE",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-breeze-1.pdf"
     },
     {
       "id": "3569b2e1377011d0",
@@ -5965,6 +6021,15 @@
       "source_url": "https://www.sudameris.com.py/personas/beneficios/sax-fashion-sale"
     },
     {
+      "id": "3d9a1427e8913f49",
+      "bank": "Sudameris",
+      "merchant": "TROVARI – NAVIDAD Y AÑO NUEVO",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/trovari-navidad-y-ano-nuevo"
+    },
+    {
       "id": "aac6cd4889c9f734",
       "bank": "Sudameris",
       "merchant": "Trovari",
@@ -6493,6 +6558,15 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.sudameris.com.py/beneficios/destacado/142/detalle"
+    },
+    {
+      "id": "e791660a1f3e436d",
+      "bank": "Sudameris",
+      "merchant": "Restaurantes Paru de La Cuadrita",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/restaurantes-paru-de-la-cuadrita"
     },
     {
       "id": "80f09161c24d14fc",

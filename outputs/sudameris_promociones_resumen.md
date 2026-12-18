@@ -2,13 +2,14 @@
 
 Extraidas desde https://www.sudameris.com.py/personas/beneficios
 
-Total: 70
+Total: 71
 
 | Banco | Comercio/Promocion | Vigencia | Beneficios | URL |
 |---|---|---|---|---|
+| Sudameris | Restaurantes Paru de La Cuadrita | • Desde el 17 de diciembre hasta el 31 de enero 2027. | • Todos los días. • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. • 25% de reintegro directo en extracto pagando con tarjetas de crédito Black, Infinite y World Legend. | https://www.sudameris.com.py/personas/beneficios/restaurantes-paru-de-la-cuadrita |
+| Sudameris | TROVARI – NAVIDAD Y AÑO NUEVO | Desde el 17 al 31 de diciembre 2026 | • 20% de descuento en caja pagando con tarjetas de crédito de Sudameris. • 25% de descuento en caja pagando con tarjetas de crédito MasterCard Black y Visa Infinite de Sudameris. • Hasta 12 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/trovari-navidad-y-ano-nuevo |
 | Sudameris | FIN DE AÑO 2026 |  | • Descuento en caja del comercio según aplicación de promoción (ver cuadro más abajo). • Reintegro en extracto de tarjeta según aplicación de promoción (ver cuadro más abajo). • Cuotas sin interés según aplicación de pro | https://www.sudameris.com.py/personas/beneficios/fin-de-ano-2026 |
 | Sudameris | FIN DE AÑO 2026 – DISTRITO PERSEVERANCIA | Del 17 al 20 de diciembre | • Descuento en caja del comercio según aplicación de promoción (ver cuadro más abajo). • Reintegro en extracto de tarjeta según aplicación de promoción (ver cuadro más abajo). • Cuotas sin interés según aplicación de pro | https://www.sudameris.com.py/personas/beneficios/fin-de-ano-2026-distrito-perseverancia |
-| Sudameris | FIN DE AÑO 2026 – THE TOWN | Del 17 al 20 de diciembre | • Descuento en caja del comercio según aplicación de promoción (ver cuadro más abajo). • Reintegro en extracto de tarjeta según aplicación de promoción (ver cuadro más) • Cuotas sin interés según aplicación de promoción  | https://www.sudameris.com.py/personas/beneficios/fin-de-ano-2026-the-town |
 | Sudameris | Kube | • Desde el 16 al 23 de diciembre 2026. | • 20% de reintegro directo en extracto pagando con tarjetas de crédito. • 25% de reintegro directo en extracto pagando con tarjetas de crédito MasterCard Black y Visa Infinite. • Hasta 15 cuotas sin intereses. | https://www.sudameris.com.py/personas/beneficios/kube-octubre-2026 |
 | Sudameris | ALTITUDE - NATSU SESSIONS | Desde el 15/12/2026 al 20/12/2026 | • 20% de reintegro directo en extracto pagando con tarjetas de crédito Mastercard Black y Visa Infinite. | https://www.sudameris.com.py/personas/beneficios/altitude-natsu-sessions |
 | Sudameris | TROVARI – PROMO CHEQUEMÁS | • Desde el 14 al 24 de diciembre de 2026 | • 50% de bonificación pagando con tarjetas de crédito de Sudameris, aplica únicamente para la compra de Chequemás. • Hasta 12 cuotas sin intereses. | https://www.sudameris.com.py/personas/beneficios/tovari |

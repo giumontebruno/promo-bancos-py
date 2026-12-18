@@ -1,6 +1,6 @@
 {
-  "source_cards": 48,
-  "published_variants": 62,
+  "source_cards": 57,
+  "published_variants": 67,
   "withheld": [
     {
       "merchant": "FARMAOLIVA",
@@ -16,6 +16,26 @@
       "merchant": "La Ponde S.A.",
       "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1784210039.pdf",
       "reason": "Precio preferencial de lotes sin precio de referencia ni tasa de descuento"
+    },
+    {
+      "merchant": "UNIVERSIDAD AUTÓNOMA DEL PARAGUAY",
+      "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797538850.pdf",
+      "reason": "El título no identifica una tasa o cantidad de cuotas verificable"
+    },
+    {
+      "merchant": "UNIVERSIDAD COLUMBIA",
+      "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797539112.pdf",
+      "reason": "El título no identifica una tasa o cantidad de cuotas verificable"
+    },
+    {
+      "merchant": "UNIVERSIDAD NIHON GAKKO",
+      "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797539188.pdf",
+      "reason": "El título no identifica una tasa o cantidad de cuotas verificable"
+    },
+    {
+      "merchant": "UNIVERSIDAD USIL",
+      "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797539637.pdf",
+      "reason": "El título no identifica una tasa o cantidad de cuotas verificable"
     },
     {
       "merchant": "SANTA CLARA",

@@ -3,7 +3,7 @@
   "catalog_discovered": 31,
   "catalog_reviewed": 27,
   "catalog_review_complete": false,
-  "verified_campaigns": 17,
+  "verified_campaigns": 16,
   "reviewed_at_utc": "2026-10-30T16:06:06.818836+00:00",
   "review_registry": "data/solar_reviewed_catalog.json",
   "campaign_decisions": [
@@ -37,7 +37,7 @@
     },
     {
       "id": 128,
-      "status": "verified"
+      "status": "source_changed_requires_review"
     },
     {
       "id": 127,
@@ -158,6 +158,10 @@
       "reason": "source_changed_requires_review"
     },
     {
+      "id": 128,
+      "reason": "source_changed_requires_review"
+    },
+    {
       "id": 123,
       "reason": "blocked_specific_ambiguity_or_representation: Fin PDF31/12/2026 contradice catalogo31/08/2027; no seleccionar una fecha como resuelta."
     },
@@ -193,6 +197,6 @@
   "coverage_complete": false,
   "reason": "All known catalog campaigns individually reviewed; expired/ineligible and specific ambiguous campaigns excluded. Changed sources fail closed.",
   "bank": "solar",
-  "attempted_at": "2026-12-17T14:20:36.695593+00:00",
-  "rows": 51
+  "attempted_at": "2026-12-18T13:54:52.805250+00:00",
+  "rows": 48
 }

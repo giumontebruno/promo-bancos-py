@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T14:20:44.341119+00:00",
-  "promotion_count": 4515,
+  "generated_at": "2026-12-18T13:55:02.898646+00:00",
+  "promotion_count": 4524,
   "banks": [
     "Atlas",
     "BNF",
@@ -64,7 +64,6 @@
     "Estudios Jurídicos",
     "Estética",
     "Eventos",
-    "Exclusivo tienda Online",
     "Farmacias",
     "Farmacias y Perfumerías",
     "Fast Food",
@@ -1805,7 +1804,8 @@
     "82dc7b245fb238cb": "35c18a4a72fe5570",
     "f354c172bfb8c389": "a271dc07ec2f3e0c",
     "92123a05ae227620": "edefbc3b78bc9a61",
-    "112d24f302b101e5": "d6671e1813178371"
+    "112d24f302b101e5": "d6671e1813178371",
+    "e451afd3e21b81c2": "7a9e0655e1f6249e"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {
@@ -5363,6 +5363,27 @@
       "merchant_name": "Gonzalez Gimenez",
       "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16795&c=1028",
       "last_known_ends_on": "2026-12-20"
+    },
+    "a053500dfe8abd14": {
+      "reason": "not_in_current_sources",
+      "bank": "Solar",
+      "merchant_name": "Agrofield",
+      "source_url": "https://api.solar.com.py/documents/521/Bases_y_condiciones_Promo_Agrofield_2026_online.pdf",
+      "last_known_ends_on": "2027-09-30"
+    },
+    "f6db45a4b9c59fb9": {
+      "reason": "not_in_current_sources",
+      "bank": "Solar",
+      "merchant_name": "Agrofield",
+      "source_url": "https://api.solar.com.py/documents/521/Bases_y_condiciones_Promo_Agrofield_2026_online.pdf",
+      "last_known_ends_on": "2027-09-30"
+    },
+    "6629fe9f36e77110": {
+      "reason": "not_in_current_sources",
+      "bank": "Solar",
+      "merchant_name": "Agrofield",
+      "source_url": "https://api.solar.com.py/documents/521/Bases_y_condiciones_Promo_Agrofield_2026_online.pdf",
+      "last_known_ends_on": "2027-09-30"
     }
   },
   "schema_version": 2

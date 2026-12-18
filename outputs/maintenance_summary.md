@@ -1,10 +1,10 @@
 ## Payback daily maintenance
 
-Catalog: 2026-12-17T14:20:44.341119+00:00 · 4515 records
+Catalog: 2026-12-18T13:55:02.898646+00:00 · 4524 records
 Data commit: allowed (partial coverage may remain)
 Health: attention required
 
-Records added: 18; modified: 588; removed: 7. Removed does not necessarily mean expired.
+Records added: 13; modified: 587; removed: 4. Removed does not necessarily mean expired.
 
 - WARNING: GNB: no complete successful retrieval within 36 hours.
 - WARNING: GNB: partial; coverage is not complete.
@@ -14,7 +14,7 @@ Records added: 18; modified: 588; removed: 7. Removed does not necessarily mean 
 - WARNING: Familiar: no complete successful extraction within 72 hours.
 - WARNING: Sudameris: partial; coverage is not complete.
 - WARNING: Sudameris: no complete successful extraction within 72 hours.
-- WARNING: Itaú: partial; coverage is not complete.
+- WARNING: Itaú: failed; coverage is not complete.
 - WARNING: Itaú: no complete successful extraction within 72 hours.
 - WARNING: BNF: no complete successful retrieval within 36 hours.
 - WARNING: BNF: failed; coverage is not complete.

@@ -1,6 +1,6 @@
 # Sudameris - beneficios por categoria
 
-Total de promociones: 385
+Total de promociones: 387
 
 ## Clubes
 
@@ -134,6 +134,7 @@ Total de promociones: 385
 | SASPY EXPRESS | 15%; 20%; Hasta 10 cuotas sin interés; 6 CUOTAS SIN INTERÉS | Todos los días | Desde el 01 de octubre hasta el 31 de diciembre 2026. |
 | SAX | 20%; 25%; Hasta 12 cuotas sin interés | No especificado | • Desde 11 hasta el 15 de diciembre 2026. |
 | SAX – Fashion sale | 5%; 70%; Hasta 12 cuotas sin intereses | No especificado | • Desde el 19 hasta el 22 de noviembre de 2026. |
+| TROVARI – NAVIDAD Y AÑO NUEVO | 20%; 25%; Hasta 12 cuotas sin interés | No especificado | Desde el 17 al 31 de diciembre 2026 |
 | Trovari | 20%; Hasta 10 cuotas sin interés | Viernes a domingo | • Desde el 06 al 29 de noviembre 2026 |
 | Trovari e-commerce | 20%; Hasta 10 cuotas sin interés | No especificado | • Desde el 06 al 29 de noviembre 2026 |
 | ZONA NORTE | en tu zona | No especificado | • Verificar según aplicación de promoción (ver cuadro más abajo). |
@@ -242,6 +243,7 @@ Total de promociones: 385
 | PATIO COLONIAL | 20% DE REINTEGRO | JUEVES A DOMINGO | Desde 2026-01-01 hasta 2026-08-02 |
 | PLUB | 20% de reintegro | Último viernes de cada mes | Desde 2026-08-01 hasta 2026-10-31 |
 | Restaurantes CNSB | 20% de reintegro | Todos los días | Desde 2025-01-01 hasta 2026-10-31 |
+| Restaurantes Paru de La Cuadrita | 20%; 25% | Todos los días | • Desde el 17 de diciembre hasta el 31 de enero 2027. |
 | SERENDIPITY - LA HORNALLA - CANTINA COLEGIOS | 15% | Lunes a viernes | • Lunes a viernes. • Desde el 20 de abril hasta el 30 de noviembre 2026. |
 | Serendipity - Cantinas de colegios | 15% de reintegro directo | Lunes a viernes | Desde 2026-04-20 hasta 2026-11-30 |
 | TATANO POSADA BOUTIQUE | 25%; hasta 12 cuotas sin intereses | Martes a domingo | Desde el 07 de abril 2026 hasta el 31 de diciembre 2026. |
