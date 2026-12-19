@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T13:55:02.898646+00:00",
-  "promotion_count": 4524,
+  "generated_at": "2026-12-19T13:14:36.308909+00:00",
+  "promotion_count": 4526,
   "banks": [
     "Atlas",
     "BNF",
@@ -75,6 +75,7 @@
     "Gastronomia",
     "Gastronomía",
     "Generales",
+    "Gimnasios",
     "Gonzalez Gimenez",
     "H&M",
     "Heladerías",
@@ -1805,7 +1806,8 @@
     "f354c172bfb8c389": "a271dc07ec2f3e0c",
     "92123a05ae227620": "edefbc3b78bc9a61",
     "112d24f302b101e5": "d6671e1813178371",
-    "e451afd3e21b81c2": "7a9e0655e1f6249e"
+    "e451afd3e21b81c2": "7a9e0655e1f6249e",
+    "8d9f20eda917a838": "9015a0aef18883be"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {
@@ -5384,6 +5386,13 @@
       "merchant_name": "Agrofield",
       "source_url": "https://api.solar.com.py/documents/521/Bases_y_condiciones_Promo_Agrofield_2026_online.pdf",
       "last_known_ends_on": "2027-09-30"
+    },
+    "e0dcc4d97fc8842b": {
+      "reason": "not_in_current_sources",
+      "bank": "GNB",
+      "merchant_name": "Farmatotal",
+      "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/352",
+      "last_known_ends_on": "2026-12-31"
     }
   },
   "schema_version": 2

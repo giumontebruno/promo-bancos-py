@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-18T13:44:03.865586+00:00",
-  "total": 183,
+  "checkedAt": "2026-12-19T13:02:48.480310+00:00",
+  "total": 181,
   "cards": [
     {
       "id": 688,
@@ -38,7 +38,7 @@
         "Tope de compra por periodo de la promoción: Gs. 1.500.000 (guaraníes un millón quinientos mil) por cuenta de tarjeta de crédito incluye titulares y adicionales, el cual aplica en forma conjunta a todos los comercios detallados en el Listado de Comercios Adheridos.",
         "Beneficio No acumulable con otras promociones."
       ],
-      "termsUrl": "https://www.beneficiosbancognb.com.py/imagenes/5456_bases-y-condiciones-navidad-todos-los-dias-peluqueriasspa-v2.pdf",
+      "termsUrl": "https://www.beneficiosbancognb.com.py/imagenes/702_bases-navidad-peluqueria.pdf",
       "imageUrl": "https://www.beneficiosbancognb.com.py/imagenes/5455_gnb-navidad-03-pelus.png"
     },
     {
@@ -60,7 +60,7 @@
         "Beneficio No acumulable con otras promociones.",
         "No aplica compras realizadas a través de plataformas de terceros y/o e-commerce."
       ],
-      "termsUrl": "https://www.beneficiosbancognb.com.py/imagenes/5454_bases-y-condiciones-navidad-todos-los-dias-tiendas-shopping-e-interior-electronicaelectrodomesticos-v3.pdf",
+      "termsUrl": "https://www.beneficiosbancognb.com.py/imagenes/703_bases-navidad-shopping.pdf",
       "imageUrl": "https://www.beneficiosbancognb.com.py/imagenes/5453_gnb-navidad-02-tiendas.png"
     },
     {
@@ -223,25 +223,6 @@
       "imageUrl": "https://www.beneficiosbancognb.com.py/imagenes/5445_paraguay-courier-11-2026-web.png"
     },
     {
-      "id": 707,
-      "title": "Jazmin Chebar",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-18",
-      "miniDescription": "25% de descuento y hasta 12 cuotas sin intereses",
-      "category": "Días GNB",
-      "lines": [
-        "25% de descuento y hasta 12 cuotas sin intereses",
-        "Única y exclusivamente el 18 de diciembre del 2026.",
-        "25% de reintegro para pagos con tarjetas de crédito Mastercard Metalcard Premier, Black Premier y Visa Infinite Premier y Mastercard Black del Banco GNB Paraguay.",
-        "Hasta 12 cuotas sin intereses para pagos con tarjetas de crédito Mastercard Metalcard Premier, Black Premier y Visa Infinite Premier y Mastercard Black del Banco GNB Paraguay.",
-        "No participan de la promoción las tarjetas de débito; tarjetas de crédito Mastercard Clásicas, Oro y Visa Clásicas, Oro, Experience, Platinum; de afinidades Empresariales, Corporativas, Gift Card, Gourmet Card y Prepagas.",
-        "Tope de compra por el periodo de la promoción Gs. 6.000.000 (guaranies seis millones) por cuenta de tarjeta de crédito (incluye titulares y adicionales).",
-        "Beneficio no acumulable con otras promociones."
-      ],
-      "termsUrl": "https://www.beneficiosbancognb.com.py/imagenes/5468_bases-jazmin-chedar-12-2026.pdf",
-      "imageUrl": "https://www.beneficiosbancognb.com.py/imagenes/5471_jch-12-2026-web.png"
-    },
-    {
       "id": 148,
       "title": "Copetrol",
       "startDate": "2024-03-01",
@@ -309,6 +290,25 @@
       "imageUrl": "https://www.beneficiosbancognb.com.py/imagenes/3826_petrobras-07-2024-web.png"
     },
     {
+      "id": 543,
+      "title": "GNB Travel+",
+      "startDate": "2025-11-17",
+      "endDate": "2026-12-31",
+      "miniDescription": "Hasta Gs. 2.000.000 de descuento máximo + Hasta 18 cuotas sin intereses todos los días.",
+      "category": "Días GNB",
+      "lines": [
+        "Hasta Gs. 2.000.000 de descuento máximo + Hasta 18 cuotas sin intereses todos los días.",
+        "Del 01 de septiembre al 31 de diciembre del 2026.",
+        "Hasta Gs. 2.000.000 de descuento máximo para pagos con tarjetas de crédito Mastercard Clásicas, Oro, Black, Black Premier, Metalcard Premier y, Visa Platinum e Infinite Premier del Banco GNB Paraguay a través de Travel Pay en todas las agencias de viajes del país.",
+        "Hasta 18 cuotas sin intereses para pagos con tarjetas de crédito del Banco GNB Paraguay.",
+        "El beneficio aplica única y exclusivamente a paquetes de viajes .",
+        "El monto de descuento varia según ofertas .",
+        "No acumulable con otras promociones."
+      ],
+      "termsUrl": "https://www.beneficiosbancognb.com.py/imagenes/4944_bases-y-condiciones-gnb-travel-septiembre.pdf",
+      "imageUrl": "https://www.beneficiosbancognb.com.py/imagenes/4945_gnb-travel-2026-v2-web..png"
+    },
+    {
       "id": 634,
       "title": "Doha Home",
       "startDate": "2026-08-26",
@@ -325,27 +325,6 @@
       ],
       "termsUrl": "https://www.beneficiosbancognb.com.py/imagenes/5244_bases-y-condiciones-doha-home-001-.pdf",
       "imageUrl": "https://www.beneficiosbancognb.com.py/imagenes/5245_doha-2026-web.png"
-    },
-    {
-      "id": 706,
-      "title": "GNB Travel+",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-18",
-      "miniDescription": "Tus Puntos Experience VALEN DOBLE + Hasta 10% de reintegro + Hasta 18 cuotas sin intereses.",
-      "category": "Días GNB",
-      "lines": [
-        "Tus Puntos Experience VALEN DOBLE + Hasta 10% de reintegro + Hasta 18 cuotas sin intereses.",
-        "17 y 18 de diciembre del 2026.",
-        "Tus Puntos Experience VALEN DOBLE al canjearlos en las agencias adheridas. Aplica solo al primer canje por cliente titular de tarjeta de crédito, con un máximo de 50.000 puntos canjeados. Por ejemplo, si canjeás 50.000 puntos, los usás como si fueran 100.000.",
-        "Hasta 10% de reintegro para pagos con tarjetas de crédito Mastercard y Visa: Metalcard Premier, Black Premier, Infinite Premier, Black, Platinum, Experience, Oro y Clásicas del Banco GNB Paraguay.",
-        "Hasta 18 cuotas sin intereses para pagos con tarjetas de crédito del Banco GNB Paraguay.",
-        "Tope de compra: Gs. 10.000.000 por cuenta de tarjeta durante la promoción, incluye titulares y adicionales.",
-        "Agencias adheridas: Almacen de Viajes, Apleno, DTP Travel Group, Fast Track Travel, Go Travel y Viaggi.",
-        "Canjeá tus puntos desde la app del Banco GNB o en la web de beneficios . Si queda un saldo pendiente, debe abonarse con tarjeta de crédito del Banco GNB.",
-        "No acumulable con otras promociones."
-      ],
-      "termsUrl": "https://www.beneficiosbancognb.com.py/imagenes/byc-GNB-Travel-plus-Doble-Puntaje-2026.pdf",
-      "imageUrl": "https://www.beneficiosbancognb.com.py/imagenes/GNB-Travel-PUNTOSx2-Web.png"
     },
     {
       "id": 186,
@@ -575,7 +554,7 @@
       "lines": [
         "Hasta 35% de descuento + 3 cuotas sin intereses los días jueves.",
         "Del 02 de julio al 31 de diciembre del 2026.",
-        "Hasta 25% de descuento en caja para pagos con tarjetas de crédito del Banco GNB Paraguay todos los jueves. • 5% de reintegro para pagos con tarjetas de crédito físicas Mastercard del Banco GNB Paraguay. • +5% de reintegro adicional para pagos con QR con tarjetas de crédito Mastercard a través de la App Banco GNB Personas.",
+        "Hasta 25% de descuento en caja para pagos con tarjetas de crédito del Banco GNB Paraguay todos los jueves. • • +10% de reintegro adicional para pagos con QR con tarjetas de crédito Mastercard a través de la App Banco GNB Personas. *Hasta 3 cuotas sin intereses para pagos con tarjetas de crédito Mastercard del Banco GNB Paraguay",
         "Descuento del 25% aplica en caja +10% adicional de reintegro pagando con QR crédito lo cual será reflejado al cierre en el extracto o podrá visualizarlo en su app en los movimientos mensuales de su tarjeta. El reintegro será aplicado sobre el importe final facturado, una vez aplicados los descuentos otorgados por el comercio.",
         "Hasta 3 cuotas sin intereses para pagos con tarjetas de crédito Mastercard del Banco GNB Paraguay.",
         "Tope de compra mensual: Gs. 1.000.000 (guaraníes un millón) por cuenta de tarjeta de crédito (incluye titulares y adicionales), el cual aplica en forma conjunta a todos los locales del comercio.",
@@ -930,26 +909,6 @@
       ],
       "termsUrl": "https://www.beneficiosbancognb.com.py/imagenes/5204_bases-y-condiciones-cat-town-agrofield-web-003-.pdf",
       "imageUrl": "https://www.beneficiosbancognb.com.py/imagenes/5205_cat-town-al-12-2026-web.png"
-    },
-    {
-      "id": 631,
-      "title": "Agrofield – Fauna Town",
-      "startDate": "2026-07-02",
-      "endDate": "2026-12-18",
-      "miniDescription": "20% de reintegro + Hasta 6 cuotas sin intereses los días jueves y viernes de la tercera semana del mes.",
-      "category": "Días GNB",
-      "lines": [
-        "20% de reintegro + Hasta 6 cuotas sin intereses los días jueves y viernes de la tercera semana del mes.",
-        "Del 16 de julio al 18 de diciembre del 2026.",
-        "20% de reintegro para pagos con tarjetas de crédito Mastercard Clásicas, Oro, Black, Black Premier y Metalcard Premier del Banco GNB Paraguay.",
-        "Hasta 6 cuotas sin intereses para pagos con tarjetas de crédito del Banco GNB Paraguay.",
-        "Tope de compra mensual: Gs. 2.500.000 (guaraníes dos millones quinientos mil) por cuenta de tarjeta de crédito, incluye titulares y adicionales.",
-        "El beneficio aplica única y exclusivamente a compras en tiendas físicas de Agrofield y Fauna Town .",
-        "No participan de la promoción las tarjetas de débito y crédito; Visa, de afinidades Empresariales, Corporativas, Gift Card, Gourmet y Prepagas.",
-        "No acumulable con otras promociones."
-      ],
-      "termsUrl": "https://www.beneficiosbancognb.com.py/imagenes/5207_bases-y-condiciones-agrofield-fauna-town-002-.pdf",
-      "imageUrl": "https://www.beneficiosbancognb.com.py/imagenes/5206_agrofield-fauna-town-al-12-2026-web.png"
     },
     {
       "id": 681,

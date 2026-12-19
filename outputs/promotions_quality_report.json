@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-18T13:55:02.898646+00:00",
-  "input_count": 3277,
-  "promotion_count": 4524,
-  "duplicates_removed": -1247,
+  "generated_at": "2026-12-19T13:14:36.308909+00:00",
+  "input_count": 3271,
+  "promotion_count": 4526,
+  "duplicates_removed": -1255,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -1642,7 +1642,8 @@
     "f354c172bfb8c389": "a271dc07ec2f3e0c",
     "92123a05ae227620": "edefbc3b78bc9a61",
     "112d24f302b101e5": "d6671e1813178371",
-    "e451afd3e21b81c2": "7a9e0655e1f6249e"
+    "e451afd3e21b81c2": "7a9e0655e1f6249e",
+    "8d9f20eda917a838": "9015a0aef18883be"
   },
   "by_bank": {
     "Atlas": 66,
@@ -1650,19 +1651,19 @@
     "Bancop": 44,
     "Basa": 66,
     "Continental": 973,
-    "Coop. Universitaria": 80,
+    "Coop. Universitaria": 83,
     "Familiar": 420,
-    "GNB": 581,
+    "GNB": 579,
     "Interfisa": 224,
     "Itaú": 789,
     "Solar": 51,
-    "Sudameris": 392,
+    "Sudameris": 393,
     "ueno bank": 696
   },
   "issue_counts": {
-    "source_verification_pending": 389,
-    "limits_unconfirmed": 468,
-    "validity_unconfirmed": 52,
+    "source_verification_pending": 390,
+    "limits_unconfirmed": 471,
+    "validity_unconfirmed": 53,
     "multiple_purchase_limits": 342,
     "source_amount_conflict": 21,
     "multiple_refund_limits": 195,
@@ -3912,6 +3913,25 @@
       "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1"
     },
     {
+      "id": "5980aaa014466d71",
+      "bank": "Coop. Universitaria",
+      "merchant": "CASA ARCE",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797617948.pdf"
+    },
+    {
+      "id": "ae6b5d935d90d2f0",
+      "bank": "Coop. Universitaria",
+      "merchant": "ARK GYM - ARK GYM MARISCAL",
+      "issues": [
+        "validity_unconfirmed",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797604733.pdf"
+    },
+    {
       "id": "e007fa2cca116af3",
       "bank": "Coop. Universitaria",
       "merchant": "LA MATILDE",
@@ -3991,6 +4011,15 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1781007551.pdf"
+    },
+    {
+      "id": "4674bbc854bb2fc3",
+      "bank": "Coop. Universitaria",
+      "merchant": "MECAL MUEBLES",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797614914.pdf"
     },
     {
       "id": "e4f5f2e12f77cb6b",
@@ -4545,16 +4574,6 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20NICOLE%20NOVEDADES.pdf"
-    },
-    {
-      "id": "73ff3489ddca6103",
-      "bank": "Interfisa",
-      "merchant": "EXTRA SUPERMERCADO MAYORISTA",
-      "issues": [
-        "source_verification_pending",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PROMOCIONES/byc-promo-extra-dic-1.pdf"
     },
     {
       "id": "0286e24458798298",
@@ -5891,6 +5910,15 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.sudameris.com.py/personas/beneficios/carolina-zarate"
+    },
+    {
+      "id": "3b82088aa134e449",
+      "bank": "Sudameris",
+      "merchant": "FIN DE AÑO 2026 NIKE – ADIDAS – 360 – VANS – META SPORTS – META WOMEN – META KIDS – ACADEMY – ROOKIE.",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/nike-rookie-adidas-360-vans-meta-sports-meta-women-meta-kids"
     },
     {
       "id": "7ef07705e9d3b818",
@@ -9775,6 +9803,16 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.ueno.com.py/wp-content/uploads/2026/10/Beneficio-de-Reintegro-BLACK-VIAJES-_-NOV-2026v1.pdf"
+    },
+    {
+      "id": "73ff3489ddca6103",
+      "bank": "Interfisa",
+      "merchant": "EXTRA SUPERMERCADO MAYORISTA",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PROMOCIONES/byc-promo-extra-dic-1.pdf"
     },
     {
       "id": "cdee4fe3f20bf0ae",

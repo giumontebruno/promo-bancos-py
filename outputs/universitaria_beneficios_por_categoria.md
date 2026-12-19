@@ -2,13 +2,14 @@
 
 Fuente: https://www.universitaria.coop/promociones
 
-Total de beneficios verificados: 67
+Total de beneficios verificados: 70
 
 ## Electrodomésticos
 
 | Comercio/Promoción | Beneficio | Día | Vigencia | Bases |
 |---|---|---|---|---|
 | BRISTOL | Hasta 10 cuotas sin intereses | Todos los días | Vigencia Desde el 01 de abril de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1775478054.pdf) |
+| CASA ARCE | hasta 06 (seis) cuotas sin intereses | Todos los días | Vigencia Desde el 02 de enero de 2027 hasta el 30 de junio de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797617948.pdf) |
 | ELECTROBAN | 5% de descuento en productos HD Play | Todos los días | Vigencia Desde el 04 de junio de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases1784915440.pdf) |
 | ELECTROBAN | Hasta 10 cuotas sin intereses | Todos los días | Vigencia Desde el 04 de junio de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases1784915440.pdf) |
 | Olier | Hasta 10 cuotas sin intereses | Todos los días | Vigencia Desde el 01 de abril de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1775479168.pdf) |
@@ -49,6 +50,12 @@ Total de beneficios verificados: 67
 | POPEYES | 10% de reintegro con tarjeta física | todos los miércoles | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-popeyes1790788824.pdf) |
 | SUBWAY | 30% de reintegro con QR | todos los miércoles | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-subway1790788594.pdf) |
 | SUBWAY | 10% de reintegro con tarjeta física | todos los miércoles | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-subway1790788594.pdf) |
+
+## Gimnasios
+
+| Comercio/Promoción | Beneficio | Día | Vigencia | Bases |
+|---|---|---|---|---|
+| ARK GYM - ARK GYM MARISCAL | 10% de reintegro | Todos los días | Vigencia Desde el 11 de diciembre de 2026 hasta el 28 febrero de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797604733.pdf) |
 
 ## Hoteles
 
@@ -99,6 +106,7 @@ Total de beneficios verificados: 67
 
 | Comercio/Promoción | Beneficio | Día | Vigencia | Bases |
 |---|---|---|---|---|
+| MECAL MUEBLES | hasta 6 cuotas sin intereses; 35% de descuento | Todos los días | Vigencia Desde el 12 de agosto de 2026 hasta el 12 de agosto de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797614914.pdf) |
 | Materassi | 20% de descuento | Todos los días | Vigencia Desde el 14 de agosto de 2018 hasta el 14 de agosto de 2019, con renovación automática | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1715108394.pdf) |
 
 ## Salud

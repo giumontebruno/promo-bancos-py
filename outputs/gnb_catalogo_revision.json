@@ -1,11 +1,10 @@
 {
-  "checked_at": "2026-12-18T13:44:03.865586+00:00",
+  "checked_at": "2026-12-19T13:02:48.480310+00:00",
   "source": "GNB card catalog displayed in Chrome; representation checked against reviewed app data",
-  "total_source_cards": 183,
-  "already_represented_source_cards": 177,
+  "total_source_cards": 181,
+  "already_represented_source_cards": 176,
   "source_cards_not_yet_in_app": [
     688,
-    707,
     52,
     297,
     20,
@@ -40,6 +39,11 @@
     {
       "id": 275,
       "name": "Petrobras PREMMIA",
+      "flags": "source_start_date_stale"
+    },
+    {
+      "id": 543,
+      "name": "GNB Travel+",
       "flags": "source_start_date_stale"
     },
     {
