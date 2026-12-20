@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T13:14:36.308909+00:00",
-  "input_count": 3271,
-  "promotion_count": 4526,
+  "generated_at": "2026-12-20T13:19:25.821672+00:00",
+  "input_count": 3272,
+  "promotion_count": 4527,
   "duplicates_removed": -1255,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
@@ -1646,7 +1646,7 @@
     "8d9f20eda917a838": "9015a0aef18883be"
   },
   "by_bank": {
-    "Atlas": 66,
+    "Atlas": 67,
     "BNF": 142,
     "Bancop": 44,
     "Basa": 66,
@@ -1662,8 +1662,8 @@
   },
   "issue_counts": {
     "source_verification_pending": 390,
-    "limits_unconfirmed": 471,
-    "validity_unconfirmed": 53,
+    "limits_unconfirmed": 472,
+    "validity_unconfirmed": 54,
     "multiple_purchase_limits": 342,
     "source_amount_conflict": 21,
     "multiple_refund_limits": 195,
@@ -1850,6 +1850,16 @@
       "id": "8e62a8c58750156e",
       "bank": "Atlas",
       "merchant": "Joolz Aniversario",
+      "issues": [
+        "validity_unconfirmed",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "5ebf48334c328f46",
+      "bank": "Atlas",
+      "merchant": "Artemera",
       "issues": [
         "validity_unconfirmed",
         "limits_unconfirmed"

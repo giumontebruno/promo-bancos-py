@@ -2,7 +2,7 @@
 
 Extraidas desde https://www.sudameris.com.py/personas/beneficios
 
-Total: 74
+Total: 71
 
 | Banco | Comercio/Promocion | Vigencia | Beneficios | URL |
 |---|---|---|---|---|
@@ -16,10 +16,7 @@ Total: 74
 | Sudameris | Kube | • Desde el 16 al 23 de diciembre 2026. | • 20% de reintegro directo en extracto pagando con tarjetas de crédito. • 25% de reintegro directo en extracto pagando con tarjetas de crédito MasterCard Black y Visa Infinite. • Hasta 15 cuotas sin intereses. | https://www.sudameris.com.py/personas/beneficios/kube-octubre-2026 |
 | Sudameris | ALTITUDE - NATSU SESSIONS | Desde el 15/12/2026 al 20/12/2026 | • 20% de reintegro directo en extracto pagando con tarjetas de crédito Mastercard Black y Visa Infinite. | https://www.sudameris.com.py/personas/beneficios/altitude-natsu-sessions |
 | Sudameris | TROVARI – PROMO CHEQUEMÁS | • Desde el 14 al 24 de diciembre de 2026 | • 50% de bonificación pagando con tarjetas de crédito de Sudameris, aplica únicamente para la compra de Chequemás. • Hasta 12 cuotas sin intereses. | https://www.sudameris.com.py/personas/beneficios/tovari |
-| Sudameris | Carolina Zárate | • Desde el 11 hasta el 19 de diciembre de 2026. | • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. • 25% de reintegro directo en extracto pagando con tarjetas de crédito MasterCard Black y Visa Infinite de Sudameris. • Hasta 12 cuotas | https://www.sudameris.com.py/personas/beneficios/carolina-zarate |
-| Sudameris | Calle 11 | • Desde el 11 hasta el 19 de diciembre de 2026. | • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. • 25% de reintegro directo en extracto pagando con tarjetas de crédito MasterCard Black y Visa Infinite de Sudameris. • Hasta 12 cuotas | https://www.sudameris.com.py/personas/beneficios/calle-11 |
 | Sudameris | Nissei | • Desde el 11 al 20 de diciembre del 2026. | • Hasta 50% de descuento en caja en productos seleccionados. • + 15% de reintegro adicional en extracto. • Hasta 18 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/nissei |
-| Sudameris | Younique | • Desde el 11 hasta el 19 de diciembre de 2026. | • 25% de descuento en caja pagando con tarjetas de crédito de Sudameris. • 30% de descuento en caja pagando con tarjetas de crédito MasterCard Black y Visa Infinite de Sudameris. • Hasta 12 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/younique |
 | Sudameris | LINEAS INTERIORES | • Del 09 al 23 de diciembre de 2026. | • 20% de descuento directo en caja, pagando con tarjetas de crédito de Banco Sudameris. • Hasta 18 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/lineas-interiores |
 | Sudameris | Natuzzi | Del 09 al 23 de diciembre de 2026. | • 20% de descuento directo en caja, pagando con tarjetas de crédito de Banco Sudameris. • Hasta 18 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/natuzzi |
 | Sudameris | Impacto home | Desde el 09 hasta el 23 de diciembre de 2026. | • 20% de descuento en caja pagando con tarjetas de crédito de Sudameris. • 25% de descuento en caja pagando con tarjetas de crédito MasterCard Black y Visa Infinite de Sudameris. • Hasta 18 cuotas sin intereses. | https://www.sudameris.com.py/personas/beneficios/impacto |
