@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:19:25.821672+00:00",
+  "generated_at": "2026-12-21T16:55:17.494084+00:00",
   "input_count": 3272,
   "promotion_count": 4527,
   "duplicates_removed": -1255,
@@ -1642,11 +1642,11 @@
     "f354c172bfb8c389": "a271dc07ec2f3e0c",
     "92123a05ae227620": "edefbc3b78bc9a61",
     "112d24f302b101e5": "d6671e1813178371",
-    "e451afd3e21b81c2": "7a9e0655e1f6249e",
-    "8d9f20eda917a838": "9015a0aef18883be"
+    "8d9f20eda917a838": "9015a0aef18883be",
+    "ae6b5d935d90d2f0": "57ec6497a05d9fc2"
   },
   "by_bank": {
-    "Atlas": 67,
+    "Atlas": 65,
     "BNF": 142,
     "Bancop": 44,
     "Basa": 66,
@@ -1657,11 +1657,11 @@
     "Interfisa": 224,
     "Itaú": 789,
     "Solar": 51,
-    "Sudameris": 393,
+    "Sudameris": 395,
     "ueno bank": 696
   },
   "issue_counts": {
-    "source_verification_pending": 390,
+    "source_verification_pending": 392,
     "limits_unconfirmed": 472,
     "validity_unconfirmed": 54,
     "multiple_purchase_limits": 342,
@@ -1725,15 +1725,6 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "7a9e0655e1f6249e",
-      "bank": "Atlas",
-      "merchant": "Atlas Week Christmas Edition",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web//Grilla%20de%20adheridos%20Atlas%20Week.jpeg"
     },
     {
       "id": "eac8290daab7da6e",
@@ -1814,15 +1805,6 @@
       "id": "5f25d91d35d7793d",
       "bank": "Atlas",
       "merchant": "delSol",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "8a9e7af2dff9842e",
-      "bank": "Atlas",
-      "merchant": "Koala",
       "issues": [
         "validity_unconfirmed"
       ],
@@ -3932,14 +3914,14 @@
       "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797617948.pdf"
     },
     {
-      "id": "ae6b5d935d90d2f0",
+      "id": "57ec6497a05d9fc2",
       "bank": "Coop. Universitaria",
       "merchant": "ARK GYM - ARK GYM MARISCAL",
       "issues": [
         "validity_unconfirmed",
         "limits_unconfirmed"
       ],
-      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797604733.pdf"
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797853880.pdf"
     },
     {
       "id": "e007fa2cca116af3",
@@ -5929,6 +5911,26 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.sudameris.com.py/personas/beneficios/nike-rookie-adidas-360-vans-meta-sports-meta-women-meta-kids"
+    },
+    {
+      "id": "66db53f21704afab",
+      "bank": "Sudameris",
+      "merchant": "FIN DE AÑO 2026 – THE TOWN",
+      "issues": [
+        "source_verification_pending",
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/fin-de-ano-2026-the-town"
+    },
+    {
+      "id": "684023b701f4c459",
+      "bank": "Sudameris",
+      "merchant": "H&M",
+      "issues": [
+        "source_verification_pending",
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/hm"
     },
     {
       "id": "7ef07705e9d3b818",

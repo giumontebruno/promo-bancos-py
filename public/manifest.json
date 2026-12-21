@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T13:19:25.821672+00:00",
+  "generated_at": "2026-12-21T16:55:17.494084+00:00",
   "promotion_count": 4527,
   "banks": [
     "Atlas",
@@ -1806,8 +1806,8 @@
     "f354c172bfb8c389": "a271dc07ec2f3e0c",
     "92123a05ae227620": "edefbc3b78bc9a61",
     "112d24f302b101e5": "d6671e1813178371",
-    "e451afd3e21b81c2": "7a9e0655e1f6249e",
-    "8d9f20eda917a838": "9015a0aef18883be"
+    "8d9f20eda917a838": "9015a0aef18883be",
+    "ae6b5d935d90d2f0": "57ec6497a05d9fc2"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {
@@ -5393,6 +5393,20 @@
       "merchant_name": "Farmatotal",
       "source_url": "https://www.beneficiosbancognb.com.py/v2/beneficios/categorias/352",
       "last_known_ends_on": "2026-12-31"
+    },
+    "7a9e0655e1f6249e": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Atlas Week Christmas Edition",
+      "source_url": "https://www.bancoatlas.com.py/web//Grilla%20de%20adheridos%20Atlas%20Week.jpeg",
+      "last_known_ends_on": null
+    },
+    "8a9e7af2dff9842e": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Koala",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
     }
   },
   "schema_version": 2

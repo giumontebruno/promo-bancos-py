@@ -1,6 +1,6 @@
 # Sudameris - beneficios por categoria
 
-Total de promociones: 388
+Total de promociones: 390
 
 ## Clubes
 
@@ -121,6 +121,8 @@ Total de promociones: 388
 | Calle 11 | 20%; 25%; Hasta 12 cuotas sin interés | No especificado | • Desde el 11 hasta el 19 de diciembre de 2026. |
 | Carolina Zárate | 20%; 25%; Hasta 12 cuotas sin interés | No especificado | • Desde el 11 hasta el 19 de diciembre de 2026. |
 | FIN DE AÑO 2026 NIKE – ADIDAS – 360 – VANS – META SPORTS – META WOMEN – META KIDS – ACADEMY – ROOKIE. | 20%; 25%; Hasta 12 cuotas sin interés | No especificado | • Desde el 19 hasta el 20 de diciembre de 2026. |
+| FIN DE AÑO 2026 – THE TOWN | 25%; 30%; Hasta 12 cuotas sin interés | No especificado | Desde el 17 al 24 de diciembre. |
+| H&M | 30%; Hasta 12 cuotas sin interés | No especificado | • Los días 22 y 23 de diciembre de 2026. |
 | Hugo Boss | 20%; 25%; Hasta 12 cuotas sin interés | No especificado | • Desde 11 hasta el 15 de diciembre 2026. |
 | Impacto home | 20%; 25%; Hasta 15 cuotas sin intereses | No especificado | • Desde el 16 hasta el 30 de noviembre de 2026 |
 | JANIE AND JACK | 20%; 25%; Hasta 12 cuotas sin interés | No especificado | • Desde 11 hasta el 15 de diciembre 2026. |

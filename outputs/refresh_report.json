@@ -1,5 +1,5 @@
 {
-  "completed_at": "2026-12-20T13:19:26.437922+00:00",
+  "completed_at": "2026-12-21T16:55:18.131031+00:00",
   "failed_sources": [
     "GNB",
     "Familiar",
@@ -20,19 +20,19 @@
   "sources": {
     "Sudameris": {
       "status": "partial",
-      "records": 388,
-      "attempted_at": "2026-12-20T13:09:49.926891+00:00",
+      "records": 390,
+      "attempted_at": "2026-12-21T16:46:12.211139+00:00",
       "checked_at": "2026-10-08T14:33:07.837064+00:00",
       "retrieval_status": "fetched",
-      "last_successful_fetch_at": "2026-12-20T13:09:49.926891+00:00",
-      "pending_records": 325,
-      "pending_items": 22,
+      "last_successful_fetch_at": "2026-12-21T16:46:12.211139+00:00",
+      "pending_records": 327,
+      "pending_items": 21,
       "pending_items_semantics": "largest_report_count_not_deduplicated_total",
       "pending_counts_by_report": {
         "pending": 0,
         "skipped": 0,
         "import_issues": 0,
-        "sudameris_migration_failures": 22
+        "sudameris_migration_failures": 21
       },
       "evidence_paths": [
         "outputs/sudameris_migration_report.json"
@@ -42,7 +42,7 @@
     "Itaú": {
       "status": "failed",
       "records": 477,
-      "attempted_at": "2026-12-20T13:11:57.304382+00:00",
+      "attempted_at": "2026-12-21T16:48:14.418368+00:00",
       "checked_at": "2026-10-17T02:07:38.378271+00:00",
       "retrieval_status": "failed",
       "last_successful_fetch_at": "2026-12-17T14:14:00.249681+00:00",
@@ -63,7 +63,7 @@
     "BNF": {
       "status": "failed",
       "records": 65,
-      "attempted_at": "2026-12-20T13:11:59.475238+00:00",
+      "attempted_at": "2026-12-21T16:48:16.339931+00:00",
       "checked_at": "2026-11-30T20:16:00.132271+00:00",
       "retrieval_status": "failed",
       "last_successful_fetch_at": "2026-11-30T20:16:00.132271+00:00",
@@ -86,7 +86,7 @@
     "Continental": {
       "status": "failed",
       "records": 820,
-      "attempted_at": "2026-12-20T13:12:17.474689+00:00",
+      "attempted_at": "2026-12-21T16:48:28.534807+00:00",
       "checked_at": "2026-11-30T20:59:18.933026+00:00",
       "retrieval_status": "failed",
       "last_successful_fetch_at": "2026-11-30T20:59:18.933026+00:00",
@@ -106,11 +106,11 @@
     },
     "Atlas": {
       "status": "partial",
-      "records": 42,
-      "attempted_at": "2026-12-20T13:12:21.196701+00:00",
+      "records": 40,
+      "attempted_at": "2026-12-21T16:48:37.470146+00:00",
       "checked_at": "2026-11-30T20:16:03.976312+00:00",
       "retrieval_status": "fetched",
-      "last_successful_fetch_at": "2026-12-20T13:12:21.196701+00:00",
+      "last_successful_fetch_at": "2026-12-21T16:48:37.470146+00:00",
       "pending_records": 1,
       "pending_items": 0,
       "pending_items_semantics": "largest_report_count_not_deduplicated_total",
@@ -125,10 +125,10 @@
     "Coop. Universitaria": {
       "status": "partial",
       "records": 70,
-      "attempted_at": "2026-12-20T13:12:43.934991+00:00",
+      "attempted_at": "2026-12-21T16:49:20.702171+00:00",
       "checked_at": "2026-10-30T15:54:02.018269+00:00",
       "retrieval_status": "fetched",
-      "last_successful_fetch_at": "2026-12-20T13:12:43.934991+00:00",
+      "last_successful_fetch_at": "2026-12-21T16:49:20.702171+00:00",
       "pending_records": 0,
       "pending_items": 10,
       "pending_items_semantics": "largest_report_count_not_deduplicated_total",
@@ -146,7 +146,7 @@
     "ueno bank": {
       "status": "failed",
       "records": 338,
-      "attempted_at": "2026-12-20T13:19:18.574946+00:00",
+      "attempted_at": "2026-12-21T16:55:07.765141+00:00",
       "checked_at": "2026-11-30T20:27:49.298022+00:00",
       "retrieval_status": "failed",
       "last_successful_fetch_at": "2026-11-30T20:27:49.298022+00:00",
@@ -171,7 +171,7 @@
     "Familiar": {
       "status": "failed",
       "records": 420,
-      "attempted_at": "2026-12-20T13:09:19.224847+00:00",
+      "attempted_at": "2026-12-21T16:45:40.396657+00:00",
       "checked_at": "2026-10-30T15:46:38.443850+00:00",
       "retrieval_status": "failed",
       "last_successful_fetch_at": "2026-11-27T17:24:50.641410+00:00",
@@ -192,11 +192,11 @@
       "exit_code": 1
     },
     "GNB": {
-      "status": "partial",
+      "status": "failed",
       "records": 283,
-      "attempted_at": "2026-12-20T13:09:18.853682+00:00",
+      "attempted_at": "2026-12-21T16:45:39.977657+00:00",
       "checked_at": "2026-10-26T14:04:23.468427+00:00",
-      "retrieval_status": "partial",
+      "retrieval_status": "failed",
       "last_successful_fetch_at": "2026-10-26T14:04:23.468427+00:00",
       "pending_records": 0,
       "pending_items": 2,
@@ -227,20 +227,23 @@
           "error_type": "HTTPError",
           "http_status": 403
         }
-      ]
+      ],
+      "error_type": "CalledProcessError",
+      "failed_step": "scrapers/extract_gnb.py",
+      "exit_code": 1
     },
     "Basa": {
       "status": "partial",
       "records": 66,
-      "attempted_at": "2026-12-20T13:16:52.655867+00:00",
+      "attempted_at": "2026-12-21T16:52:20.959460+00:00",
       "checked_at": null,
       "retrieval_status": "partial",
       "last_successful_fetch_at": "2026-12-15T03:42:14.309121+00:00",
       "pending_records": 0,
-      "pending_items": 160,
+      "pending_items": 161,
       "pending_items_semantics": "largest_report_count_not_deduplicated_total",
       "pending_counts_by_report": {
-        "pending": 160,
+        "pending": 161,
         "skipped": 0,
         "import_issues": 0
       },
@@ -248,9 +251,9 @@
         "outputs/basa_source_meta.json"
       ],
       "coverage_complete": false,
-      "discovered": 226,
-      "fetched": 219,
-      "fetch_errors": 7,
+      "discovered": 227,
+      "fetched": 223,
+      "fetch_errors": 4,
       "cache_replay": false,
       "retained_rows": 0,
       "retained_documents": 0,
@@ -259,15 +262,15 @@
     "Interfisa": {
       "status": "partial",
       "records": 212,
-      "attempted_at": "2026-12-20T13:18:30.590770+00:00",
+      "attempted_at": "2026-12-21T16:54:23.722275+00:00",
       "checked_at": null,
       "retrieval_status": "fetched",
-      "last_successful_fetch_at": "2026-12-20T13:18:30.590770+00:00",
+      "last_successful_fetch_at": "2026-12-21T16:54:23.722275+00:00",
       "pending_records": 52,
-      "pending_items": 347,
+      "pending_items": 345,
       "pending_items_semantics": "largest_report_count_not_deduplicated_total",
       "pending_counts_by_report": {
-        "pending": 347,
+        "pending": 345,
         "skipped": 0,
         "import_issues": 0
       },
@@ -275,8 +278,8 @@
         "outputs/interfisa_source_meta.json"
       ],
       "coverage_complete": false,
-      "discovered": 401,
-      "fetched": 401,
+      "discovered": 397,
+      "fetched": 397,
       "fetch_errors": 0,
       "cache_replay": false,
       "retained_rows": 0,
@@ -286,10 +289,10 @@
     "Bancop": {
       "status": "partial",
       "records": 42,
-      "attempted_at": "2026-12-20T13:18:57.272825+00:00",
+      "attempted_at": "2026-12-21T16:54:45.005795+00:00",
       "checked_at": null,
       "retrieval_status": "fetched",
-      "last_successful_fetch_at": "2026-12-20T13:18:57.272825+00:00",
+      "last_successful_fetch_at": "2026-12-21T16:54:45.005795+00:00",
       "pending_records": 0,
       "pending_items": 28,
       "pending_items_semantics": "largest_report_count_not_deduplicated_total",
@@ -308,10 +311,10 @@
     "Solar": {
       "status": "partial",
       "records": 48,
-      "attempted_at": "2026-12-20T13:19:16.682940+00:00",
+      "attempted_at": "2026-12-21T16:55:05.718892+00:00",
       "checked_at": null,
       "retrieval_status": "fetched",
-      "last_successful_fetch_at": "2026-12-20T13:19:16.682940+00:00",
+      "last_successful_fetch_at": "2026-12-21T16:55:05.718892+00:00",
       "pending_records": 0,
       "pending_items": 15,
       "pending_items_semantics": "largest_report_count_not_deduplicated_total",
@@ -330,7 +333,7 @@
     "Zeta": {
       "status": "blocked",
       "records": 0,
-      "attempted_at": "2026-12-20T13:19:18.202808+00:00",
+      "attempted_at": "2026-12-21T16:55:07.089782+00:00",
       "checked_at": null,
       "retrieval_status": "blocked",
       "last_successful_fetch_at": null,
