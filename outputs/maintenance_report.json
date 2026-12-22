@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T16:55:18.522Z",
+  "checked_at": "2026-12-22T15:04:53.949Z",
   "safe_to_commit": true,
   "healthy": false,
   "errors": [],
@@ -21,7 +21,7 @@
     "Continental: no complete successful retrieval within 36 hours.",
     "Continental: failed; coverage is not complete.",
     "Continental: no complete successful extraction within 72 hours.",
-    "Atlas: partial; coverage is not complete.",
+    "Atlas: failed; coverage is not complete.",
     "Atlas: no complete successful extraction within 72 hours.",
     "Coop. Universitaria: partial; coverage is not complete.",
     "Coop. Universitaria: no complete successful extraction within 72 hours.",
@@ -33,7 +33,7 @@
     "Basa: no complete successful extraction within 72 hours.",
     "Interfisa: partial; coverage is not complete.",
     "Interfisa: no complete successful extraction within 72 hours.",
-    "Bancop: partial; coverage is not complete.",
+    "Bancop: failed; coverage is not complete.",
     "Bancop: no complete successful extraction within 72 hours.",
     "Solar: partial; coverage is not complete.",
     "Solar: no complete successful extraction within 72 hours.",
@@ -41,12 +41,12 @@
     "Zeta: blocked; coverage is not complete.",
     "Zeta: no complete successful extraction within 72 hours."
   ],
-  "catalog_generated_at": "2026-12-21T16:55:17.494084+00:00",
-  "records": 4527,
+  "catalog_generated_at": "2026-12-22T15:04:53.192984+00:00",
+  "records": 4530,
   "changes": {
     "added": 3,
-    "removed": 3,
-    "modified": 299
+    "removed": 0,
+    "modified": 300
   },
   "sources": [
     {
@@ -57,7 +57,7 @@
       "checked_at": "2026-10-26T14:04:23.468427+00:00",
       "last_successful_fetch_at": "2026-10-26T14:04:23.468427+00:00",
       "retrieval_status": "failed",
-      "attempted_at": "2026-12-21T16:45:39.977657+00:00"
+      "attempted_at": "2026-12-22T14:52:55.099858+00:00"
     },
     {
       "bank": "Familiar",
@@ -67,17 +67,17 @@
       "checked_at": "2026-10-30T15:46:38.443850+00:00",
       "last_successful_fetch_at": "2026-11-27T17:24:50.641410+00:00",
       "retrieval_status": "failed",
-      "attempted_at": "2026-12-21T16:45:40.396657+00:00"
+      "attempted_at": "2026-12-22T14:52:55.417594+00:00"
     },
     {
       "bank": "Sudameris",
       "status": "partial",
       "records": 395,
-      "previous_records": 393,
+      "previous_records": 395,
       "checked_at": "2026-10-08T14:33:07.837064+00:00",
-      "last_successful_fetch_at": "2026-12-21T16:46:12.211139+00:00",
+      "last_successful_fetch_at": "2026-12-22T14:53:31.835669+00:00",
       "retrieval_status": "fetched",
-      "attempted_at": "2026-12-21T16:46:12.211139+00:00"
+      "attempted_at": "2026-12-22T14:53:31.835669+00:00"
     },
     {
       "bank": "Itaú",
@@ -87,7 +87,7 @@
       "checked_at": "2026-10-17T02:07:38.378271+00:00",
       "last_successful_fetch_at": "2026-12-17T14:14:00.249681+00:00",
       "retrieval_status": "failed",
-      "attempted_at": "2026-12-21T16:48:14.418368+00:00"
+      "attempted_at": "2026-12-22T14:55:46.702296+00:00"
     },
     {
       "bank": "BNF",
@@ -97,7 +97,7 @@
       "checked_at": "2026-11-30T20:16:00.132271+00:00",
       "last_successful_fetch_at": "2026-11-30T20:16:00.132271+00:00",
       "retrieval_status": "failed",
-      "attempted_at": "2026-12-21T16:48:16.339931+00:00"
+      "attempted_at": "2026-12-22T14:55:50.944550+00:00"
     },
     {
       "bank": "Continental",
@@ -107,17 +107,17 @@
       "checked_at": "2026-11-30T20:59:18.933026+00:00",
       "last_successful_fetch_at": "2026-11-30T20:59:18.933026+00:00",
       "retrieval_status": "failed",
-      "attempted_at": "2026-12-21T16:48:28.534807+00:00"
+      "attempted_at": "2026-12-22T14:56:09.048793+00:00"
     },
     {
       "bank": "Atlas",
-      "status": "partial",
+      "status": "failed",
       "records": 65,
-      "previous_records": 67,
+      "previous_records": 65,
       "checked_at": "2026-11-30T20:16:03.976312+00:00",
       "last_successful_fetch_at": "2026-12-21T16:48:37.470146+00:00",
-      "retrieval_status": "fetched",
-      "attempted_at": "2026-12-21T16:48:37.470146+00:00"
+      "retrieval_status": "failed",
+      "attempted_at": "2026-12-22T14:56:19.486341+00:00"
     },
     {
       "bank": "Coop. Universitaria",
@@ -125,9 +125,9 @@
       "records": 83,
       "previous_records": 83,
       "checked_at": "2026-10-30T15:54:02.018269+00:00",
-      "last_successful_fetch_at": "2026-12-21T16:49:20.702171+00:00",
+      "last_successful_fetch_at": "2026-12-22T14:57:48.474114+00:00",
       "retrieval_status": "fetched",
-      "attempted_at": "2026-12-21T16:49:20.702171+00:00"
+      "attempted_at": "2026-12-22T14:57:48.474114+00:00"
     },
     {
       "bank": "ueno bank",
@@ -137,7 +137,7 @@
       "checked_at": "2026-11-30T20:27:49.298022+00:00",
       "last_successful_fetch_at": "2026-11-30T20:27:49.298022+00:00",
       "retrieval_status": "failed",
-      "attempted_at": "2026-12-21T16:55:07.765141+00:00"
+      "attempted_at": "2026-12-22T15:04:47.555579+00:00"
     },
     {
       "bank": "Basa",
@@ -147,27 +147,27 @@
       "checked_at": null,
       "last_successful_fetch_at": "2026-12-15T03:42:14.309121+00:00",
       "retrieval_status": "partial",
-      "attempted_at": "2026-12-21T16:52:20.959460+00:00"
+      "attempted_at": "2026-12-22T15:01:59.850812+00:00"
     },
     {
       "bank": "Interfisa",
       "status": "partial",
-      "records": 224,
+      "records": 227,
       "previous_records": 224,
       "checked_at": null,
-      "last_successful_fetch_at": "2026-12-21T16:54:23.722275+00:00",
+      "last_successful_fetch_at": "2026-12-22T15:04:22.791403+00:00",
       "retrieval_status": "fetched",
-      "attempted_at": "2026-12-21T16:54:23.722275+00:00"
+      "attempted_at": "2026-12-22T15:04:22.791403+00:00"
     },
     {
       "bank": "Bancop",
-      "status": "partial",
+      "status": "failed",
       "records": 44,
       "previous_records": 44,
       "checked_at": null,
       "last_successful_fetch_at": "2026-12-21T16:54:45.005795+00:00",
-      "retrieval_status": "fetched",
-      "attempted_at": "2026-12-21T16:54:45.005795+00:00"
+      "retrieval_status": "failed",
+      "attempted_at": "2026-12-22T15:04:23.716815+00:00"
     },
     {
       "bank": "Solar",
@@ -175,9 +175,9 @@
       "records": 51,
       "previous_records": 51,
       "checked_at": null,
-      "last_successful_fetch_at": "2026-12-21T16:55:05.718892+00:00",
+      "last_successful_fetch_at": "2026-12-22T15:04:45.316927+00:00",
       "retrieval_status": "fetched",
-      "attempted_at": "2026-12-21T16:55:05.718892+00:00"
+      "attempted_at": "2026-12-22T15:04:45.316927+00:00"
     },
     {
       "bank": "Zeta",
@@ -187,7 +187,7 @@
       "checked_at": null,
       "last_successful_fetch_at": null,
       "retrieval_status": "blocked",
-      "attempted_at": "2026-12-21T16:55:07.089782+00:00"
+      "attempted_at": "2026-12-22T15:04:47.235915+00:00"
     }
   ]
 }

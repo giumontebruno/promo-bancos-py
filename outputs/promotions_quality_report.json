@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T16:55:17.494084+00:00",
-  "input_count": 3272,
-  "promotion_count": 4527,
+  "generated_at": "2026-12-22T15:04:53.192984+00:00",
+  "input_count": 3275,
+  "promotion_count": 4530,
   "duplicates_removed": -1255,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
@@ -1654,15 +1654,15 @@
     "Coop. Universitaria": 83,
     "Familiar": 420,
     "GNB": 579,
-    "Interfisa": 224,
+    "Interfisa": 227,
     "Itaú": 789,
     "Solar": 51,
     "Sudameris": 395,
     "ueno bank": 696
   },
   "issue_counts": {
-    "source_verification_pending": 392,
-    "limits_unconfirmed": 472,
+    "source_verification_pending": 393,
+    "limits_unconfirmed": 473,
     "validity_unconfirmed": 54,
     "multiple_purchase_limits": 342,
     "source_amount_conflict": 21,
@@ -4626,6 +4626,16 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20FARMA%20SHOP%20DIOR1.pdf"
+    },
+    {
+      "id": "c10662e10d45ae4e",
+      "bank": "Interfisa",
+      "merchant": "FARMACIAS ENERGY",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20FARMACIAS%20ENERGY.pdf"
     },
     {
       "id": "2ea139c377c31044",
