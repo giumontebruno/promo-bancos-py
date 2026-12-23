@@ -2,7 +2,7 @@
   {
     "bank": "Atlas",
     "category": "Bienestar",
-    "merchant_name": "Miércoles Plus",
+    "merchant_name": "Mariscal - Miércoles Plus",
     "merchant_locations_or_group": "Asunción",
     "benefit_summary": "20% de descuento; +20% de reintegr; 3 cuotas sin intereses",
     "benefit_type": "descuento",
@@ -20,16 +20,15 @@
     "level_rules": "",
     "level_benefits": [],
     "special_flags": [],
-    "source_url": "https://www.bancoatlas.com.py/web//Mi%C3%A9rcoles%20Plus%20Diciembre.jpg",
-    "source_page_url": "https://www.bancoatlas.com.py/web//Mi%C3%A9rcoles%20Plus%20Diciembre.jpg",
+    "source_url": "https://www.bancoatlas.com.py/web//Tiendas%20Adheridas%20Miercoles%20Plus.png",
+    "source_page_url": "https://www.bancoatlas.com.py/web//Tiendas%20Adheridas%20Miercoles%20Plus.png",
     "raw_detail": "con tarjetas de crédito +20% de reintegr pagando con QR Tope de compra por cuenta de tarjeta para el reinetgro Gs. 5.000.000. Promo válida el 23/12/2026 en tiendas adheridas al Miércoles de Beneficio en el Mariscal y para compras realizadas a través del POS de la Red Infonet (Bancard). Reintegro válido solo pagando con Tarjeta de Crédito con QR. Se excluyen las tarjetas prepago, corporativas, gourmet card, gift card, afinidad Shopping Mariscal, Shopping Mariano, Shopping Pinedo. Promoción exclusiva para consumo personal.",
     "source_warning": "",
     "verified_cards": "",
     "original_source_text": "",
-    "source_verification": "unconfirmed",
-    "id": "8837d62a9b90cc72",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
-    "source_file_updated_at": "2026-12-15T03:44:59Z",
+    "id": "8152b5bf3054c181",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
+    "source_file_updated_at": "2026-12-22T15:04:56Z",
     "terms": {
       "version": 1,
       "starts_on": "2026-12-23",
@@ -55,10 +54,8 @@
         "Promo válida el 23/12/2026 en tiendas adheridas al Miércoles de Beneficio en el Mariscal y para compras realizadas a través del POS de la Red Infonet (Bancard)",
         "Reintegro válido solo pagando con Tarjeta de Crédito con QR"
       ],
-      "issues": [
-        "source_verification_pending"
-      ],
-      "status": "needs_review"
+      "issues": [],
+      "status": "parsed"
     }
   },
   {
@@ -97,7 +94,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "25ac0630761a2330",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-09-22T12:37:04Z",
     "terms": {
       "version": 1,
@@ -160,7 +157,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "bcf9ab79a043f394",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-10-01T14:29:46Z",
     "terms": {
       "version": 1,
@@ -200,7 +197,7 @@
     "last_days_of_month": 0,
     "ordinal_weekdays": [],
     "day_text": "Todos los días",
-    "validity": "La cantidad de cuotas se solicita en caja, hasta 12 cuotas sin intereses para compras a partir de Gs. 200.000 a través del POS de la Red Infonet en comercios adheridos a los rubros mencionados. Beneficio exclusivo para consumo personal. Vigente hasta el 31 de diciembre de 2026. Se excluyen tarjetas de crédito prepagas, corporativas, gourmet card y gift card.",
+    "validity": "La cantidad de cuotas se solicita en caja, hasta 12 cuotas sin intereses para compras a partir de Gs. 1.000.000 a través del POS de la Red Infonet en comercios adheridos a los rubros mencionados. Beneficio exclusivo para consumo personal. Vigente hasta el 31 de diciembre de 2026. Se excluyen tarjetas de crédito prepagas, corporativas, gourmet card y gift card.",
     "source_period_end": "",
     "caps_and_minimums": "Universidad Católica, Universidad Americana, USIL, Universidad del Pacífico, UNIVE, Universidad San Carlos, PwC Academy, Potencial Humano, UCOM, Universidad Columbia, MarketData Academy.",
     "level_rules": "",
@@ -208,13 +205,13 @@
     "special_flags": [],
     "source_url": "https://www.bancoatlas.com.py/web/beneficios",
     "source_page_url": "https://www.bancoatlas.com.py/web/beneficios",
-    "raw_detail": "con tarjetas de crédito La cantidad de cuotas se solicita en caja, hasta 12 cuotas sin intereses para compras a partir de Gs. 200.000 a través del POS de la Red Infonet en comercios adheridos a los rubros mencionados. Beneficio exclusivo para consumo personal. Vigente hasta el 31 de diciembre de 2026. Se excluyen tarjetas de crédito prepagas, corporativas, gourmet card y gift card.",
+    "raw_detail": "con tarjetas de crédito La cantidad de cuotas se solicita en caja, hasta 12 cuotas sin intereses para compras a partir de Gs. 1.000.000 a través del POS de la Red Infonet en comercios adheridos a los rubros mencionados. Beneficio exclusivo para consumo personal. Vigente hasta el 31 de diciembre de 2026. Se excluyen tarjetas de crédito prepagas, corporativas, gourmet card y gift card.",
     "source_warning": "",
     "verified_cards": "",
     "original_source_text": "",
-    "id": "d70ba6f32e9a8624",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
-    "source_file_updated_at": "2026-09-22T12:37:04Z",
+    "id": "c70cf43bdf8155cb",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
+    "source_file_updated_at": "2026-12-22T15:04:56Z",
     "terms": {
       "version": 1,
       "starts_on": null,
@@ -228,7 +225,7 @@
         "Se excluyen tarjetas de crédito prepagas, corporativas, gourmet card y gift card"
       ],
       "additional": [
-        "Con tarjetas de crédito La cantidad de cuotas se solicita en caja, hasta 12 cuotas sin intereses para compras a partir de Gs. 200.000 a través del POS de la Red Infonet en comercios adheridos a los rubros mencionados"
+        "Con tarjetas de crédito La cantidad de cuotas se solicita en caja, hasta 12 cuotas sin intereses para compras a partir de Gs. 1.000.000 a través del POS de la Red Infonet en comercios adheridos a los rubros mencionados"
       ],
       "issues": [
         "limits_unconfirmed"
@@ -266,7 +263,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "fcd65dd8706deecf",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-11-09T17:43:32Z",
     "terms": {
       "version": 1,
@@ -327,7 +324,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "961ac08764510df9",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-11-03T15:16:19Z",
     "terms": {
       "version": 1,
@@ -387,7 +384,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "bbca9c1b1ccde9ac",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-10-29T14:18:52Z",
     "terms": {
       "version": 1,
@@ -452,7 +449,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "d63a776ddab37102",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-11-02T04:35:25Z",
     "terms": {
       "version": 1,
@@ -512,7 +509,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "8f681222885b27df",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-12-03T09:05:20Z",
     "terms": {
       "version": 1,
@@ -562,7 +559,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "882e4a2851e246a3",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-12-03T09:05:20Z",
     "terms": {
       "version": 1,
@@ -613,7 +610,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "eac8290daab7da6e",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-11-02T04:35:25Z",
     "terms": {
       "version": 1,
@@ -667,7 +664,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "db55a22446d824b0",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-12-15T03:44:59Z",
     "terms": {
       "version": 1,
@@ -729,7 +726,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "0177aeb41dcdd7b1",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-12-03T09:05:20Z",
     "terms": {
       "version": 1,
@@ -790,7 +787,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "ae34df3ac1953550",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-12-03T09:05:20Z",
     "terms": {
       "version": 1,
@@ -840,7 +837,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "40d98bc3bef6abb2",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-12-11T00:03:49Z",
     "terms": {
       "version": 1,
@@ -890,7 +887,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "b7c2cef1917f3a65",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-12-03T09:05:20Z",
     "terms": {
       "version": 1,
@@ -943,7 +940,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "7582bbbd032c1b21",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-10-26T14:18:29Z",
     "terms": {
       "version": 1,
@@ -1005,7 +1002,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "4ca9f570872617ec",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-12-15T03:44:59Z",
     "terms": {
       "version": 1,
@@ -1064,7 +1061,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "c518393e58fbd72c",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-09-22T12:37:04Z",
     "terms": {
       "version": 1,
@@ -1116,7 +1113,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "15736bbf13c749f6",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-12-11T00:03:49Z",
     "terms": {
       "version": 1,
@@ -1172,7 +1169,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "60a553c089031097",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-10-16T12:25:38Z",
     "terms": {
       "version": 1,
@@ -1221,7 +1218,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "e5e058339b15df8e",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-09-22T12:37:04Z",
     "terms": {
       "version": 1,
@@ -1270,7 +1267,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "389a12a60df90cb4",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-12-11T00:03:49Z",
     "terms": {
       "version": 1,
@@ -1325,7 +1322,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "5f25d91d35d7793d",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-09-22T12:37:04Z",
     "terms": {
       "version": 1,
@@ -1382,7 +1379,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "f15cf9854b37b0c4",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-09-22T12:37:04Z",
     "terms": {
       "version": 1,
@@ -1439,7 +1436,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "e55296617ce9ac58",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-09-30T13:38:03Z",
     "terms": {
       "version": 1,
@@ -1456,56 +1453,6 @@
       ],
       "issues": [
         "validity_unconfirmed"
-      ],
-      "status": "needs_review"
-    }
-  },
-  {
-    "bank": "Atlas",
-    "category": "Joyas",
-    "merchant_name": "Joolz Aniversario",
-    "merchant_locations_or_group": "",
-    "benefit_summary": "35% de reintegro; 12 cuotas sin intereses",
-    "benefit_type": "reintegro",
-    "percentages": [
-      "35%"
-    ],
-    "promotion_days": [],
-    "month_days": [],
-    "last_days_of_month": 0,
-    "ordinal_weekdays": [],
-    "day_text": "21 de diciembre",
-    "validity": "La cantidad de cuotas debe ser solicitada en caja para compras a partir de Gs. 200.000 y transacciones realizadas a través del POS de la Red Infonet (Bancard). Tope de compra por cuenta de tarjeta Gs. 1.500.000 para TC Signature delSol y Gs. 800.000 para tarjetas Clásicas delSol. Beneficio exclusivo en la góndola de delSol Shopping. Se excluyen las tarjetas prepago, corporativas, gourmet card y gift card, así como las afinidades Mariscal, Pinedo, Mariano y las que no sean afinidad delSol. Beneficio exclusivo para consumo personal.",
-    "source_period_end": "",
-    "caps_and_minimums": "Gs. 1.500.000 para TC Signature delSol; Gs. 800.000 para TC Clásica delSol",
-    "level_rules": "",
-    "level_benefits": [],
-    "special_flags": [],
-    "source_url": "https://www.bancoatlas.com.py/web/beneficios",
-    "source_page_url": "https://www.bancoatlas.com.py/web/beneficios",
-    "raw_detail": "con las TC delSol Atlas La cantidad de cuotas debe ser solicitada en caja para compras a partir de Gs. 200.000 y transacciones realizadas a través del POS de la Red Infonet (Bancard). Tope de compra por cuenta de tarjeta Gs. 1.500.000 para TC Signature delSol y Gs. 800.000 para tarjetas Clásicas delSol. Beneficio exclusivo en la góndola de delSol Shopping. Se excluyen las tarjetas prepago, corporativas, gourmet card y gift card, así como las afinidades Mariscal, Pinedo, Mariano y las que no sean afinidad delSol. Beneficio exclusivo para consumo personal.",
-    "source_warning": "",
-    "verified_cards": "",
-    "original_source_text": "",
-    "id": "8e62a8c58750156e",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
-    "source_file_updated_at": "2026-12-16T03:05:04Z",
-    "terms": {
-      "version": 1,
-      "starts_on": null,
-      "ends_on": null,
-      "conflicting_dates": false,
-      "limits": [],
-      "cards": [],
-      "exclusions": [
-        "Se excluyen las tarjetas prepago, corporativas, gourmet card y gift card, así como las afinidades Mariscal, Pinedo, Mariano y las que no sean afinidad delSol"
-      ],
-      "additional": [
-        "Con las TC delSol Atlas La cantidad de cuotas debe ser solicitada en caja para compras a partir de Gs. 200.000 y transacciones realizadas a través del POS de la Red Infonet (Bancard)"
-      ],
-      "issues": [
-        "validity_unconfirmed",
-        "limits_unconfirmed"
       ],
       "status": "needs_review"
     }
@@ -1539,7 +1486,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "5ebf48334c328f46",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-12-19T13:14:39Z",
     "terms": {
       "version": 1,
@@ -1595,7 +1542,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "fecd1bf4951a2de9",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-09-22T12:37:04Z",
     "terms": {
       "version": 1,
@@ -1611,6 +1558,62 @@
       ],
       "additional": [
         "Con tarjetas de crédito La cantidad de cuotas se solicita en caja para compras a partir de Gs. 1.000.000 para compras realizadas a través del POS de la Red Infonet .Válido para las sucursales de Paseo La Galería, Distrito Perseverancia y su E- commerce"
+      ],
+      "issues": [],
+      "status": "parsed"
+    }
+  },
+  {
+    "bank": "Atlas",
+    "category": "Moda",
+    "merchant_name": "Hugo Boss delSol",
+    "merchant_locations_or_group": "",
+    "benefit_summary": "25% de reintegro; 20% de reintegro; 12 cuotas sin intereses",
+    "benefit_type": "reintegro",
+    "percentages": [
+      "25%",
+      "20%"
+    ],
+    "promotion_days": [],
+    "month_days": [],
+    "last_days_of_month": 0,
+    "ordinal_weekdays": [],
+    "day_text": "22 al 24 de diciembre",
+    "validity": "Tope de compra Gs. 5.000.000 por cuenta de tarjeta para los locales SAX y Hugo Boss en delSol Shopping. La cantidad de cuotas debe ser solicitado en caja para compras a partir de Gs. 200.000 y transacciones realizadas a través del POS de la Red Infonet. Válido del 22 al 24 de diciembre del 2026. Beneficio exclusivo para consumo personal. Se excluyen las tarjetas prepagas, corporativas, gourmet card, gift card y las que no sean afinidad delSol Atlas.",
+    "source_period_end": "",
+    "caps_and_minimums": "Gs. 5.000.000 para TC delSol Atlas",
+    "level_rules": "",
+    "level_benefits": [],
+    "special_flags": [],
+    "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+    "source_page_url": "https://www.bancoatlas.com.py/web/beneficios",
+    "raw_detail": "con TC Signature delSol Atlas 20% de reintegro con TC Clásica delSol Atlas Tope de compra Gs. 5.000.000 por cuenta de tarjeta para los locales SAX y Hugo Boss en delSol Shopping. La cantidad de cuotas debe ser solicitado en caja para compras a partir de Gs. 200.000 y transacciones realizadas a través del POS de la Red Infonet. Válido del 22 al 24 de diciembre del 2026. Beneficio exclusivo para consumo personal. Se excluyen las tarjetas prepagas, corporativas, gourmet card, gift card y las que no sean afinidad delSol Atlas.",
+    "source_warning": "",
+    "verified_cards": "",
+    "original_source_text": "",
+    "id": "4286b1527406fdfc",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
+    "source_file_updated_at": "2026-12-22T15:04:56Z",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-12-24",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 5000000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Tope de compra Gs. 5.000.000 por cuenta de tarjeta para los locales SAX y Hugo Boss en delSol Shopping"
+        }
+      ],
+      "cards": [],
+      "exclusions": [
+        "Se excluyen las tarjetas prepagas, corporativas, gourmet card, gift card y las que no sean afinidad delSol Atlas"
+      ],
+      "additional": [
+        "La cantidad de cuotas debe ser solicitado en caja para compras a partir de Gs. 200.000 y transacciones realizadas a través del POS de la Red Infonet"
       ],
       "issues": [],
       "status": "parsed"
@@ -1646,7 +1649,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "9719137a3d56ccbb",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-10-01T14:29:46Z",
     "terms": {
       "version": 1,
@@ -1662,6 +1665,62 @@
       ],
       "additional": [
         "Aplica para tiendas adheridas a la promoción y pagos realizados a través del POS de la Red Infonet"
+      ],
+      "issues": [],
+      "status": "parsed"
+    }
+  },
+  {
+    "bank": "Atlas",
+    "category": "Moda",
+    "merchant_name": "SAX delSol",
+    "merchant_locations_or_group": "",
+    "benefit_summary": "25% de reintegro; 20% reintegro; 12 cuotas sin intereses",
+    "benefit_type": "reintegro",
+    "percentages": [
+      "25%",
+      "20%"
+    ],
+    "promotion_days": [],
+    "month_days": [],
+    "last_days_of_month": 0,
+    "ordinal_weekdays": [],
+    "day_text": "22 al 24 de diciembre",
+    "validity": "Tope de compra Gs. 5.000.000 por cuenta de tarjeta para los locales SAX y Hugo Boss en delSol Shopping. La cantidad de cuotas debe ser solicitado en caja para compras a partir de Gs. 200.000 y transacciones realizadas a través del POS de la Red Infonet. Válido del 22 al 24 de diciembre del 2026. Beneficio exclusivo para consumo personal. Se excluyen las tarjetas prepagas, corporativas, gourmet card, gift card y las que no sean afinidad delSol Atlas.",
+    "source_period_end": "",
+    "caps_and_minimums": "Gs. 5.000.000 para las TC delSol Atlas",
+    "level_rules": "",
+    "level_benefits": [],
+    "special_flags": [],
+    "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+    "source_page_url": "https://www.bancoatlas.com.py/web/beneficios",
+    "raw_detail": "con TC Signature delSol Atlas 20% reintegro con TC Clásica delSol Atlas Tope de compra Gs. 5.000.000 por cuenta de tarjeta para los locales SAX y Hugo Boss en delSol Shopping. La cantidad de cuotas debe ser solicitado en caja para compras a partir de Gs. 200.000 y transacciones realizadas a través del POS de la Red Infonet. Válido del 22 al 24 de diciembre del 2026. Beneficio exclusivo para consumo personal. Se excluyen las tarjetas prepagas, corporativas, gourmet card, gift card y las que no sean afinidad delSol Atlas.",
+    "source_warning": "",
+    "verified_cards": "",
+    "original_source_text": "",
+    "id": "a377483e8d7113d4",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
+    "source_file_updated_at": "2026-12-22T15:04:56Z",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-12-24",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 5000000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Tope de compra Gs. 5.000.000 por cuenta de tarjeta para los locales SAX y Hugo Boss en delSol Shopping"
+        }
+      ],
+      "cards": [],
+      "exclusions": [
+        "Se excluyen las tarjetas prepagas, corporativas, gourmet card, gift card y las que no sean afinidad delSol Atlas"
+      ],
+      "additional": [
+        "La cantidad de cuotas debe ser solicitado en caja para compras a partir de Gs. 200.000 y transacciones realizadas a través del POS de la Red Infonet"
       ],
       "issues": [],
       "status": "parsed"
@@ -1697,7 +1756,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "dd57615188aaaac1",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-12-03T09:05:20Z",
     "terms": {
       "version": 1,
@@ -1723,72 +1782,6 @@
       "additional": [
         "Con tarjetas de crédito Atlas Exclusivo para pagos con QR Valido para la tienda Sfera de Distrito Perseverancia",
         "Promo válida para pagos con QR"
-      ],
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "status": "needs_review"
-    }
-  },
-  {
-    "bank": "Atlas",
-    "category": "Supermercados",
-    "merchant_name": "BOX Mayorista",
-    "merchant_locations_or_group": "Ciudad del Este; Hernandarias; Minga Guazú; Presidente Franco; Santa Rita; Juan León Mallorquín; Naranjal",
-    "benefit_summary": "20% de reintegro",
-    "benefit_type": "reintegro",
-    "percentages": [
-      "20%"
-    ],
-    "promotion_days": [
-      "lunes"
-    ],
-    "month_days": [],
-    "last_days_of_month": 0,
-    "ordinal_weekdays": [
-      {
-        "ordinal": 3,
-        "day": "lunes"
-      }
-    ],
-    "day_text": "Tercer Lunes del mes",
-    "validity": "Tope de compra mensual acumulado por cuenta de tarjeta Gs. 1.000.000 para todas las tarjetas de crédito. Las transacciones deben ser realizadas a través del POS de la Red Infonet. Beneficio exclusivo para consumo personal. Vigente el tercer Lunes de cada mes. Se excluyen las tarjetas prepagas, corporativas, gourmet card, gift card y las afinidades Shopping Mariscal, Pinedo y Mariano.",
-    "source_period_end": "",
-    "caps_and_minimums": "Gs. 1.000.000 para todas las tarjetas de crédito.",
-    "level_rules": "",
-    "level_benefits": [],
-    "special_flags": [],
-    "source_url": "https://www.bancoatlas.com.py/web/beneficios",
-    "source_page_url": "https://www.bancoatlas.com.py/web/beneficios",
-    "raw_detail": "con tarjetas de crédito En sucursales: Minga Guazú y San José CDE Tope de compra mensual acumulado por cuenta de tarjeta Gs. 1.000.000 para todas las tarjetas de crédito. Las transacciones deben ser realizadas a través del POS de la Red Infonet. Beneficio exclusivo para consumo personal. Vigente el tercer Lunes de cada mes. Se excluyen las tarjetas prepagas, corporativas, gourmet card, gift card y las afinidades Shopping Mariscal, Pinedo y Mariano.",
-    "source_warning": "",
-    "verified_cards": "",
-    "original_source_text": "",
-    "id": "2cfb9cd8678d662c",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
-    "source_file_updated_at": "2026-12-03T09:05:20Z",
-    "terms": {
-      "version": 1,
-      "starts_on": null,
-      "ends_on": null,
-      "conflicting_dates": false,
-      "limits": [
-        {
-          "kind": "purchase",
-          "amount": 1000000,
-          "currency": "PYG",
-          "period": "mensual",
-          "evidence": "Tope de compra mensual acumulado por cuenta de tarjeta Gs. 1.000.000 para todas las tarjetas de crédito"
-        }
-      ],
-      "cards": [
-        "Tarjetas de crédito En sucursales"
-      ],
-      "exclusions": [
-        "Se excluyen las tarjetas prepagas, corporativas, gourmet card, gift card y las afinidades Shopping Mariscal, Pinedo y Mariano"
-      ],
-      "additional": [
-        "Las transacciones deben ser realizadas a través del POS de la Red Infonet"
       ],
       "issues": [
         "validity_unconfirmed"
@@ -1827,7 +1820,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "452dc4accc34f4fc",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-10-20T04:41:01Z",
     "terms": {
       "version": 1,
@@ -1884,7 +1877,7 @@
     "id": "7cba95e03bdc2337",
     "offer_kind": "premium",
     "offer_label": "Mastercard Black, Visa Infinite y Signature delSol",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-12-03T09:05:20Z",
     "terms": {
       "version": 1,
@@ -1955,7 +1948,7 @@
     "id": "e6d757945ddcfcec",
     "offer_kind": "base",
     "offer_label": "Visa Oro y Visa Clásica",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-12-03T09:05:20Z",
     "terms": {
       "version": 1,
@@ -2022,7 +2015,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "56f7af8fdb89162a",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-12-15T03:44:59Z",
     "terms": {
       "version": 1,
@@ -2087,7 +2080,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "e77fe8d93e9865f3",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-09-22T12:37:04Z",
     "terms": {
       "version": 1,
@@ -2142,7 +2135,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "3d01eed9be736446",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-09-22T12:37:04Z",
     "terms": {
       "version": 1,
@@ -2197,7 +2190,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "633452f9de63982d",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-09-22T12:37:04Z",
     "terms": {
       "version": 1,
@@ -2252,7 +2245,7 @@
     "verified_cards": "",
     "original_source_text": "",
     "id": "2e28ed4834e893f1",
-    "source_checked_at": "2026-11-30T20:16:03.976312+00:00",
+    "source_checked_at": "2026-12-23T14:48:19.549276+00:00",
     "source_file_updated_at": "2026-09-22T12:37:04Z",
     "terms": {
       "version": 1,
@@ -9700,7 +9693,7 @@
     "id": "2e7bb42d848d27af",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:58:01.442598+00:00",
+    "source_checked_at": "2026-12-23T14:49:42.720549+00:00",
     "source_file_updated_at": "2026-12-16T18:05:11Z",
     "terms": {
       "version": 1,
@@ -9761,7 +9754,7 @@
     "id": "f19624503b6cedf1",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:58:11.105158+00:00",
+    "source_checked_at": "2026-12-23T14:49:48.483263+00:00",
     "source_file_updated_at": "2026-11-17T17:06:32Z",
     "terms": {
       "version": 1,
@@ -9822,7 +9815,7 @@
     "id": "1aae4d73f036cf3c",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:58:11.541906+00:00",
+    "source_checked_at": "2026-12-23T14:49:49.372929+00:00",
     "source_file_updated_at": "2026-11-20T16:19:31Z",
     "terms": {
       "version": 1,
@@ -9883,7 +9876,7 @@
     "id": "c32a5abb6854ff19",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:58:13.086478+00:00",
+    "source_checked_at": "2026-12-23T14:49:50.818853+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -9944,7 +9937,7 @@
     "id": "d1229ae1604f959b",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:58:14.007388+00:00",
+    "source_checked_at": "2026-12-23T14:49:51.431674+00:00",
     "source_file_updated_at": "2026-11-17T17:06:32Z",
     "terms": {
       "version": 1,
@@ -10007,7 +10000,7 @@
     "id": "2b51fc476124ce7c",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:58:20.246417+00:00",
+    "source_checked_at": "2026-12-23T14:49:56.592455+00:00",
     "source_file_updated_at": "2026-12-16T03:05:04Z",
     "terms": {
       "version": 1,
@@ -10074,7 +10067,7 @@
     "id": "8e3c45211843c39e",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:58:17.782053+00:00",
+    "source_checked_at": "2026-12-23T14:49:54.665396+00:00",
     "source_file_updated_at": "2026-12-05T16:24:28Z",
     "terms": {
       "version": 1,
@@ -10135,7 +10128,7 @@
     "id": "5b612889e4165491",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:58:07.678996+00:00",
+    "source_checked_at": "2026-12-23T14:49:46.706292+00:00",
     "source_file_updated_at": "2026-11-29T19:24:30-03:00",
     "terms": {
       "version": 1,
@@ -10196,7 +10189,7 @@
     "id": "0fb9a4addd5065f6",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:58:20.088710+00:00",
+    "source_checked_at": "2026-12-23T14:49:57.568547+00:00",
     "source_file_updated_at": "2026-11-30T20:59:30Z",
     "terms": {
       "version": 1,
@@ -10257,7 +10250,7 @@
     "id": "8ac9b491dfe8f7c3",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:58:22.326556+00:00",
+    "source_checked_at": "2026-12-23T14:49:59.448097+00:00",
     "source_file_updated_at": "2026-11-17T17:06:32Z",
     "terms": {
       "version": 1,
@@ -10318,7 +10311,7 @@
     "id": "f11352d21be35508",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:58:23.819813+00:00",
+    "source_checked_at": "2026-12-23T14:50:00.604201+00:00",
     "source_file_updated_at": "2026-12-02T04:26:24Z",
     "terms": {
       "version": 1,
@@ -10379,7 +10372,7 @@
     "id": "4501924b91941c84",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:58:39.452537+00:00",
+    "source_checked_at": "2026-12-23T14:50:05.719639+00:00",
     "source_file_updated_at": "2026-11-23T19:27:28Z",
     "terms": {
       "version": 1,
@@ -10440,7 +10433,7 @@
     "id": "5952e0fd3114b15b",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:15.127654+00:00",
+    "source_checked_at": "2026-12-23T14:50:21.968073+00:00",
     "source_file_updated_at": "2026-11-17T17:06:32Z",
     "terms": {
       "version": 1,
@@ -10501,7 +10494,7 @@
     "id": "7e5b58d041e0eab8",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:21.181006+00:00",
+    "source_checked_at": "2026-12-23T14:50:27.322302+00:00",
     "source_file_updated_at": "2026-11-17T17:06:32Z",
     "terms": {
       "version": 1,
@@ -10562,7 +10555,7 @@
     "id": "132687f954d328cc",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:22.746002+00:00",
+    "source_checked_at": "2026-12-23T14:50:27.610872+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -10623,7 +10616,7 @@
     "id": "b53e7ab5c22b248e",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:00.258969+00:00",
+    "source_checked_at": "2026-12-23T14:50:13.006535+00:00",
     "source_file_updated_at": "2026-11-17T17:06:32Z",
     "terms": {
       "version": 1,
@@ -10684,7 +10677,7 @@
     "id": "1be35f4a8bf8f95a",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:05.751990+00:00",
+    "source_checked_at": "2026-12-23T14:50:15.921700+00:00",
     "source_file_updated_at": "2026-11-27T17:44:26Z",
     "terms": {
       "version": 1,
@@ -10745,7 +10738,7 @@
     "id": "1ecf717517e48002",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:07.605823+00:00",
+    "source_checked_at": "2026-12-23T14:50:16.883811+00:00",
     "source_file_updated_at": "2026-11-17T17:06:32Z",
     "terms": {
       "version": 1,
@@ -10806,7 +10799,7 @@
     "id": "7cf7d9eec76790ad",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:13.179073+00:00",
+    "source_checked_at": "2026-12-23T14:50:19.736245+00:00",
     "source_file_updated_at": "2026-11-17T17:06:32Z",
     "terms": {
       "version": 1,
@@ -10867,7 +10860,7 @@
     "id": "e795676f786bbe4f",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:23.311570+00:00",
+    "source_checked_at": "2026-12-23T14:50:29.174900+00:00",
     "source_file_updated_at": "2026-12-12T16:25:23-03:00",
     "terms": {
       "version": 1,
@@ -10928,7 +10921,7 @@
     "id": "117d8e4c69776377",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:24.612700+00:00",
+    "source_checked_at": "2026-12-23T14:50:29.657962+00:00",
     "source_file_updated_at": "2026-11-17T17:06:32Z",
     "terms": {
       "version": 1,
@@ -10989,7 +10982,7 @@
     "id": "efc386a27a08440f",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:24.870843+00:00",
+    "source_checked_at": "2026-12-23T14:50:30.344245+00:00",
     "source_file_updated_at": "2026-12-16T03:05:04Z",
     "terms": {
       "version": 1,
@@ -11050,7 +11043,7 @@
     "id": "a50ed6c462487aa3",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:30.448231+00:00",
+    "source_checked_at": "2026-12-23T14:50:35.636959+00:00",
     "source_file_updated_at": "2026-12-17T14:20:47Z",
     "terms": {
       "version": 1,
@@ -11111,7 +11104,7 @@
     "id": "8d57efefcb1756dd",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:34.439359+00:00",
+    "source_checked_at": "2026-12-23T14:50:41.985350+00:00",
     "source_file_updated_at": "2026-11-20T16:19:31Z",
     "terms": {
       "version": 1,
@@ -11172,7 +11165,7 @@
     "id": "bc5fa5598d876cb2",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:32.730498+00:00",
+    "source_checked_at": "2026-12-23T14:50:39.861245+00:00",
     "source_file_updated_at": "2026-11-17T17:06:32Z",
     "terms": {
       "version": 1,
@@ -11229,7 +11222,7 @@
     "id": "90d02947a166dec2",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:40.824976+00:00",
+    "source_checked_at": "2026-12-23T14:50:48.372160+00:00",
     "source_file_updated_at": "2026-12-16T03:05:04Z",
     "terms": {
       "version": 1,
@@ -11296,7 +11289,7 @@
     "id": "cba5cc3119190eee",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:40.101486+00:00",
+    "source_checked_at": "2026-12-23T14:50:46.475518+00:00",
     "source_file_updated_at": "2026-11-17T17:06:32Z",
     "terms": {
       "version": 1,
@@ -11357,7 +11350,7 @@
     "id": "ff329ed31133f11d",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:43.334803+00:00",
+    "source_checked_at": "2026-12-23T14:50:51.962486+00:00",
     "source_file_updated_at": "2026-11-25T18:15:30Z",
     "terms": {
       "version": 1,
@@ -11420,7 +11413,7 @@
     "id": "95b6705005f59258",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:49.255128+00:00",
+    "source_checked_at": "2026-12-23T14:51:04.041452+00:00",
     "source_file_updated_at": "2026-12-16T03:05:04Z",
     "terms": {
       "version": 1,
@@ -11487,7 +11480,7 @@
     "id": "f6ac3c3ff958cd35",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T14:59:52.771928+00:00",
+    "source_checked_at": "2026-12-23T14:51:07.967850+00:00",
     "source_file_updated_at": "2026-11-24T19:07:11Z",
     "terms": {
       "version": 1,
@@ -11546,12 +11539,13 @@
     "verified_cards": "Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, MasterCard Black, Afinidad Farmacenter, Afinidad Club Libertad.",
     "original_source_text": "Promoción- HUELLITAS 1. Participan de la promoción los clientes que realicen pagos en la VETERINARIA HUELLITAS según las condiciones detalladas a continuación: 2. Beneficios tarjetas seleccionadas: Reintegro 20% Vigencia: todos los días hasta el 30 de junio de 2027. ▪ El beneficio aplica exclusivamente para pagos realizados con tarjetas de crédito seleccionadas citadas a continuación: Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, MasterCard Black, Afinidad Farmacenter, Afinidad Club Libertad. ▪ Tope de Compra mensual para el reintegro GS. 500.000.- por cuenta de tarjeta. Exclusiones: o Se excluyen las tarjetas Empresariales, Gourmet Cards y Prepagas. o La transacción debe ser procesada por el POS de Infonet (Bancard). o No acumulable con otras promociones. 3. Cualquier situación no prevista en estas bases y condiciones será resuelta por Banco Basa a su solo arbitrio. 4. Banco Basa podrá modificar a su solo arbitrio las condiciones de la presente promoción, cuando considere conveniente. 5. Consultas adicionales podrán ser canalizadas a través del 618- 7070, nuestro Servicio de Atención al Cliente 24 hs. 6. Los reintegros correspondientes a esta promoción serán acreditados en un plazo de 24 a 72 horas hábiles, contadas a partir de la fecha de la transacción correspondiente. 7. Los reclamos serán válidos únicamente sobre la versión vigente de las Bases y Condiciones publicada en la página web oficial www.bancobasa.com.py/promociones-personas al momento de la compra. No tendrán validez las versiones almacenadas en buscadores u otros sitios ajenos al sitio oficial de Banco Basa, siendo esta la única fuente válida y actualizada para consulta. 8. Los reclamos por beneficios, entiéndase descuentos, reintegros y/o cuotas sin intereses deberán realizarse dentro del mismo período en que se efectuó la transacción. Una vez emitido el extracto de tarjeta de crédito del mes donde figure la operación, y vencido el plazo de diez (10) días corridos desde su envío sin que el mismo haya sido objetado conforme a lo establecido en el Contrato Único Bancario (Art. 3.10, incisos o y p), no se aceptarán reclamos posteriores relacionados con reintegros de dicho período.",
     "limits_reviewed_for_variant": true,
+    "source_retention_expires_at": "2026-12-25T15:00:09.524756+00:00",
     "source_verification": "official_document",
     "id": "8b7765242155b98c",
     "offer_kind": "base",
     "offer_label": "",
     "source_checked_at": "2026-12-22T15:00:09.524756+00:00",
-    "source_file_updated_at": "2026-12-16T03:05:04Z",
+    "source_file_updated_at": "2026-12-22T15:04:56Z",
     "terms": {
       "version": 1,
       "starts_on": null,
@@ -11619,7 +11613,7 @@
     "id": "b7538169ef76f067",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:00:14.625800+00:00",
+    "source_checked_at": "2026-12-23T14:51:26.729397+00:00",
     "source_file_updated_at": "2026-12-16T03:05:04Z",
     "terms": {
       "version": 1,
@@ -11686,7 +11680,7 @@
     "id": "d30c8e69f530a083",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:00:24.764986+00:00",
+    "source_checked_at": "2026-12-23T14:51:35.235968+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -11747,7 +11741,7 @@
     "id": "9ede2169a733bb2f",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:00:27.279255+00:00",
+    "source_checked_at": "2026-12-23T14:51:36.599615+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -11808,7 +11802,7 @@
     "id": "d881d78524daa0e0",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:00:31.758668+00:00",
+    "source_checked_at": "2026-12-23T14:51:39.892033+00:00",
     "source_file_updated_at": "2026-11-30T20:59:30Z",
     "terms": {
       "version": 1,
@@ -11869,7 +11863,7 @@
     "id": "b1d40d1b388718d8",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:00:38.150624+00:00",
+    "source_checked_at": "2026-12-23T14:51:48.921078+00:00",
     "source_file_updated_at": "2026-12-02T04:26:24Z",
     "terms": {
       "version": 1,
@@ -11930,7 +11924,7 @@
     "id": "e90b9ad0ce58f3db",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:00:35.548286+00:00",
+    "source_checked_at": "2026-12-23T14:51:46.718939+00:00",
     "source_file_updated_at": "2026-12-11T00:03:49Z",
     "terms": {
       "version": 1,
@@ -11991,7 +11985,7 @@
     "id": "5d05aa447014f30e",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:00:33.613232+00:00",
+    "source_checked_at": "2026-12-23T14:51:44.125098+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -12052,7 +12046,7 @@
     "id": "59ddea037798ce8b",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:00:48.272783+00:00",
+    "source_checked_at": "2026-12-23T14:52:05.196351+00:00",
     "source_file_updated_at": "2026-11-24T19:07:11Z",
     "terms": {
       "version": 1,
@@ -12113,7 +12107,7 @@
     "id": "6a29ab2bdac96df5",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:00:45.939221+00:00",
+    "source_checked_at": "2026-12-23T14:52:07.072935+00:00",
     "source_file_updated_at": "2026-11-24T19:07:11Z",
     "terms": {
       "version": 1,
@@ -12174,7 +12168,7 @@
     "id": "505d549fc131e1aa",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:00:51.830468+00:00",
+    "source_checked_at": "2026-12-23T14:52:14.518299+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -12235,7 +12229,7 @@
     "id": "fa8714fd07e22ec0",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:00:51.998770+00:00",
+    "source_checked_at": "2026-12-23T14:52:16.844783+00:00",
     "source_file_updated_at": "2026-11-21T15:35:44Z",
     "terms": {
       "version": 1,
@@ -12296,7 +12290,7 @@
     "id": "e3ad1c9194a5cb45",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:00:50.131363+00:00",
+    "source_checked_at": "2026-12-23T14:52:12.659107+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -12357,7 +12351,7 @@
     "id": "21cfa29a967eff5f",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:00:57.512856+00:00",
+    "source_checked_at": "2026-12-23T14:52:22.245571+00:00",
     "source_file_updated_at": "2026-12-16T18:05:11Z",
     "terms": {
       "version": 1,
@@ -12418,7 +12412,7 @@
     "id": "a821198f68dd65c8",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:00.482800+00:00",
+    "source_checked_at": "2026-12-23T14:52:25.605682+00:00",
     "source_file_updated_at": "2026-11-20T16:19:31Z",
     "terms": {
       "version": 1,
@@ -12479,7 +12473,7 @@
     "id": "3f0274229f0cd198",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:00:59.396146+00:00",
+    "source_checked_at": "2026-12-23T14:52:24.235488+00:00",
     "source_file_updated_at": "2026-12-06T16:25:36Z",
     "terms": {
       "version": 1,
@@ -12538,7 +12532,7 @@
     "id": "345ca161fec1f954",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:02.483574+00:00",
+    "source_checked_at": "2026-12-23T14:52:28.128557+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -12595,12 +12589,13 @@
     "verified_cards": "Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, MasterCard Black, Afinidad Farmacenter, Afinidad Club Libertad.",
     "original_source_text": "Promoción – Pandolfo 1. Participan de la promoción los clientes que realicen pagos en PANDOLFO según las condiciones detalladas a continuación: 2. Beneficios tarjetas seleccionadas: Cuotas sin intereses Hasta 18 Vigencia: Todos los días hasta el 31 de diciembre de 2027. ▪ El beneficio aplica exclusivamente para pagos realizados con tarjetas de crédito seleccionadas citadas a continuación: Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, MasterCard Black, Afinidad Farmacenter, Afinidad Club Libertad. ▪ Para la financiación en las cuotas sin intereses el cliente deberá solicitar al comercio la cantidad de cuotas deseadas en el momento del pago. Exclusiones: o Se excluyen las tarjetas Empresariales, Gourmet Cards y Prepagas. o La transacción debe ser procesada por el POS de Infonet (Bancard). o No acumulable con otras promociones. 3. Cualquier situación no prevista en estas bases y condiciones será resuelta por Banco Basa a su solo arbitrio. 4. Banco Basa podrá modificar a su solo arbitrio las condiciones de la presente promoción, cuando considere conveniente. 5. Consultas adicionales podrán ser canalizadas a través del 618- 7070, nuestro Servicio de Atención al Cliente 24 hs. 6. Los reclamos serán válidos únicamente sobre la versión vigente de las Bases y Condiciones publicada en la página web oficial www.bancobasa.com.py/promociones-personas al momento de la compra. No tendrán validez las versiones almacenadas en buscadores u otros sitios ajenos al sitio oficial de Banco Basa, siendo esta la única fuente válida y actualizada para consulta. 7. Los reclamos por beneficios, entiéndase descuentos, reintegros y/o cuotas sin intereses deberán realizarse dentro del mismo período en que se efectuó la transacción. Una vez emitido el extracto de tarjeta de crédito del mes donde figure la operación, y vencido el plazo de diez (10) días corridos desde su envío sin que el mismo haya sido objetado conforme a lo establecido en el Contrato Único Bancario (Art. 3.10, incisos o y p), no se aceptarán reclamos posteriores relacionados con reintegros de dicho período.",
     "limits_reviewed_for_variant": true,
+    "source_retention_expires_at": "2026-12-25T15:01:15.584668+00:00",
     "source_verification": "official_document",
     "id": "cdaf9d1ea8c9303a",
     "offer_kind": "base",
     "offer_label": "",
     "source_checked_at": "2026-12-22T15:01:15.584668+00:00",
-    "source_file_updated_at": "2026-11-23T19:27:28Z",
+    "source_file_updated_at": "2026-12-22T15:04:56Z",
     "terms": {
       "version": 1,
       "starts_on": null,
@@ -12660,7 +12655,7 @@
     "id": "3741c58fa948409f",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:18.725791+00:00",
+    "source_checked_at": "2026-12-23T14:52:38.184253+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -12721,7 +12716,7 @@
     "id": "805399294b289d1f",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:26.549853+00:00",
+    "source_checked_at": "2026-12-23T14:52:49.906426+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -12782,7 +12777,7 @@
     "id": "43cb563654567493",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:26.439013+00:00",
+    "source_checked_at": "2026-12-23T14:52:50.206444+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -12843,7 +12838,7 @@
     "id": "7f209321ac850564",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:29.515222+00:00",
+    "source_checked_at": "2026-12-23T14:52:54.195794+00:00",
     "source_file_updated_at": "2026-11-20T16:19:31Z",
     "terms": {
       "version": 1,
@@ -12904,7 +12899,7 @@
     "id": "83cf68b5524befa5",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:35.898596+00:00",
+    "source_checked_at": "2026-12-23T14:53:09.956884+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -12967,7 +12962,7 @@
     "id": "8258036a62fd51e5",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:40.242620+00:00",
+    "source_checked_at": "2026-12-23T14:53:19.157689+00:00",
     "source_file_updated_at": "2026-12-16T03:05:04Z",
     "terms": {
       "version": 1,
@@ -13032,7 +13027,7 @@
     "id": "7e5ffeb9c63ed865",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:30.741663+00:00",
+    "source_checked_at": "2026-12-23T14:52:56.191714+00:00",
     "source_file_updated_at": "2026-11-29T19:24:30-03:00",
     "terms": {
       "version": 1,
@@ -13093,7 +13088,7 @@
     "id": "155f6989b650d860",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:35.464372+00:00",
+    "source_checked_at": "2026-12-23T14:53:08.100191+00:00",
     "source_file_updated_at": "2026-11-22T15:28:19Z",
     "terms": {
       "version": 1,
@@ -13154,7 +13149,7 @@
     "id": "e258d829391236a9",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:37.682459+00:00",
+    "source_checked_at": "2026-12-23T14:53:15.593243+00:00",
     "source_file_updated_at": "2026-12-19T13:14:39Z",
     "terms": {
       "version": 1,
@@ -13215,7 +13210,7 @@
     "id": "37299d119036b250",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:39.612044+00:00",
+    "source_checked_at": "2026-12-23T14:53:17.394802+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -13276,7 +13271,7 @@
     "id": "6ef87ea9e655ad3e",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:48.162726+00:00",
+    "source_checked_at": "2026-12-23T14:53:29.871826+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -13337,7 +13332,7 @@
     "id": "188759baa8f428a1",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:49.585895+00:00",
+    "source_checked_at": "2026-12-23T14:53:31.743157+00:00",
     "source_file_updated_at": "2026-12-02T04:26:24Z",
     "terms": {
       "version": 1,
@@ -13398,7 +13393,7 @@
     "id": "75343679e11e430b",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:50.121088+00:00",
+    "source_checked_at": "2026-12-23T14:53:33.886968+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -13459,7 +13454,7 @@
     "id": "be9896b17bafc36d",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:50.473914+00:00",
+    "source_checked_at": "2026-12-23T14:53:33.803734+00:00",
     "source_file_updated_at": "2026-12-16T18:05:11Z",
     "terms": {
       "version": 1,
@@ -13520,7 +13515,7 @@
     "id": "d9dcd454b16bdb5e",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:57.064487+00:00",
+    "source_checked_at": "2026-12-23T14:53:41.103234+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -13581,7 +13576,7 @@
     "id": "bdf72c6f4e7e7221",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:57.364467+00:00",
+    "source_checked_at": "2026-12-23T14:53:40.955714+00:00",
     "source_file_updated_at": "2026-11-30T20:59:30Z",
     "terms": {
       "version": 1,
@@ -13642,7 +13637,7 @@
     "id": "e10d7fd58bf5545a",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:10.579811+00:00",
+    "source_checked_at": "2026-12-23T14:52:32.312946+00:00",
     "source_file_updated_at": "2026-11-19T03:38:56-03:00",
     "terms": {
       "version": 1,
@@ -13703,7 +13698,7 @@
     "id": "ad6c6e535e4724be",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:01:12.862009+00:00",
+    "source_checked_at": "2026-12-23T14:52:33.526591+00:00",
     "source_file_updated_at": "2026-12-17T14:20:47Z",
     "terms": {
       "version": 1,
@@ -68474,15 +68469,15 @@
     "level_rules": "",
     "level_benefits": [],
     "special_flags": [],
-    "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797853880.pdf",
-    "source_page_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797853880.pdf",
-    "raw_detail": "ARK GYM - ARK GYM MARISCAL Todos los días BASES Y CONDICIONES Promoción “ARK GYM” Vigencia Desde el 11 de diciembre de 2026 hasta el 28 febrero de 2027. Condiciones PROMOCIÓN FRECUENCIA LÍMITE DE COMPRA TOPE DE DESCUENTO Descuento del 30% Todos los días N/A N/A Beneficios LA EMPRESA otorgará a los socios de UNIVERSITARIA, titulares y adicionales, que realicen sus pagos con las tarjetas de crédito PANAL, CABAL y MASTERCARD emitidas por UNIVERSITARIA, un descuento del 30% (treinta por ciento) sobre el precio de lista vigente de los planes de membresía Mensual, Bimestral, Trimestral, Semestral y Anual de ARK MARISCAL. El descuento se aplicará de la siguiente manera: 20% en la caja, al momento del pago, y 10% de reintegro en el extracto de cuenta. Exclusiones No participan de esta promoción las tarjetas prepagas ni las Gift Card. Quedan excluidos los pagos en efectivo. Tope de descuento No aplica. Observaciones Ninguna. Ante consultas sobre las bases y condiciones, comunícate al 021 6170000",
+    "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797963764.pdf",
+    "source_page_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797963764.pdf",
+    "raw_detail": "ARK GYM - ARK GYM MARISCAL Todos los días BASES Y CONDICIONES Promoción “ARK GYM MARISCAL y ARK GYM SACRAMENTO” Vigencia Desde el 11 de diciembre de 2026 hasta el 28 febrero de 2027. Condiciones PROMOCIÓN FRECUENCIA LÍMITE DE COMPRA TOPE DE DESCUENTO Descuento del 30% Todos los días N/A N/A Beneficios LA EMPRESA otorgará a los socios de UNIVERSITARIA, titulares y adicionales, que realicen sus pagos con las tarjetas de crédito PANAL, CABAL y MASTERCARD emitidas por UNIVERSITARIA, un descuento del 30% (treinta por ciento) sobre el precio de lista vigente de los planes de membresía Mensual, Bimestral, Trimestral, Semestral y Anual de ARK GYM. El descuento se aplicará de la siguiente manera: 20% en la caja, al momento del pago, y 10% de reintegro en el extracto de cuenta. Exclusiones No participan de esta promoción las tarjetas prepagas ni las Gift Card. Quedan excluidos los pagos en efectivo. Tope de descuento No aplica. Observaciones La promoción está vigente tanto para el local de Mariscal como para el local de Sacramento. Ante consultas sobre las bases y condiciones, comunícate al 021 6170000",
     "source_warning": "",
     "verified_cards": "",
     "original_source_text": "",
-    "id": "57ec6497a05d9fc2",
+    "id": "09993855b27052f7",
     "source_checked_at": "2026-10-30T15:54:02.018269+00:00",
-    "source_file_updated_at": "2026-12-20T13:19:29Z",
+    "source_file_updated_at": "2026-12-22T15:04:56Z",
     "terms": {
       "version": 1,
       "starts_on": "2026-12-11",
@@ -113028,7 +113023,7 @@
     "id": "9107591ecb0a9485",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:30.480281+00:00",
+    "source_checked_at": "2026-12-23T14:56:00.781912+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -113104,7 +113099,7 @@
     "id": "a7012f0e3afeaa0d",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:43.624239+00:00",
+    "source_checked_at": "2026-12-23T14:56:11.589884+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -113178,7 +113173,7 @@
     "id": "b329e7281a313dd0",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:43.624239+00:00",
+    "source_checked_at": "2026-12-23T14:56:11.589884+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -113236,7 +113231,7 @@
     "id": "868b955d42c99b48",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:01.799639+00:00",
+    "source_checked_at": "2026-12-23T14:55:36.759126+00:00",
     "source_file_updated_at": "2026-12-17T14:20:47Z",
     "terms": {
       "version": 1,
@@ -113306,7 +113301,7 @@
     "id": "2367f4743365f5dc",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:01.799639+00:00",
+    "source_checked_at": "2026-12-23T14:55:36.759126+00:00",
     "source_file_updated_at": "2026-12-17T14:20:47Z",
     "terms": {
       "version": 1,
@@ -113374,7 +113369,7 @@
     "id": "dc88b2baf0835426",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:01.799639+00:00",
+    "source_checked_at": "2026-12-23T14:55:36.759126+00:00",
     "source_file_updated_at": "2026-12-17T14:20:47Z",
     "terms": {
       "version": 1,
@@ -113432,7 +113427,7 @@
     "id": "f9ad958309b34d00",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:02.405781+00:00",
+    "source_checked_at": "2026-12-23T14:56:26.882657+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -113502,7 +113497,7 @@
     "id": "e2a831781d096259",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:02.706482+00:00",
+    "source_checked_at": "2026-12-23T14:56:27.743955+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -113570,7 +113565,7 @@
     "id": "3569b2e1377011d0",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:02.706482+00:00",
+    "source_checked_at": "2026-12-23T14:56:27.743955+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -113628,7 +113623,7 @@
     "id": "dd8196dea84b6fc9",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:59.340695+00:00",
+    "source_checked_at": "2026-12-23T14:56:24.506237+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -113704,7 +113699,7 @@
     "id": "d6bc02544d03be71",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:08.077977+00:00",
+    "source_checked_at": "2026-12-23T14:56:31.824086+00:00",
     "source_file_updated_at": "2026-11-22T15:28:19Z",
     "terms": {
       "version": 1,
@@ -113774,7 +113769,7 @@
     "id": "e83708ac7dd862eb",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:05.409488+00:00",
+    "source_checked_at": "2026-12-23T14:56:29.718046+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -113850,7 +113845,7 @@
     "id": "5255c272bdc772e5",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:03.684576+00:00",
+    "source_checked_at": "2026-12-23T14:56:27.822717+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -113926,7 +113921,7 @@
     "id": "cc65cb34b759a81c",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:07.129366+00:00",
+    "source_checked_at": "2026-12-23T14:56:30.858459+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -114002,7 +113997,7 @@
     "id": "8651912ec067aa54",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:07.129366+00:00",
+    "source_checked_at": "2026-12-23T14:56:30.858459+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -114072,7 +114067,7 @@
     "id": "2ae9702227f76de4",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:06.992622+00:00",
+    "source_checked_at": "2026-12-23T14:56:30.530171+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -114148,7 +114143,7 @@
     "id": "7a51ef07f52f61c1",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:54.905427+00:00",
+    "source_checked_at": "2026-12-23T14:56:21.666790+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -114224,7 +114219,7 @@
     "id": "01fed9f10e861ab1",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:54.905427+00:00",
+    "source_checked_at": "2026-12-23T14:56:21.666790+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -114298,7 +114293,7 @@
     "id": "3884e6f2c8cef48f",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:54.905427+00:00",
+    "source_checked_at": "2026-12-23T14:56:21.666790+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -114356,7 +114351,7 @@
     "id": "8b1ca5b39b8fc053",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:51.039932+00:00",
+    "source_checked_at": "2026-12-23T14:56:18.616434+00:00",
     "source_file_updated_at": "2026-12-11T00:03:49Z",
     "terms": {
       "version": 1,
@@ -114432,7 +114427,7 @@
     "id": "bf8a6f76bd7d8e13",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:55.027793+00:00",
+    "source_checked_at": "2026-12-23T14:56:21.941425+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -114508,7 +114503,7 @@
     "id": "19d067538ea86917",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:55.027793+00:00",
+    "source_checked_at": "2026-12-23T14:56:21.941425+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -114582,7 +114577,7 @@
     "id": "b0f36024a44015ae",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:55.027793+00:00",
+    "source_checked_at": "2026-12-23T14:56:21.941425+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -114646,7 +114641,7 @@
     "id": "40a4c29eebf73675",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:54.819750+00:00",
+    "source_checked_at": "2026-12-23T14:56:21.876800+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -114720,7 +114715,7 @@
     "id": "4bd61a43e866ced8",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:54.819750+00:00",
+    "source_checked_at": "2026-12-23T14:56:21.876800+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -114778,7 +114773,7 @@
     "id": "18ee707db8f25df2",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:56.242998+00:00",
+    "source_checked_at": "2026-12-23T14:56:22.507830+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -114854,7 +114849,7 @@
     "id": "8b9bcdaa7e1a7a8c",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:53.782992+00:00",
+    "source_checked_at": "2026-12-23T14:56:21.100523+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -114928,7 +114923,7 @@
     "id": "98870a251c0e86b0",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:53.782992+00:00",
+    "source_checked_at": "2026-12-23T14:56:21.100523+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -114986,7 +114981,7 @@
     "id": "e995fd0ad5c79a9a",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:56.721692+00:00",
+    "source_checked_at": "2026-12-23T14:56:22.807386+00:00",
     "source_file_updated_at": "2026-11-29T19:24:30-03:00",
     "terms": {
       "version": 1,
@@ -115056,7 +115051,7 @@
     "id": "41cd263058c3ee2d",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:56.721692+00:00",
+    "source_checked_at": "2026-12-23T14:56:22.807386+00:00",
     "source_file_updated_at": "2026-11-29T19:24:30-03:00",
     "terms": {
       "version": 1,
@@ -115124,7 +115119,7 @@
     "id": "ad2928c9d6da86b9",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:56.721692+00:00",
+    "source_checked_at": "2026-12-23T14:56:22.807386+00:00",
     "source_file_updated_at": "2026-11-29T19:24:30-03:00",
     "terms": {
       "version": 1,
@@ -115180,7 +115175,7 @@
     "id": "c500bce39e185b3a",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:56.721692+00:00",
+    "source_checked_at": "2026-12-23T14:56:22.807386+00:00",
     "source_file_updated_at": "2026-11-29T19:24:30-03:00",
     "terms": {
       "version": 1,
@@ -115202,158 +115197,6 @@
         "limits_unconfirmed"
       ],
       "status": "needs_review"
-    }
-  },
-  {
-    "bank": "Interfisa",
-    "category": "Gastronomia",
-    "merchant_name": "BURGER KING",
-    "merchant_locations_or_group": "LOCAL UBICACION BURGER KING AV. SANTÍSIMA TRINIDAD, ASUNCIÓN 001521 BURGER KING SHOPPING DEL SOL Versión 1 BURGER KING SHOPPING MARISCAL LOPEZ BURGER KING PASEO LA GALERÍA BURGER KING PINEDO SHOPPING BURGER KING SHOPPING MULTIPLAZA BURGER KING MALL EXCELSIOR BURGER KING FUENTE SHOPPING BURGER KING ESPAÑA 1472, ASUNCIÓN 1813 BURGER KING ESPAÑA, ASUNCIÓN 001208 BURGER KING AV. MARISCAL LÓPEZ CASI, ASUNCIÓN 001416 BURGER KING AV. GRAL. AQUINO, LUQUE 110934 AV. FERNANDO DE LA MORA CASI YBAPURU – BURGER KING ASUNCIÓN AV. MARISCAL LÓPEZ, FERNANDO DE LA MORA BURGER KING 110310 BURGER KING AV. COLON CASI JUAN LEON MALLORQUIN BURGER KING PALMA, ASUNCIÓN 001013 BURGER KING AV. JOSÉ FELIX BOGADO 2088, ASUNCIÓN 001302 BURGER KING SHOPPING MULTIPLAZA RUTA TRANSCHACO 15, MARIANO ROQUE BURGER KING ALONSO 111020 BURGER KING AV. CACIQUE LAMBARE Y TESTANOVA – LAMBARÉ CLUB INTERNACIONAL DE TENIS, TTE. 2DO BENIGNO CACERES ENTRE, JUAN PABLO BURGER KING GOROSTIAGA Y, LUQUE BURGER KING 11 DE SETIEMBRE, -, FERNANDO DE LA MORA Versión 1 BURGER KING PARQUE 14 Y MEDIO BURGER KING RUTA PY02, SAN LORENZO 111428 ESTACIÓN STOCK, AV. ENRIQUE VON POLESKI, BURGER KING VILLA ELISA 111507 BURGER KING BERNARDINO CABALLERO, ÑEMBY 111207 MARISCAL JOSÉ FÉLIX ESTIGARRIBIA 2, CAPIATÁ BURGER KING 110215 BURGER KING AV. IRRAZÁBAL, ENCARNACIÓN 070119 BURGER KING AMADO BENITEZ GAMARRA, CD. DEL ESTE BURGER KING AV. CARLOS ANTONIO LÓPEZ, CD. DEL ESTE BURGER KING SHOPPING CHINA – CD. DEL ESTE BURGER KING LAGO SHOPPING BURGER KING SHOPPING PARIS – CD. DEL ESTE EUGENIO A. GARAY ESQUINA GRAL. BERNARDINO BURGER KING CABALLERO BURGER KING JOSE FELIX ESTIGARRIBIA, CNEL. OVIEDO BURGER KING SHOPPING CHINA – PEDRO JUAN CABALLERO",
-    "benefit_summary": "25% de reintegro",
-    "benefit_type": "reintegro",
-    "percentages": [
-      "25%"
-    ],
-    "promotion_days": [
-      "lunes",
-      "martes",
-      "miércoles",
-      "jueves",
-      "viernes",
-      "sábado",
-      "domingo"
-    ],
-    "month_days": [],
-    "last_days_of_month": 0,
-    "ordinal_weekdays": [],
-    "day_text": "todos los dias",
-    "validity": "Desde 2026-06-01 hasta 2027-05-31",
-    "source_period_end": "",
-    "caps_and_minimums": "Tope de compra mensual: Gs. 1.000.000 por cuenta de tarjeta, incluyendo adicionales. Máximo de reintegro: Gs. 250.000.",
-    "level_rules": "",
-    "level_benefits": [],
-    "special_flags": [],
-    "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-burger-king-3.pdf",
-    "source_page_url": "https://www.interfisa.com.py/beneficios",
-    "raw_detail": "25% de reintegro con Classic, Gold. Tope de compra mensual: Gs. 1.000.000 por cuenta de tarjeta, incluyendo adicionales. Máximo de reintegro: Gs. 250.000. La Promoción es válida todos los dias desde el 01/06/2026 hasta el 31/05/2027 Aplicable exclusivamente a transacciones efectuadas con tarjetas de crédito emitidas por Interfisa Banco, realizadas a través de POS de la Red Infonet de Bancard, dentro del período de vigencia establecido. Las operaciones se encuentran sujetas al límite de crédito disponible y vigente de la tarjeta al momento de su autorización. No acumulables con otras promociones. Tope de compra mensual de Gs. 1.000.000 por cuenta de tarjeta, incluyendo las tarjetas adicionales, en caso de existir. El reintegro será acreditado en el extracto correspondiente el primer día hábil posterior a la fecha de procesamiento de la transacción. Quedan excluidas de esta promoción las tarjetas Pre Paga, Gourmet Card, Bancard check y Empresariales.",
-    "source_warning": "",
-    "verified_cards": "Classic, Gold",
-    "original_source_text": "BASES Y CONDICIONES DE LA PROMOCIÓN “BURGER KING” 25% O 30% DE REINTEGRO Interfisa Banco (el “Banco”) pone a disposición de sus clientes, la presente promoción en BURGER KING – ALIMENTOS, DISTRIBUCION Y SERIVICIOS S.A (la “Promoción”), cuyas condiciones se detallan a continuación: 1. Vigencia La Promoción es válida todos los dias desde el 01/06/2026 hasta el 31/05/2027 2. Condiciones Aplicable exclusivamente a transacciones efectuadas con tarjetas de crédito emitidas por Interfisa Banco, realizadas a través de POS de la Red Infonet de Bancard, dentro del período de vigencia establecido. Las operaciones se encuentran sujetas al límite de crédito disponible y vigente de la tarjeta al momento de su autorización. No acumulables con otras promociones. 3. Beneficios • 25% de reintegro con las afinidades Classic, Gold. Máximo de reintegro Gs 250.000 • 30% de reintegro con las afinidades Visa platinum, Infinite y MasterCard Black. Máximo de reintegro Gs 300.000 Tope de compra mensual de Gs. 1.000.000 por cuenta de tarjeta, incluyendo las tarjetas adicionales, en caso de existir. El reintegro será acreditado en el extracto correspondiente el primer día hábil posterior a la fecha de procesamiento de la transacción. 4. Locales adheridos LOCAL UBICACION BURGER KING AV. SANTÍSIMA TRINIDAD, ASUNCIÓN 001521 BURGER KING SHOPPING DEL SOL Versión 1 BURGER KING SHOPPING MARISCAL LOPEZ BURGER KING PASEO LA GALERÍA BURGER KING PINEDO SHOPPING BURGER KING SHOPPING MULTIPLAZA BURGER KING MALL EXCELSIOR BURGER KING FUENTE SHOPPING BURGER KING ESPAÑA 1472, ASUNCIÓN 1813 BURGER KING ESPAÑA, ASUNCIÓN 001208 BURGER KING AV. MARISCAL LÓPEZ CASI, ASUNCIÓN 001416 BURGER KING AV. GRAL. AQUINO, LUQUE 110934 AV. FERNANDO DE LA MORA CASI YBAPURU – BURGER KING ASUNCIÓN AV. MARISCAL LÓPEZ, FERNANDO DE LA MORA BURGER KING 110310 BURGER KING AV. COLON CASI JUAN LEON MALLORQUIN BURGER KING PALMA, ASUNCIÓN 001013 BURGER KING AV. JOSÉ FELIX BOGADO 2088, ASUNCIÓN 001302 BURGER KING SHOPPING MULTIPLAZA RUTA TRANSCHACO 15, MARIANO ROQUE BURGER KING ALONSO 111020 BURGER KING AV. CACIQUE LAMBARE Y TESTANOVA – LAMBARÉ CLUB INTERNACIONAL DE TENIS, TTE. 2DO BENIGNO CACERES ENTRE, JUAN PABLO BURGER KING GOROSTIAGA Y, LUQUE BURGER KING 11 DE SETIEMBRE, -, FERNANDO DE LA MORA Versión 1 BURGER KING PARQUE 14 Y MEDIO BURGER KING RUTA PY02, SAN LORENZO 111428 ESTACIÓN STOCK, AV. ENRIQUE VON POLESKI, BURGER KING VILLA ELISA 111507 BURGER KING BERNARDINO CABALLERO, ÑEMBY 111207 MARISCAL JOSÉ FÉLIX ESTIGARRIBIA 2, CAPIATÁ BURGER KING 110215 BURGER KING AV. IRRAZÁBAL, ENCARNACIÓN 070119 BURGER KING AMADO BENITEZ GAMARRA, CD. DEL ESTE BURGER KING AV. CARLOS ANTONIO LÓPEZ, CD. DEL ESTE BURGER KING SHOPPING CHINA – CD. DEL ESTE BURGER KING LAGO SHOPPING BURGER KING SHOPPING PARIS – CD. DEL ESTE EUGENIO A. GARAY ESQUINA GRAL. BERNARDINO BURGER KING CABALLERO BURGER KING JOSE FELIX ESTIGARRIBIA, CNEL. OVIEDO BURGER KING SHOPPING CHINA – PEDRO JUAN CABALLERO 5. Tarjetas excluidas Quedan excluidas de esta promoción las tarjetas Pre Paga, Gourmet Card, Bancard check y Empresariales. 6. Aceptación: La realización de cualquiera de las transacciones previstas en estas Bases y Condiciones implicará la aceptación plena, expresa e irrevocable de las mismas por parte del cliente. Serán aplicables exclusivamente las condiciones que se encuentren vigentes y debidamente publicadas en los canales oficiales del Banco, incluyendo, sin limitación, su sitio web institucional Versión 1 (www.interfisa.com.py) y redes sociales oficiales, al momento en que la transacción sea efectivamente procesada por la red correspondiente. El Banco podrá, en cualquier momento y a su sola discreción, modificar, suspender, sustituir o dejar sin efecto total o parcialmente la promoción y/o sus Bases y Condiciones, incluyendo, sin limitación, su vigencia, alcance de locales adheridos, tipo de transacciones comprendidas, porcentajes de reintegro o descuento, modalidad de financiación, topes y límites aplicables. En consecuencia, el cliente reconoce y acepta que no podrá invocar derechos adquiridos, condiciones anteriores ni beneficios previamente difundidos que hayan sido modificados o eliminados con anterioridad a la fecha y hora de procesamiento de la transacción La mera visualización o difusión previa de información promocional no generará derecho alguno si la operación no hubiera sido procesada bajo las condiciones vigentes. Será exclusiva responsabilidad del cliente verificar la versión actualizada antes de efectuar la operación. Cualquier situación no prevista será resuelta por el Banco a su solo criterio, siendo sus decisiones definitivas e irrecurribles. Call Center 24 horas: (021)415-9000 Línea gratuita: 0800 114 455. Versión 1",
-    "limits_reviewed_for_variant": true,
-    "source_verification": "official_document",
-    "id": "cb504f0645c23bb9",
-    "offer_kind": "base",
-    "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:41.716789+00:00",
-    "source_file_updated_at": "2026-11-04T15:41:16Z",
-    "terms": {
-      "version": 1,
-      "starts_on": "2026-06-01",
-      "ends_on": "2027-05-31",
-      "conflicting_dates": false,
-      "limits": [
-        {
-          "kind": "purchase",
-          "amount": 1000000,
-          "currency": "PYG",
-          "period": "mensual",
-          "evidence": "Tope de compra mensual: Gs. 1.000.000 por cuenta de tarjeta, incluyendo adicionales"
-        },
-        {
-          "kind": "refund",
-          "amount": 250000,
-          "currency": "PYG",
-          "period": null,
-          "evidence": "Máximo de reintegro: Gs. 250.000."
-        }
-      ],
-      "cards": [
-        "Classic, Gold"
-      ],
-      "exclusions": [
-        "Quedan excluidas de esta promoción las tarjetas Pre Paga, Gourmet Card, Bancard check y Empresariales"
-      ],
-      "additional": [
-        "La Promoción es válida todos los dias desde el 01/06/2026 hasta el 31/05/2027 Aplicable exclusivamente a transacciones efectuadas con tarjetas de crédito emitidas por Interfisa Banco, realizadas a través de POS de la Red Infonet de Bancard, dentro del período de vigencia establecido"
-      ],
-      "issues": [],
-      "status": "parsed"
-    }
-  },
-  {
-    "bank": "Interfisa",
-    "category": "Gastronomia",
-    "merchant_name": "BURGER KING",
-    "merchant_locations_or_group": "LOCAL UBICACION BURGER KING AV. SANTÍSIMA TRINIDAD, ASUNCIÓN 001521 BURGER KING SHOPPING DEL SOL Versión 1 BURGER KING SHOPPING MARISCAL LOPEZ BURGER KING PASEO LA GALERÍA BURGER KING PINEDO SHOPPING BURGER KING SHOPPING MULTIPLAZA BURGER KING MALL EXCELSIOR BURGER KING FUENTE SHOPPING BURGER KING ESPAÑA 1472, ASUNCIÓN 1813 BURGER KING ESPAÑA, ASUNCIÓN 001208 BURGER KING AV. MARISCAL LÓPEZ CASI, ASUNCIÓN 001416 BURGER KING AV. GRAL. AQUINO, LUQUE 110934 AV. FERNANDO DE LA MORA CASI YBAPURU – BURGER KING ASUNCIÓN AV. MARISCAL LÓPEZ, FERNANDO DE LA MORA BURGER KING 110310 BURGER KING AV. COLON CASI JUAN LEON MALLORQUIN BURGER KING PALMA, ASUNCIÓN 001013 BURGER KING AV. JOSÉ FELIX BOGADO 2088, ASUNCIÓN 001302 BURGER KING SHOPPING MULTIPLAZA RUTA TRANSCHACO 15, MARIANO ROQUE BURGER KING ALONSO 111020 BURGER KING AV. CACIQUE LAMBARE Y TESTANOVA – LAMBARÉ CLUB INTERNACIONAL DE TENIS, TTE. 2DO BENIGNO CACERES ENTRE, JUAN PABLO BURGER KING GOROSTIAGA Y, LUQUE BURGER KING 11 DE SETIEMBRE, -, FERNANDO DE LA MORA Versión 1 BURGER KING PARQUE 14 Y MEDIO BURGER KING RUTA PY02, SAN LORENZO 111428 ESTACIÓN STOCK, AV. ENRIQUE VON POLESKI, BURGER KING VILLA ELISA 111507 BURGER KING BERNARDINO CABALLERO, ÑEMBY 111207 MARISCAL JOSÉ FÉLIX ESTIGARRIBIA 2, CAPIATÁ BURGER KING 110215 BURGER KING AV. IRRAZÁBAL, ENCARNACIÓN 070119 BURGER KING AMADO BENITEZ GAMARRA, CD. DEL ESTE BURGER KING AV. CARLOS ANTONIO LÓPEZ, CD. DEL ESTE BURGER KING SHOPPING CHINA – CD. DEL ESTE BURGER KING LAGO SHOPPING BURGER KING SHOPPING PARIS – CD. DEL ESTE EUGENIO A. GARAY ESQUINA GRAL. BERNARDINO BURGER KING CABALLERO BURGER KING JOSE FELIX ESTIGARRIBIA, CNEL. OVIEDO BURGER KING SHOPPING CHINA – PEDRO JUAN CABALLERO",
-    "benefit_summary": "30% de reintegro",
-    "benefit_type": "reintegro",
-    "percentages": [
-      "30%"
-    ],
-    "promotion_days": [
-      "lunes",
-      "martes",
-      "miércoles",
-      "jueves",
-      "viernes",
-      "sábado",
-      "domingo"
-    ],
-    "month_days": [],
-    "last_days_of_month": 0,
-    "ordinal_weekdays": [],
-    "day_text": "todos los dias",
-    "validity": "Desde 2026-06-01 hasta 2027-05-31",
-    "source_period_end": "",
-    "caps_and_minimums": "Tope de compra mensual: Gs. 1.000.000 por cuenta de tarjeta, incluyendo adicionales. Máximo de reintegro: Gs. 300.000.",
-    "level_rules": "",
-    "level_benefits": [],
-    "special_flags": [],
-    "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-burger-king-3.pdf",
-    "source_page_url": "https://www.interfisa.com.py/beneficios",
-    "raw_detail": "30% de reintegro con Visa platinum, Infinite y MasterCard Black. Tope de compra mensual: Gs. 1.000.000 por cuenta de tarjeta, incluyendo adicionales. Máximo de reintegro: Gs. 300.000. La Promoción es válida todos los dias desde el 01/06/2026 hasta el 31/05/2027 Aplicable exclusivamente a transacciones efectuadas con tarjetas de crédito emitidas por Interfisa Banco, realizadas a través de POS de la Red Infonet de Bancard, dentro del período de vigencia establecido. Las operaciones se encuentran sujetas al límite de crédito disponible y vigente de la tarjeta al momento de su autorización. No acumulables con otras promociones. Tope de compra mensual de Gs. 1.000.000 por cuenta de tarjeta, incluyendo las tarjetas adicionales, en caso de existir. El reintegro será acreditado en el extracto correspondiente el primer día hábil posterior a la fecha de procesamiento de la transacción. Quedan excluidas de esta promoción las tarjetas Pre Paga, Gourmet Card, Bancard check y Empresariales.",
-    "source_warning": "",
-    "verified_cards": "Visa platinum, Infinite y MasterCard Black",
-    "original_source_text": "BASES Y CONDICIONES DE LA PROMOCIÓN “BURGER KING” 25% O 30% DE REINTEGRO Interfisa Banco (el “Banco”) pone a disposición de sus clientes, la presente promoción en BURGER KING – ALIMENTOS, DISTRIBUCION Y SERIVICIOS S.A (la “Promoción”), cuyas condiciones se detallan a continuación: 1. Vigencia La Promoción es válida todos los dias desde el 01/06/2026 hasta el 31/05/2027 2. Condiciones Aplicable exclusivamente a transacciones efectuadas con tarjetas de crédito emitidas por Interfisa Banco, realizadas a través de POS de la Red Infonet de Bancard, dentro del período de vigencia establecido. Las operaciones se encuentran sujetas al límite de crédito disponible y vigente de la tarjeta al momento de su autorización. No acumulables con otras promociones. 3. Beneficios • 25% de reintegro con las afinidades Classic, Gold. Máximo de reintegro Gs 250.000 • 30% de reintegro con las afinidades Visa platinum, Infinite y MasterCard Black. Máximo de reintegro Gs 300.000 Tope de compra mensual de Gs. 1.000.000 por cuenta de tarjeta, incluyendo las tarjetas adicionales, en caso de existir. El reintegro será acreditado en el extracto correspondiente el primer día hábil posterior a la fecha de procesamiento de la transacción. 4. Locales adheridos LOCAL UBICACION BURGER KING AV. SANTÍSIMA TRINIDAD, ASUNCIÓN 001521 BURGER KING SHOPPING DEL SOL Versión 1 BURGER KING SHOPPING MARISCAL LOPEZ BURGER KING PASEO LA GALERÍA BURGER KING PINEDO SHOPPING BURGER KING SHOPPING MULTIPLAZA BURGER KING MALL EXCELSIOR BURGER KING FUENTE SHOPPING BURGER KING ESPAÑA 1472, ASUNCIÓN 1813 BURGER KING ESPAÑA, ASUNCIÓN 001208 BURGER KING AV. MARISCAL LÓPEZ CASI, ASUNCIÓN 001416 BURGER KING AV. GRAL. AQUINO, LUQUE 110934 AV. FERNANDO DE LA MORA CASI YBAPURU – BURGER KING ASUNCIÓN AV. MARISCAL LÓPEZ, FERNANDO DE LA MORA BURGER KING 110310 BURGER KING AV. COLON CASI JUAN LEON MALLORQUIN BURGER KING PALMA, ASUNCIÓN 001013 BURGER KING AV. JOSÉ FELIX BOGADO 2088, ASUNCIÓN 001302 BURGER KING SHOPPING MULTIPLAZA RUTA TRANSCHACO 15, MARIANO ROQUE BURGER KING ALONSO 111020 BURGER KING AV. CACIQUE LAMBARE Y TESTANOVA – LAMBARÉ CLUB INTERNACIONAL DE TENIS, TTE. 2DO BENIGNO CACERES ENTRE, JUAN PABLO BURGER KING GOROSTIAGA Y, LUQUE BURGER KING 11 DE SETIEMBRE, -, FERNANDO DE LA MORA Versión 1 BURGER KING PARQUE 14 Y MEDIO BURGER KING RUTA PY02, SAN LORENZO 111428 ESTACIÓN STOCK, AV. ENRIQUE VON POLESKI, BURGER KING VILLA ELISA 111507 BURGER KING BERNARDINO CABALLERO, ÑEMBY 111207 MARISCAL JOSÉ FÉLIX ESTIGARRIBIA 2, CAPIATÁ BURGER KING 110215 BURGER KING AV. IRRAZÁBAL, ENCARNACIÓN 070119 BURGER KING AMADO BENITEZ GAMARRA, CD. DEL ESTE BURGER KING AV. CARLOS ANTONIO LÓPEZ, CD. DEL ESTE BURGER KING SHOPPING CHINA – CD. DEL ESTE BURGER KING LAGO SHOPPING BURGER KING SHOPPING PARIS – CD. DEL ESTE EUGENIO A. GARAY ESQUINA GRAL. BERNARDINO BURGER KING CABALLERO BURGER KING JOSE FELIX ESTIGARRIBIA, CNEL. OVIEDO BURGER KING SHOPPING CHINA – PEDRO JUAN CABALLERO 5. Tarjetas excluidas Quedan excluidas de esta promoción las tarjetas Pre Paga, Gourmet Card, Bancard check y Empresariales. 6. Aceptación: La realización de cualquiera de las transacciones previstas en estas Bases y Condiciones implicará la aceptación plena, expresa e irrevocable de las mismas por parte del cliente. Serán aplicables exclusivamente las condiciones que se encuentren vigentes y debidamente publicadas en los canales oficiales del Banco, incluyendo, sin limitación, su sitio web institucional Versión 1 (www.interfisa.com.py) y redes sociales oficiales, al momento en que la transacción sea efectivamente procesada por la red correspondiente. El Banco podrá, en cualquier momento y a su sola discreción, modificar, suspender, sustituir o dejar sin efecto total o parcialmente la promoción y/o sus Bases y Condiciones, incluyendo, sin limitación, su vigencia, alcance de locales adheridos, tipo de transacciones comprendidas, porcentajes de reintegro o descuento, modalidad de financiación, topes y límites aplicables. En consecuencia, el cliente reconoce y acepta que no podrá invocar derechos adquiridos, condiciones anteriores ni beneficios previamente difundidos que hayan sido modificados o eliminados con anterioridad a la fecha y hora de procesamiento de la transacción La mera visualización o difusión previa de información promocional no generará derecho alguno si la operación no hubiera sido procesada bajo las condiciones vigentes. Será exclusiva responsabilidad del cliente verificar la versión actualizada antes de efectuar la operación. Cualquier situación no prevista será resuelta por el Banco a su solo criterio, siendo sus decisiones definitivas e irrecurribles. Call Center 24 horas: (021)415-9000 Línea gratuita: 0800 114 455. Versión 1",
-    "limits_reviewed_for_variant": true,
-    "source_verification": "official_document",
-    "id": "212dc96ffa193e97",
-    "offer_kind": "base",
-    "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:41.716789+00:00",
-    "source_file_updated_at": "2026-11-04T15:41:16Z",
-    "terms": {
-      "version": 1,
-      "starts_on": "2026-06-01",
-      "ends_on": "2027-05-31",
-      "conflicting_dates": false,
-      "limits": [
-        {
-          "kind": "purchase",
-          "amount": 1000000,
-          "currency": "PYG",
-          "period": "mensual",
-          "evidence": "Tope de compra mensual: Gs. 1.000.000 por cuenta de tarjeta, incluyendo adicionales"
-        },
-        {
-          "kind": "refund",
-          "amount": 300000,
-          "currency": "PYG",
-          "period": null,
-          "evidence": "Máximo de reintegro: Gs. 300.000."
-        }
-      ],
-      "cards": [
-        "Visa platinum, Infinite y MasterCard Black"
-      ],
-      "exclusions": [
-        "Quedan excluidas de esta promoción las tarjetas Pre Paga, Gourmet Card, Bancard check y Empresariales"
-      ],
-      "additional": [
-        "La Promoción es válida todos los dias desde el 01/06/2026 hasta el 31/05/2027 Aplicable exclusivamente a transacciones efectuadas con tarjetas de crédito emitidas por Interfisa Banco, realizadas a través de POS de la Red Infonet de Bancard, dentro del período de vigencia establecido"
-      ],
-      "issues": [],
-      "status": "parsed"
     }
   },
   {
@@ -115396,7 +115239,7 @@
     "id": "d2b00a19a3046ca8",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:51.176932+00:00",
+    "source_checked_at": "2026-12-23T14:55:25.654180+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -115472,7 +115315,7 @@
     "id": "6b15bb44df1c81cc",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:51.176932+00:00",
+    "source_checked_at": "2026-12-23T14:55:25.654180+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -115503,158 +115346,6 @@
       ],
       "additional": [
         "La Promoción es válida todos los dias desde el 24/09/2026 hasta el 30/09/2027 Aplicable exclusivamente a transacciones efectuadas con tarjetas de crédito emitidas por Interfisa Banco, realizadas a través de POS de la Red Infonet de Bancard, dentro del período de vigencia establecido"
-      ],
-      "issues": [],
-      "status": "parsed"
-    }
-  },
-  {
-    "bank": "Interfisa",
-    "category": "Gastronomia",
-    "merchant_name": "CLUB DE LOS CONDENADOS",
-    "merchant_locations_or_group": "LOCAL UBICACION CLUB DE LOS CONDENADOS RECLUS 1024 - ASUNCION",
-    "benefit_summary": "20% de reintegro",
-    "benefit_type": "reintegro",
-    "percentages": [
-      "20%"
-    ],
-    "promotion_days": [
-      "lunes",
-      "martes",
-      "miércoles",
-      "jueves",
-      "viernes",
-      "sábado",
-      "domingo"
-    ],
-    "month_days": [],
-    "last_days_of_month": 0,
-    "ordinal_weekdays": [],
-    "day_text": "todos los dias",
-    "validity": "Desde 2026-04-15 hasta 2027-03-31",
-    "source_period_end": "",
-    "caps_and_minimums": "Tope de compra mensual: Gs. 1.000.000 por cuenta de tarjeta, incluyendo adicionales. Máximo de reintegro: Gs. 200.000.",
-    "level_rules": "",
-    "level_benefits": [],
-    "special_flags": [],
-    "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20CLUB%20DE%20LOS%20CONDENADOS%202.pdf",
-    "source_page_url": "https://www.interfisa.com.py/beneficios",
-    "raw_detail": "20% de reintegro con Classic, Gold. Tope de compra mensual: Gs. 1.000.000 por cuenta de tarjeta, incluyendo adicionales. Máximo de reintegro: Gs. 200.000. La Promoción es válida todos los dias desde el 15/04/2026 hasta el 31/03/2027 Aplicable exclusivamente a transacciones efectuadas con tarjetas de crédito emitidas por Interfisa Banco, realizadas a través de POS de la Red Infonet de Bancard, dentro del período de vigencia establecido. Las operaciones se encuentran sujetas al límite de crédito disponible y vigente de la tarjeta al momento de su autorización. No acumulables con otras promociones. Tope de compra mensual de Gs. 1.000.000 por cuenta de tarjeta, incluyendo las tarjetas adicionales, en caso de existir. El reintegro será acreditado en el extracto correspondiente el primer día hábil posterior a la fecha de procesamiento de la transacción. Quedan excluidas de esta promoción las tarjetas Pre Paga, Gourmet Card, Bancard check y Empresariales. Tus compras generan automáticamente INTERPUNTOS, por cada compra de Gs. 5.000 generas 1 Interpunto. Las compras con Tarjetas de crédito VISA Platinum; Infinite y MasterCard Black por cada compra generas 1,25 Interpuntos. Las Bases y Condiciones para la utilización y canje de los Interpuntos se encuentra en www.interfisa.com.py/beneficios",
-    "source_warning": "",
-    "verified_cards": "Classic, Gold",
-    "original_source_text": "BASES Y CONDICIONES DE LA PROMOCIÓN “CLUB DE LOS CONDENADOS” 20% O 25% DE REINTEGRO Interfisa Banco (el “Banco”) pone a disposición de sus clientes, la presente promoción en CLUB DE LOS CONDENADOS (la “Promoción”), cuyas condiciones se detallan a continuación: 1. Vigencia La Promoción es válida todos los dias desde el 15/04/2026 hasta el 31/03/2027 2. Condiciones Aplicable exclusivamente a transacciones efectuadas con tarjetas de crédito emitidas por Interfisa Banco, realizadas a través de POS de la Red Infonet de Bancard, dentro del período de vigencia establecido. Las operaciones se encuentran sujetas al límite de crédito disponible y vigente de la tarjeta al momento de su autorización. No acumulables con otras promociones. 3. Beneficios • 20% de reintegro con las afinidades Classic, Gold. Máximo de reintegro Gs 200.000 • 25% de reintegro con las afinidades Visa platinum, Infinite y MasterCard Black. Máximo de reintegro Gs 250.000 Tope de compra mensual de Gs. 1.000.000 por cuenta de tarjeta, incluyendo las tarjetas adicionales, en caso de existir. El reintegro será acreditado en el extracto correspondiente el primer día hábil posterior a la fecha de procesamiento de la transacción. 4. Locales adheridos LOCAL UBICACION CLUB DE LOS CONDENADOS RECLUS 1024 - ASUNCION 5. Interpuntos Tus compras generan automáticamente INTERPUNTOS, por cada compra de Gs. 5.000 generas 1 Interpunto. Las compras con Tarjetas de crédito VISA Platinum; Infinite y MasterCard Black por cada compra generas 1,25 Interpuntos. Las Bases y Condiciones para la utilización y canje de los Interpuntos se encuentra en www.interfisa.com.py/beneficios 6. Tarjetas excluidas Quedan excluidas de esta promoción las tarjetas Pre Paga, Gourmet Card, Bancard check y Empresariales. 7. Aceptación: La realización de cualquiera de las transacciones previstas en estas Bases y Condiciones implicará la aceptación plena, expresa e irrevocable de las mismas por parte del cliente. Serán aplicables exclusivamente las condiciones que se encuentren vigentes y debidamente publicadas en los canales oficiales del Banco, incluyendo, sin limitación, su sitio web institucional (www.interfisa.com.py) y redes sociales oficiales, al momento en que la transacción sea efectivamente procesada por la red correspondiente. El Banco podrá, en cualquier momento y a su sola discreción, modificar, suspender, sustituir o dejar sin efecto total o parcialmente la promoción y/o sus Bases y Condiciones, incluyendo, sin limitación, su vigencia, alcance de locales adheridos, tipo de transacciones comprendidas, porcentajes de reintegro o descuento, modalidad de financiación, topes y límites aplicables. En consecuencia, el cliente reconoce y acepta que no podrá invocar derechos adquiridos, condiciones anteriores ni beneficios previamente difundidos que hayan sido modificados o eliminados con anterioridad a la fecha y hora de procesamiento de la transacción La mera visualización o difusión previa de información promocional no generará derecho alguno si la operación no hubiera sido procesada bajo las condiciones vigentes. Será exclusiva responsabilidad del cliente verificar la versión actualizada antes de efectuar la operación. Cualquier situación no prevista será resuelta por el Banco a su solo criterio, siendo sus decisiones definitivas e irrecurribles. Call Center 24 horas: (021)415-9000 Línea gratuita: 0800 114 455.",
-    "limits_reviewed_for_variant": true,
-    "source_verification": "official_document",
-    "id": "b3c655e8e4df321c",
-    "offer_kind": "base",
-    "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:48.835783+00:00",
-    "source_file_updated_at": "2026-11-12T14:28:13-03:00",
-    "terms": {
-      "version": 1,
-      "starts_on": "2026-04-15",
-      "ends_on": "2027-03-31",
-      "conflicting_dates": false,
-      "limits": [
-        {
-          "kind": "purchase",
-          "amount": 1000000,
-          "currency": "PYG",
-          "period": "mensual",
-          "evidence": "Tope de compra mensual: Gs. 1.000.000 por cuenta de tarjeta, incluyendo adicionales"
-        },
-        {
-          "kind": "refund",
-          "amount": 200000,
-          "currency": "PYG",
-          "period": null,
-          "evidence": "Máximo de reintegro: Gs. 200.000."
-        }
-      ],
-      "cards": [
-        "Classic, Gold"
-      ],
-      "exclusions": [
-        "Quedan excluidas de esta promoción las tarjetas Pre Paga, Gourmet Card, Bancard check y Empresariales"
-      ],
-      "additional": [
-        "La Promoción es válida todos los dias desde el 15/04/2026 hasta el 31/03/2027 Aplicable exclusivamente a transacciones efectuadas con tarjetas de crédito emitidas por Interfisa Banco, realizadas a través de POS de la Red Infonet de Bancard, dentro del período de vigencia establecido"
-      ],
-      "issues": [],
-      "status": "parsed"
-    }
-  },
-  {
-    "bank": "Interfisa",
-    "category": "Gastronomia",
-    "merchant_name": "CLUB DE LOS CONDENADOS",
-    "merchant_locations_or_group": "LOCAL UBICACION CLUB DE LOS CONDENADOS RECLUS 1024 - ASUNCION",
-    "benefit_summary": "25% de reintegro",
-    "benefit_type": "reintegro",
-    "percentages": [
-      "25%"
-    ],
-    "promotion_days": [
-      "lunes",
-      "martes",
-      "miércoles",
-      "jueves",
-      "viernes",
-      "sábado",
-      "domingo"
-    ],
-    "month_days": [],
-    "last_days_of_month": 0,
-    "ordinal_weekdays": [],
-    "day_text": "todos los dias",
-    "validity": "Desde 2026-04-15 hasta 2027-03-31",
-    "source_period_end": "",
-    "caps_and_minimums": "Tope de compra mensual: Gs. 1.000.000 por cuenta de tarjeta, incluyendo adicionales. Máximo de reintegro: Gs. 250.000.",
-    "level_rules": "",
-    "level_benefits": [],
-    "special_flags": [],
-    "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20CLUB%20DE%20LOS%20CONDENADOS%202.pdf",
-    "source_page_url": "https://www.interfisa.com.py/beneficios",
-    "raw_detail": "25% de reintegro con Visa platinum, Infinite y MasterCard Black. Tope de compra mensual: Gs. 1.000.000 por cuenta de tarjeta, incluyendo adicionales. Máximo de reintegro: Gs. 250.000. La Promoción es válida todos los dias desde el 15/04/2026 hasta el 31/03/2027 Aplicable exclusivamente a transacciones efectuadas con tarjetas de crédito emitidas por Interfisa Banco, realizadas a través de POS de la Red Infonet de Bancard, dentro del período de vigencia establecido. Las operaciones se encuentran sujetas al límite de crédito disponible y vigente de la tarjeta al momento de su autorización. No acumulables con otras promociones. Tope de compra mensual de Gs. 1.000.000 por cuenta de tarjeta, incluyendo las tarjetas adicionales, en caso de existir. El reintegro será acreditado en el extracto correspondiente el primer día hábil posterior a la fecha de procesamiento de la transacción. Quedan excluidas de esta promoción las tarjetas Pre Paga, Gourmet Card, Bancard check y Empresariales. Tus compras generan automáticamente INTERPUNTOS, por cada compra de Gs. 5.000 generas 1 Interpunto. Las compras con Tarjetas de crédito VISA Platinum; Infinite y MasterCard Black por cada compra generas 1,25 Interpuntos. Las Bases y Condiciones para la utilización y canje de los Interpuntos se encuentra en www.interfisa.com.py/beneficios",
-    "source_warning": "",
-    "verified_cards": "Visa platinum, Infinite y MasterCard Black",
-    "original_source_text": "BASES Y CONDICIONES DE LA PROMOCIÓN “CLUB DE LOS CONDENADOS” 20% O 25% DE REINTEGRO Interfisa Banco (el “Banco”) pone a disposición de sus clientes, la presente promoción en CLUB DE LOS CONDENADOS (la “Promoción”), cuyas condiciones se detallan a continuación: 1. Vigencia La Promoción es válida todos los dias desde el 15/04/2026 hasta el 31/03/2027 2. Condiciones Aplicable exclusivamente a transacciones efectuadas con tarjetas de crédito emitidas por Interfisa Banco, realizadas a través de POS de la Red Infonet de Bancard, dentro del período de vigencia establecido. Las operaciones se encuentran sujetas al límite de crédito disponible y vigente de la tarjeta al momento de su autorización. No acumulables con otras promociones. 3. Beneficios • 20% de reintegro con las afinidades Classic, Gold. Máximo de reintegro Gs 200.000 • 25% de reintegro con las afinidades Visa platinum, Infinite y MasterCard Black. Máximo de reintegro Gs 250.000 Tope de compra mensual de Gs. 1.000.000 por cuenta de tarjeta, incluyendo las tarjetas adicionales, en caso de existir. El reintegro será acreditado en el extracto correspondiente el primer día hábil posterior a la fecha de procesamiento de la transacción. 4. Locales adheridos LOCAL UBICACION CLUB DE LOS CONDENADOS RECLUS 1024 - ASUNCION 5. Interpuntos Tus compras generan automáticamente INTERPUNTOS, por cada compra de Gs. 5.000 generas 1 Interpunto. Las compras con Tarjetas de crédito VISA Platinum; Infinite y MasterCard Black por cada compra generas 1,25 Interpuntos. Las Bases y Condiciones para la utilización y canje de los Interpuntos se encuentra en www.interfisa.com.py/beneficios 6. Tarjetas excluidas Quedan excluidas de esta promoción las tarjetas Pre Paga, Gourmet Card, Bancard check y Empresariales. 7. Aceptación: La realización de cualquiera de las transacciones previstas en estas Bases y Condiciones implicará la aceptación plena, expresa e irrevocable de las mismas por parte del cliente. Serán aplicables exclusivamente las condiciones que se encuentren vigentes y debidamente publicadas en los canales oficiales del Banco, incluyendo, sin limitación, su sitio web institucional (www.interfisa.com.py) y redes sociales oficiales, al momento en que la transacción sea efectivamente procesada por la red correspondiente. El Banco podrá, en cualquier momento y a su sola discreción, modificar, suspender, sustituir o dejar sin efecto total o parcialmente la promoción y/o sus Bases y Condiciones, incluyendo, sin limitación, su vigencia, alcance de locales adheridos, tipo de transacciones comprendidas, porcentajes de reintegro o descuento, modalidad de financiación, topes y límites aplicables. En consecuencia, el cliente reconoce y acepta que no podrá invocar derechos adquiridos, condiciones anteriores ni beneficios previamente difundidos que hayan sido modificados o eliminados con anterioridad a la fecha y hora de procesamiento de la transacción La mera visualización o difusión previa de información promocional no generará derecho alguno si la operación no hubiera sido procesada bajo las condiciones vigentes. Será exclusiva responsabilidad del cliente verificar la versión actualizada antes de efectuar la operación. Cualquier situación no prevista será resuelta por el Banco a su solo criterio, siendo sus decisiones definitivas e irrecurribles. Call Center 24 horas: (021)415-9000 Línea gratuita: 0800 114 455.",
-    "limits_reviewed_for_variant": true,
-    "source_verification": "official_document",
-    "id": "9f852ff826a56fe5",
-    "offer_kind": "base",
-    "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:48.835783+00:00",
-    "source_file_updated_at": "2026-11-12T14:28:13-03:00",
-    "terms": {
-      "version": 1,
-      "starts_on": "2026-04-15",
-      "ends_on": "2027-03-31",
-      "conflicting_dates": false,
-      "limits": [
-        {
-          "kind": "purchase",
-          "amount": 1000000,
-          "currency": "PYG",
-          "period": "mensual",
-          "evidence": "Tope de compra mensual: Gs. 1.000.000 por cuenta de tarjeta, incluyendo adicionales"
-        },
-        {
-          "kind": "refund",
-          "amount": 250000,
-          "currency": "PYG",
-          "period": null,
-          "evidence": "Máximo de reintegro: Gs. 250.000."
-        }
-      ],
-      "cards": [
-        "Visa platinum, Infinite y MasterCard Black"
-      ],
-      "exclusions": [
-        "Quedan excluidas de esta promoción las tarjetas Pre Paga, Gourmet Card, Bancard check y Empresariales"
-      ],
-      "additional": [
-        "La Promoción es válida todos los dias desde el 15/04/2026 hasta el 31/03/2027 Aplicable exclusivamente a transacciones efectuadas con tarjetas de crédito emitidas por Interfisa Banco, realizadas a través de POS de la Red Infonet de Bancard, dentro del período de vigencia establecido"
       ],
       "issues": [],
       "status": "parsed"
@@ -115700,7 +115391,7 @@
     "id": "0f0305cebd995af2",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:52.265251+00:00",
+    "source_checked_at": "2026-12-23T14:55:26.413909+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -115776,7 +115467,7 @@
     "id": "1383ed2fa4444cf3",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:52.265251+00:00",
+    "source_checked_at": "2026-12-23T14:55:26.413909+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -115852,7 +115543,7 @@
     "id": "e787aa36e6634ff8",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:35.757266+00:00",
+    "source_checked_at": "2026-12-23T14:55:08.171585+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -115928,7 +115619,7 @@
     "id": "f23a1942932b7eec",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:35.757266+00:00",
+    "source_checked_at": "2026-12-23T14:55:08.171585+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -116004,7 +115695,7 @@
     "id": "68f51f70060dce29",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:42.594695+00:00",
+    "source_checked_at": "2026-12-23T14:55:16.492404+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -116080,7 +115771,7 @@
     "id": "7923e1cd5e2edf49",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:42.594695+00:00",
+    "source_checked_at": "2026-12-23T14:55:16.492404+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -116156,7 +115847,7 @@
     "id": "7c5c8c323e467dc8",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:36.492086+00:00",
+    "source_checked_at": "2026-12-23T14:55:10.983685+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -116232,7 +115923,7 @@
     "id": "8fe98e8250ef1431",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:50.317248+00:00",
+    "source_checked_at": "2026-12-23T14:55:25.255738+00:00",
     "source_file_updated_at": "2026-12-09T22:24:19Z",
     "terms": {
       "version": 1,
@@ -116308,7 +115999,7 @@
     "id": "a9ebe08487fabc07",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:50.317248+00:00",
+    "source_checked_at": "2026-12-23T14:55:25.255738+00:00",
     "source_file_updated_at": "2026-12-09T22:24:19Z",
     "terms": {
       "version": 1,
@@ -116378,7 +116069,7 @@
     "id": "d09b9fd2fa5986f2",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:34.391555+00:00",
+    "source_checked_at": "2026-12-23T14:55:07.109598+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -116454,7 +116145,7 @@
     "id": "aa7488b74ea0c522",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:49.510151+00:00",
+    "source_checked_at": "2026-12-23T14:55:23.661407+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -116530,7 +116221,7 @@
     "id": "904ebe0f6cbad581",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:49.510151+00:00",
+    "source_checked_at": "2026-12-23T14:55:23.661407+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -116606,7 +116297,7 @@
     "id": "260b33431f486f68",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:49.588341+00:00",
+    "source_checked_at": "2026-12-23T14:55:24.473106+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -116682,7 +116373,7 @@
     "id": "1454965cf705a163",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:49.588341+00:00",
+    "source_checked_at": "2026-12-23T14:55:24.473106+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -116758,7 +116449,7 @@
     "id": "1fe58f9794d123ec",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:47.340586+00:00",
+    "source_checked_at": "2026-12-23T14:55:21.010602+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -116834,7 +116525,7 @@
     "id": "fe62d38e8083ec3f",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:50.770762+00:00",
+    "source_checked_at": "2026-12-23T14:55:25.472195+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -116910,7 +116601,7 @@
     "id": "d16924597d43c1c6",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:49.194682+00:00",
+    "source_checked_at": "2026-12-23T14:55:23.508580+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -116986,7 +116677,7 @@
     "id": "8c72da4411968398",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:49.194682+00:00",
+    "source_checked_at": "2026-12-23T14:55:23.508580+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -117062,7 +116753,7 @@
     "id": "c3ffad6f0559f597",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:49.996660+00:00",
+    "source_checked_at": "2026-12-23T14:55:24.609711+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -117138,7 +116829,7 @@
     "id": "48f76988d6482bcb",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:49.996660+00:00",
+    "source_checked_at": "2026-12-23T14:55:24.609711+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -117214,7 +116905,7 @@
     "id": "beb322b64301a511",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:45.320574+00:00",
+    "source_checked_at": "2026-12-23T14:55:19.266040+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -117290,7 +116981,7 @@
     "id": "687f03aedeb8daac",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:48.750731+00:00",
+    "source_checked_at": "2026-12-23T14:55:23.698906+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -117366,7 +117057,7 @@
     "id": "f39c7fbf0ad7dfb2",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:48.750731+00:00",
+    "source_checked_at": "2026-12-23T14:55:23.698906+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -117442,7 +117133,7 @@
     "id": "c044dfedee7cc091",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:14.410881+00:00",
+    "source_checked_at": "2026-12-23T14:56:37.008985+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -117518,7 +117209,7 @@
     "id": "5b998be7e989176c",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:14.410881+00:00",
+    "source_checked_at": "2026-12-23T14:56:37.008985+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -117592,7 +117283,7 @@
     "id": "ec94e997f8fa3ae4",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:14.410881+00:00",
+    "source_checked_at": "2026-12-23T14:56:37.008985+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -117656,7 +117347,7 @@
     "id": "9e142679f1e5ac1d",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:32.675956+00:00",
+    "source_checked_at": "2026-12-23T14:56:02.103720+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -117732,7 +117423,7 @@
     "id": "4c61f9d79031b343",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:32.675956+00:00",
+    "source_checked_at": "2026-12-23T14:56:02.103720+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -117806,7 +117497,7 @@
     "id": "0286e24458798298",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:32.675956+00:00",
+    "source_checked_at": "2026-12-23T14:56:02.103720+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -117868,7 +117559,7 @@
     "id": "d78a8ef363dbcfc1",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:32.675956+00:00",
+    "source_checked_at": "2026-12-23T14:56:02.103720+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -117932,7 +117623,7 @@
     "id": "d385a11ef4ffee06",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:32.220770+00:00",
+    "source_checked_at": "2026-12-23T14:56:01.707467+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -118006,7 +117697,7 @@
     "id": "dc43c2034b0a1fb3",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:32.220770+00:00",
+    "source_checked_at": "2026-12-23T14:56:01.707467+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -118068,7 +117759,7 @@
     "id": "5a251b87c5dcc45d",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:32.220770+00:00",
+    "source_checked_at": "2026-12-23T14:56:01.707467+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -118132,7 +117823,7 @@
     "id": "cae665625a6e794c",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:37.234436+00:00",
+    "source_checked_at": "2026-12-23T14:56:05.615487+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -118208,7 +117899,7 @@
     "id": "bc3cb43f6e1fd30a",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:37.234436+00:00",
+    "source_checked_at": "2026-12-23T14:56:05.615487+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -118282,7 +117973,7 @@
     "id": "2ac1d01c10c82a92",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:37.234436+00:00",
+    "source_checked_at": "2026-12-23T14:56:05.615487+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -118340,7 +118031,7 @@
     "id": "2b8741e8ee0c6398",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:38.973136+00:00",
+    "source_checked_at": "2026-12-23T14:56:07.613241+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -118410,7 +118101,7 @@
     "id": "b9d158267b7dcc7d",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:38.973136+00:00",
+    "source_checked_at": "2026-12-23T14:56:07.613241+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -118478,7 +118169,7 @@
     "id": "4c9b35b85ed25ec9",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:38.973136+00:00",
+    "source_checked_at": "2026-12-23T14:56:07.613241+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -118536,7 +118227,7 @@
     "id": "692c8a42215dfc36",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:33.259700+00:00",
+    "source_checked_at": "2026-12-23T14:56:02.175742+00:00",
     "source_file_updated_at": "2026-12-21T16:55:21Z",
     "terms": {
       "version": 1,
@@ -118606,7 +118297,7 @@
     "id": "b2fa5c3b630f0eba",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:33.259700+00:00",
+    "source_checked_at": "2026-12-23T14:56:02.175742+00:00",
     "source_file_updated_at": "2026-12-21T16:55:21Z",
     "terms": {
       "version": 1,
@@ -118674,7 +118365,7 @@
     "id": "c10662e10d45ae4e",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:33.259700+00:00",
+    "source_checked_at": "2026-12-23T14:56:02.175742+00:00",
     "source_file_updated_at": "2026-12-21T16:55:21Z",
     "terms": {
       "version": 1,
@@ -118738,7 +118429,7 @@
     "id": "c25bb96dde4b557b",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:36.926915+00:00",
+    "source_checked_at": "2026-12-23T14:56:05.189658+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -118812,7 +118503,7 @@
     "id": "2ea139c377c31044",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:36.926915+00:00",
+    "source_checked_at": "2026-12-23T14:56:05.189658+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -118870,7 +118561,7 @@
     "id": "804f51662924c48e",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:33.496885+00:00",
+    "source_checked_at": "2026-12-23T14:56:02.904596+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -118940,7 +118631,7 @@
     "id": "4aaa3f70a3dc4c95",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:33.496885+00:00",
+    "source_checked_at": "2026-12-23T14:56:02.904596+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -119008,7 +118699,7 @@
     "id": "6243ac3ce0d62c04",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:33.496885+00:00",
+    "source_checked_at": "2026-12-23T14:56:02.904596+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -119072,7 +118763,7 @@
     "id": "8c8abb4edbc9cf7f",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:37.957953+00:00",
+    "source_checked_at": "2026-12-23T14:56:06.441239+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -119146,7 +118837,7 @@
     "id": "b45fef08a1952e86",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:37.957953+00:00",
+    "source_checked_at": "2026-12-23T14:56:06.441239+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -119208,7 +118899,7 @@
     "id": "a00f7e11ed4269de",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:37.957953+00:00",
+    "source_checked_at": "2026-12-23T14:56:06.441239+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -119272,7 +118963,7 @@
     "id": "7ef22867ce1c552b",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:14.978994+00:00",
+    "source_checked_at": "2026-12-23T14:56:37.252060+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -119348,7 +119039,7 @@
     "id": "e865ea9c46635b0a",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:14.978994+00:00",
+    "source_checked_at": "2026-12-23T14:56:37.252060+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -119424,7 +119115,7 @@
     "id": "7bb1d1497d450bc5",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:19.626269+00:00",
+    "source_checked_at": "2026-12-23T14:55:52.858828+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -119500,7 +119191,7 @@
     "id": "cbf9545416de243e",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:19.626269+00:00",
+    "source_checked_at": "2026-12-23T14:55:52.858828+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -119574,7 +119265,7 @@
     "id": "4be75429e12ff3e3",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:19.626269+00:00",
+    "source_checked_at": "2026-12-23T14:55:52.858828+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -119638,7 +119329,7 @@
     "id": "e12f05c4d9319d30",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:15.383589+00:00",
+    "source_checked_at": "2026-12-23T14:55:49.675475+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -119712,7 +119403,7 @@
     "id": "7d5ec58351cfbe75",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:15.383589+00:00",
+    "source_checked_at": "2026-12-23T14:55:49.675475+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -119776,7 +119467,7 @@
     "id": "5f00f2160396ac9c",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:17.323302+00:00",
+    "source_checked_at": "2026-12-23T14:55:51.030545+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -119850,7 +119541,7 @@
     "id": "9c1d3f69bed4dec4",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:17.323302+00:00",
+    "source_checked_at": "2026-12-23T14:55:51.030545+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -119914,7 +119605,7 @@
     "id": "d3ff8adb0547da53",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:21.383310+00:00",
+    "source_checked_at": "2026-12-23T14:55:54.487573+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -119988,7 +119679,7 @@
     "id": "4cb3325019d742c7",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:21.383310+00:00",
+    "source_checked_at": "2026-12-23T14:55:54.487573+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -120052,7 +119743,7 @@
     "id": "e9ac741a07c4e1a8",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:21.073978+00:00",
+    "source_checked_at": "2026-12-23T14:55:53.896853+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -120128,7 +119819,7 @@
     "id": "1a7ca208afc89171",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:21.073978+00:00",
+    "source_checked_at": "2026-12-23T14:55:53.896853+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -120204,7 +119895,7 @@
     "id": "746f5dca9c024580",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:18.962978+00:00",
+    "source_checked_at": "2026-12-23T14:55:52.536262+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -120280,7 +119971,7 @@
     "id": "87238e1d8cd4f7b1",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:18.962978+00:00",
+    "source_checked_at": "2026-12-23T14:55:52.536262+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -120356,7 +120047,7 @@
     "id": "80e80084f1398325",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:15.869673+00:00",
+    "source_checked_at": "2026-12-23T14:55:50.025431+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -120432,7 +120123,7 @@
     "id": "e6e0db31512d72de",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:15.869673+00:00",
+    "source_checked_at": "2026-12-23T14:55:50.025431+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -120506,7 +120197,7 @@
     "id": "baf2f699f055f4c8",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:15.869673+00:00",
+    "source_checked_at": "2026-12-23T14:55:50.025431+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -120570,7 +120261,7 @@
     "id": "586f4cd0c0f567a8",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:17.905012+00:00",
+    "source_checked_at": "2026-12-23T14:55:52.121039+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -120646,7 +120337,7 @@
     "id": "1b3c3ef529edd9b5",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:17.905012+00:00",
+    "source_checked_at": "2026-12-23T14:55:52.121039+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -120720,7 +120411,7 @@
     "id": "6285f3435443e0f9",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:17.905012+00:00",
+    "source_checked_at": "2026-12-23T14:55:52.121039+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -120784,7 +120475,7 @@
     "id": "f480cc073c49cd49",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:19.569183+00:00",
+    "source_checked_at": "2026-12-23T14:56:40.797311+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -120860,7 +120551,7 @@
     "id": "826110033a425aa8",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:19.569183+00:00",
+    "source_checked_at": "2026-12-23T14:56:40.797311+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -120936,7 +120627,7 @@
     "id": "b241faa0fd8dea2c",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:21.524922+00:00",
+    "source_checked_at": "2026-12-23T14:56:42.318695+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -121012,7 +120703,7 @@
     "id": "efe66c75988cfd26",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:21.524922+00:00",
+    "source_checked_at": "2026-12-23T14:56:42.318695+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -121086,7 +120777,7 @@
     "id": "dd3128d8cbd1b829",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:21.524922+00:00",
+    "source_checked_at": "2026-12-23T14:56:42.318695+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -121150,7 +120841,7 @@
     "id": "53d31197f010e447",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:21.632944+00:00",
+    "source_checked_at": "2026-12-23T14:56:42.787257+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -121226,7 +120917,7 @@
     "id": "4df918eb5e42a466",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:21.632944+00:00",
+    "source_checked_at": "2026-12-23T14:56:42.787257+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -121300,7 +120991,7 @@
     "id": "e17acdf5e35c6f06",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:21.632944+00:00",
+    "source_checked_at": "2026-12-23T14:56:42.787257+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -121364,7 +121055,7 @@
     "id": "23362e8c10e6f7f4",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:16.105913+00:00",
+    "source_checked_at": "2026-12-23T14:56:38.013323+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -121440,7 +121131,7 @@
     "id": "4486a08df74c819f",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:16.105913+00:00",
+    "source_checked_at": "2026-12-23T14:56:38.013323+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -121514,7 +121205,7 @@
     "id": "0f48ca96c3563b13",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:16.105913+00:00",
+    "source_checked_at": "2026-12-23T14:56:38.013323+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -121578,7 +121269,7 @@
     "id": "edc588b98c39c760",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:18.151053+00:00",
+    "source_checked_at": "2026-12-23T14:56:39.575399+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -121654,7 +121345,7 @@
     "id": "15ff7c729fa872b5",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:18.151053+00:00",
+    "source_checked_at": "2026-12-23T14:56:39.575399+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -121730,7 +121421,7 @@
     "id": "385f26d9287d53dc",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:16.265085+00:00",
+    "source_checked_at": "2026-12-23T14:56:37.899707+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -121806,7 +121497,7 @@
     "id": "d1d65970443e74c8",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:16.265085+00:00",
+    "source_checked_at": "2026-12-23T14:56:37.899707+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -121882,7 +121573,7 @@
     "id": "dbac23b4bc4b1bde",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:19.746560+00:00",
+    "source_checked_at": "2026-12-23T14:56:41.229185+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -121958,7 +121649,7 @@
     "id": "ce879b25a10c11d1",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:19.746560+00:00",
+    "source_checked_at": "2026-12-23T14:56:41.229185+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -122034,7 +121725,7 @@
     "id": "fe5e45eb914a3a50",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:22.570783+00:00",
+    "source_checked_at": "2026-12-23T14:56:43.196870+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -122110,7 +121801,7 @@
     "id": "323d0b0e9cab8c3c",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:22.570783+00:00",
+    "source_checked_at": "2026-12-23T14:56:43.196870+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -122186,7 +121877,7 @@
     "id": "d3d4c9f1ee5e8165",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:20.776131+00:00",
+    "source_checked_at": "2026-12-23T14:56:41.883625+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -122262,7 +121953,7 @@
     "id": "ee7de94805dc59b6",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:20.776131+00:00",
+    "source_checked_at": "2026-12-23T14:56:41.883625+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -122338,7 +122029,7 @@
     "id": "b5ac90fca6bbf6d5",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:18.984131+00:00",
+    "source_checked_at": "2026-12-23T14:56:40.370074+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -122414,7 +122105,7 @@
     "id": "963010fb57f0456d",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:18.984131+00:00",
+    "source_checked_at": "2026-12-23T14:56:40.370074+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -122490,7 +122181,7 @@
     "id": "44919017d6af3285",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:21.131824+00:00",
+    "source_checked_at": "2026-12-23T14:56:41.954610+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -122566,7 +122257,7 @@
     "id": "64eab491ebc6634e",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:21.131824+00:00",
+    "source_checked_at": "2026-12-23T14:56:41.954610+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -122642,7 +122333,7 @@
     "id": "800fcb84c92f51fc",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:18.818124+00:00",
+    "source_checked_at": "2026-12-23T14:56:39.864901+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -122718,7 +122409,7 @@
     "id": "14230f8ae1531b90",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:18.818124+00:00",
+    "source_checked_at": "2026-12-23T14:56:39.864901+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -122794,7 +122485,7 @@
     "id": "61307dd4eeee5460",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:04.678816+00:00",
+    "source_checked_at": "2026-12-23T14:55:40.231352+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -122868,7 +122559,7 @@
     "id": "75022f777d41e9e6",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:04.678816+00:00",
+    "source_checked_at": "2026-12-23T14:55:40.231352+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -122926,7 +122617,7 @@
     "id": "98101da206a5b819",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:10.694349+00:00",
+    "source_checked_at": "2026-12-23T14:55:45.922928+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -123002,7 +122693,7 @@
     "id": "830166a6e5efc37f",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:02.072808+00:00",
+    "source_checked_at": "2026-12-23T14:55:37.891930+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -123076,7 +122767,7 @@
     "id": "654d8334e2c21073",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:02.072808+00:00",
+    "source_checked_at": "2026-12-23T14:55:37.891930+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -123134,7 +122825,7 @@
     "id": "5e420e8f87fd7e47",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:12.088019+00:00",
+    "source_checked_at": "2026-12-23T14:55:46.722004+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -123204,7 +122895,7 @@
     "id": "06df46f61345d474",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:12.088019+00:00",
+    "source_checked_at": "2026-12-23T14:55:46.722004+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -123274,7 +122965,7 @@
     "id": "12eab9e07ea88781",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:10.178672+00:00",
+    "source_checked_at": "2026-12-23T14:55:44.957742+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -123344,7 +123035,7 @@
     "id": "0a9320719b390341",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:12.210486+00:00",
+    "source_checked_at": "2026-12-23T14:55:47.185061+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -123414,7 +123105,7 @@
     "id": "a2c1c42aafe6c935",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:12.210486+00:00",
+    "source_checked_at": "2026-12-23T14:55:47.185061+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -123484,7 +123175,7 @@
     "id": "9cbf41668b9c5b3c",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:08.218843+00:00",
+    "source_checked_at": "2026-12-23T14:55:43.916418+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -123554,7 +123245,7 @@
     "id": "3a37fc4b076304ef",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:08.218843+00:00",
+    "source_checked_at": "2026-12-23T14:55:43.916418+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -123630,7 +123321,7 @@
     "id": "382398349fc25cb9",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:30.384765+00:00",
+    "source_checked_at": "2026-12-23T14:55:02.990960+00:00",
     "source_file_updated_at": "2026-11-17T17:06:32Z",
     "terms": {
       "version": 1,
@@ -123706,7 +123397,7 @@
     "id": "f3b8b7d2d12342f9",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:30.384765+00:00",
+    "source_checked_at": "2026-12-23T14:55:02.990960+00:00",
     "source_file_updated_at": "2026-11-17T17:06:32Z",
     "terms": {
       "version": 1,
@@ -123782,7 +123473,7 @@
     "id": "c183cef3af8b2532",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:27.854208+00:00",
+    "source_checked_at": "2026-12-23T14:55:00.114856+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -123858,7 +123549,7 @@
     "id": "d050208559dc108f",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:27.854208+00:00",
+    "source_checked_at": "2026-12-23T14:55:00.114856+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -123932,7 +123623,7 @@
     "id": "c224f5097f8f0b27",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:27.854208+00:00",
+    "source_checked_at": "2026-12-23T14:55:00.114856+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -123990,7 +123681,7 @@
     "id": "9a3facc99aca2592",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:08.668821+00:00",
+    "source_checked_at": "2026-12-23T14:54:37.922034+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -124060,7 +123751,7 @@
     "id": "d75807ad500f4c4e",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:08.668821+00:00",
+    "source_checked_at": "2026-12-23T14:54:37.922034+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -124128,7 +123819,7 @@
     "id": "796e8be228b78c82",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:08.668821+00:00",
+    "source_checked_at": "2026-12-23T14:54:37.922034+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -124186,7 +123877,7 @@
     "id": "8c822690844dfc77",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:06.105512+00:00",
+    "source_checked_at": "2026-12-23T14:54:34.950930+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -124256,7 +123947,7 @@
     "id": "94f0817b29897ed0",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:06.105512+00:00",
+    "source_checked_at": "2026-12-23T14:54:34.950930+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -124324,7 +124015,7 @@
     "id": "e5e8c391c8648d16",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:06.105512+00:00",
+    "source_checked_at": "2026-12-23T14:54:34.950930+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -124382,7 +124073,7 @@
     "id": "0f0bcd17ead9d5c2",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:07.627726+00:00",
+    "source_checked_at": "2026-12-23T14:54:37.028411+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -124452,7 +124143,7 @@
     "id": "0db87b4efd67f54b",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:07.627726+00:00",
+    "source_checked_at": "2026-12-23T14:54:37.028411+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -124520,7 +124211,7 @@
     "id": "f2182a6a53335a80",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:07.627726+00:00",
+    "source_checked_at": "2026-12-23T14:54:37.028411+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -124584,7 +124275,7 @@
     "id": "7444179cde437e62",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:22.389950+00:00",
+    "source_checked_at": "2026-12-23T14:54:54.748380+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -124660,7 +124351,7 @@
     "id": "3e996720249e70e6",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:22.389950+00:00",
+    "source_checked_at": "2026-12-23T14:54:54.748380+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -124734,7 +124425,7 @@
     "id": "c3faf078948b0f16",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:22.389950+00:00",
+    "source_checked_at": "2026-12-23T14:54:54.748380+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -124798,7 +124489,7 @@
     "id": "22046150317e5a2c",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:16.552594+00:00",
+    "source_checked_at": "2026-12-23T14:54:47.998661+00:00",
     "source_file_updated_at": "2026-11-29T19:24:30-03:00",
     "terms": {
       "version": 1,
@@ -124874,7 +124565,7 @@
     "id": "6c74326e270b4bbe",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:16.552594+00:00",
+    "source_checked_at": "2026-12-23T14:54:47.998661+00:00",
     "source_file_updated_at": "2026-11-29T19:24:30-03:00",
     "terms": {
       "version": 1,
@@ -124948,7 +124639,7 @@
     "id": "3512b324f127f577",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:16.552594+00:00",
+    "source_checked_at": "2026-12-23T14:54:47.998661+00:00",
     "source_file_updated_at": "2026-11-29T19:24:30-03:00",
     "terms": {
       "version": 1,
@@ -125006,7 +124697,7 @@
     "id": "16b473c85abd511c",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:16.834093+00:00",
+    "source_checked_at": "2026-12-23T14:54:48.290828+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -125076,7 +124767,7 @@
     "id": "e0e7830ca5d235e4",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:16.834093+00:00",
+    "source_checked_at": "2026-12-23T14:54:48.290828+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -125144,7 +124835,7 @@
     "id": "6a96987a4d33e366",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:16.834093+00:00",
+    "source_checked_at": "2026-12-23T14:54:48.290828+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -125208,7 +124899,7 @@
     "id": "43729411409893b4",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:17.907344+00:00",
+    "source_checked_at": "2026-12-23T14:54:49.928812+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -125284,7 +124975,7 @@
     "id": "045c35b28a2818f2",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:17.907344+00:00",
+    "source_checked_at": "2026-12-23T14:54:49.928812+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -125358,7 +125049,7 @@
     "id": "2a4c5a7d886fc05f",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:17.907344+00:00",
+    "source_checked_at": "2026-12-23T14:54:49.928812+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -125422,7 +125113,7 @@
     "id": "0f3b1308527b4de3",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:25.943099+00:00",
+    "source_checked_at": "2026-12-23T14:54:58.456015+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -125498,7 +125189,7 @@
     "id": "0781a5461323db22",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:23.756588+00:00",
+    "source_checked_at": "2026-12-23T14:54:55.890859+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -125574,7 +125265,7 @@
     "id": "2dfeb9c6a5d42c5f",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:23.756588+00:00",
+    "source_checked_at": "2026-12-23T14:54:55.890859+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -125650,7 +125341,7 @@
     "id": "bb963a74ce9be30c",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:25.262728+00:00",
+    "source_checked_at": "2026-12-23T14:54:57.871496+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -125724,7 +125415,7 @@
     "id": "97f80c033fd12ecb",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:25.262728+00:00",
+    "source_checked_at": "2026-12-23T14:54:57.871496+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -125782,7 +125473,7 @@
     "id": "76eb5dbc3d2d0573",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:09.030774+00:00",
+    "source_checked_at": "2026-12-23T14:54:38.269049+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -125852,7 +125543,7 @@
     "id": "312dbf749a31dd58",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:09.030774+00:00",
+    "source_checked_at": "2026-12-23T14:54:38.269049+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -125920,7 +125611,7 @@
     "id": "50b016d69f830fa4",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:09.030774+00:00",
+    "source_checked_at": "2026-12-23T14:54:38.269049+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -125984,7 +125675,7 @@
     "id": "5d9d07ed4c7eb55d",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:28.380095+00:00",
+    "source_checked_at": "2026-12-23T14:55:01.174507+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -126058,7 +125749,7 @@
     "id": "c7a231835b149eb8",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:28.380095+00:00",
+    "source_checked_at": "2026-12-23T14:55:01.174507+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -126116,7 +125807,7 @@
     "id": "6cf8de8d9cdcf609",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:05.915560+00:00",
+    "source_checked_at": "2026-12-23T14:54:36.470635+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -126186,7 +125877,7 @@
     "id": "2adca86c4f63c126",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:05.915560+00:00",
+    "source_checked_at": "2026-12-23T14:54:36.470635+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -126254,7 +125945,7 @@
     "id": "b4f680476509847b",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:05.915560+00:00",
+    "source_checked_at": "2026-12-23T14:54:36.470635+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -126318,7 +126009,7 @@
     "id": "5da1d4d2fc2a63e1",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:29.877159+00:00",
+    "source_checked_at": "2026-12-23T14:55:02.763378+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -126392,7 +126083,7 @@
     "id": "eac5e18df9dbff41",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:29.877159+00:00",
+    "source_checked_at": "2026-12-23T14:55:02.763378+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -126450,7 +126141,7 @@
     "id": "d3950dbda0816ad9",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:11.405939+00:00",
+    "source_checked_at": "2026-12-23T14:54:42.097390+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -126518,7 +126209,7 @@
     "id": "45c95e88319260f4",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:11.405939+00:00",
+    "source_checked_at": "2026-12-23T14:54:42.097390+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -126582,7 +126273,7 @@
     "id": "ae7f9b79a72da0ae",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:23.876295+00:00",
+    "source_checked_at": "2026-12-23T14:54:55.879318+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -126658,7 +126349,7 @@
     "id": "845e5665b66f2a21",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:23.876295+00:00",
+    "source_checked_at": "2026-12-23T14:54:55.879318+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -126732,7 +126423,7 @@
     "id": "d8461c1e3e22391a",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:23.876295+00:00",
+    "source_checked_at": "2026-12-23T14:54:55.879318+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -126796,7 +126487,7 @@
     "id": "a5132840766141cf",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:24.622711+00:00",
+    "source_checked_at": "2026-12-23T14:54:56.978811+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -126872,7 +126563,7 @@
     "id": "55eb1dd766baab13",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:24.622711+00:00",
+    "source_checked_at": "2026-12-23T14:54:56.978811+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -126946,7 +126637,7 @@
     "id": "d680ddb2843c7ae2",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:24.622711+00:00",
+    "source_checked_at": "2026-12-23T14:54:56.978811+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -127004,7 +126695,7 @@
     "id": "acca428e1f1162b8",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:08.116392+00:00",
+    "source_checked_at": "2026-12-23T14:54:38.012147+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -127074,7 +126765,7 @@
     "id": "64beb18b7a017d81",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:08.116392+00:00",
+    "source_checked_at": "2026-12-23T14:54:38.012147+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -127142,7 +126833,7 @@
     "id": "1015fb14a044856a",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:08.116392+00:00",
+    "source_checked_at": "2026-12-23T14:54:38.012147+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -127206,7 +126897,7 @@
     "id": "e7616d18b3fa1bdf",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:21.681173+00:00",
+    "source_checked_at": "2026-12-23T14:54:54.260440+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -127282,7 +126973,7 @@
     "id": "e42f7f94949c3493",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:21.681173+00:00",
+    "source_checked_at": "2026-12-23T14:54:54.260440+00:00",
     "source_file_updated_at": "2026-11-12T14:28:13-03:00",
     "terms": {
       "version": 1,
@@ -127358,7 +127049,7 @@
     "id": "8537479fc4630271",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:29.696097+00:00",
+    "source_checked_at": "2026-12-23T14:55:02.051421+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -127434,7 +127125,7 @@
     "id": "90b1c8a94ff09a26",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:29.696097+00:00",
+    "source_checked_at": "2026-12-23T14:55:02.051421+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -127508,7 +127199,7 @@
     "id": "b75d48a099465c31",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:29.696097+00:00",
+    "source_checked_at": "2026-12-23T14:55:02.051421+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -127572,7 +127263,7 @@
     "id": "5608fec163b39bb7",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:29.598056+00:00",
+    "source_checked_at": "2026-12-23T14:55:02.620417+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -127648,7 +127339,7 @@
     "id": "951f8e63641e7dc7",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:29.598056+00:00",
+    "source_checked_at": "2026-12-23T14:55:02.620417+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -127722,7 +127413,7 @@
     "id": "3032f6b44abbcd66",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:02:29.598056+00:00",
+    "source_checked_at": "2026-12-23T14:55:02.620417+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -127780,7 +127471,7 @@
     "id": "0e96675b79feebaa",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:12.111668+00:00",
+    "source_checked_at": "2026-12-23T14:56:35.215067+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -127850,7 +127541,7 @@
     "id": "a14830b567dc22b1",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:04:12.111668+00:00",
+    "source_checked_at": "2026-12-23T14:56:35.215067+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -127926,7 +127617,7 @@
     "id": "050ea3ad6f130fdf",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:42.177057+00:00",
+    "source_checked_at": "2026-12-23T14:56:10.468428+00:00",
     "source_file_updated_at": "2026-11-12T17:36:59-03:00",
     "terms": {
       "version": 1,
@@ -128002,7 +127693,7 @@
     "id": "c86ebc19b69d9f23",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:42.177057+00:00",
+    "source_checked_at": "2026-12-23T14:56:10.468428+00:00",
     "source_file_updated_at": "2026-11-12T17:36:59-03:00",
     "terms": {
       "version": 1,
@@ -128076,7 +127767,7 @@
     "id": "cbe68ca32736eae2",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:42.177057+00:00",
+    "source_checked_at": "2026-12-23T14:56:10.468428+00:00",
     "source_file_updated_at": "2026-11-12T17:36:59-03:00",
     "terms": {
       "version": 1,
@@ -128140,7 +127831,7 @@
     "id": "bde1f47827e1e424",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:43.699707+00:00",
+    "source_checked_at": "2026-12-23T14:56:11.901827+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -128214,7 +127905,7 @@
     "id": "f9f9411abc07ae0b",
     "offer_kind": "base",
     "offer_label": "",
-    "source_checked_at": "2026-12-22T15:03:43.699707+00:00",
+    "source_checked_at": "2026-12-23T14:56:11.901827+00:00",
     "source_file_updated_at": "2026-11-04T15:41:16Z",
     "terms": {
       "version": 1,
@@ -155045,7 +154736,7 @@
     "id": "c493b48b66656db6",
     "offer_kind": "base",
     "offer_label": "base",
-    "source_checked_at": "2026-12-22T14:53:27.910260+00:00",
+    "source_checked_at": "2026-12-23T14:45:27.889716+00:00",
     "source_file_updated_at": "2026-10-08T14:39:50Z",
     "terms": {
       "version": 1,
@@ -155110,7 +154801,7 @@
     "id": "181b4667d1adc9e1",
     "offer_kind": "financing",
     "offer_label": "financing",
-    "source_checked_at": "2026-12-22T14:53:27.910284+00:00",
+    "source_checked_at": "2026-12-23T14:45:27.889742+00:00",
     "source_file_updated_at": "2026-10-08T14:39:50Z",
     "terms": {
       "version": 1,
@@ -155375,7 +155066,7 @@
     "id": "b8eadd4403dbf5e8",
     "offer_kind": "base",
     "offer_label": "base",
-    "source_checked_at": "2026-12-22T14:53:25.457451+00:00",
+    "source_checked_at": "2026-12-23T14:45:25.309119+00:00",
     "source_file_updated_at": "2026-10-08T14:39:50Z",
     "terms": {
       "version": 1,
@@ -155443,7 +155134,7 @@
     "id": "d9a05efd0a1703f4",
     "offer_kind": "financing",
     "offer_label": "financing",
-    "source_checked_at": "2026-12-22T14:53:25.457477+00:00",
+    "source_checked_at": "2026-12-23T14:45:25.309144+00:00",
     "source_file_updated_at": "2026-10-08T14:39:50Z",
     "terms": {
       "version": 1,
@@ -155630,7 +155321,7 @@
     "id": "c5ecd80afcae22c1",
     "offer_kind": "base",
     "offer_label": "base",
-    "source_checked_at": "2026-12-22T14:53:24.966049+00:00",
+    "source_checked_at": "2026-12-23T14:45:24.093434+00:00",
     "source_file_updated_at": "2026-10-08T14:39:50Z",
     "terms": {
       "version": 1,
@@ -155698,7 +155389,7 @@
     "id": "16d506920084762b",
     "offer_kind": "financing",
     "offer_label": "financing",
-    "source_checked_at": "2026-12-22T14:53:24.966074+00:00",
+    "source_checked_at": "2026-12-23T14:45:24.093506+00:00",
     "source_file_updated_at": "2026-10-08T14:39:50Z",
     "terms": {
       "version": 1,
@@ -155760,7 +155451,7 @@
     "id": "69df985c35cef209",
     "offer_kind": "base",
     "offer_label": "base",
-    "source_checked_at": "2026-12-22T14:53:24.262826+00:00",
+    "source_checked_at": "2026-12-23T14:45:23.128426+00:00",
     "source_file_updated_at": "2026-10-08T14:39:50Z",
     "terms": {
       "version": 1,
@@ -155829,7 +155520,7 @@
     "id": "5e3fbd5923b349d5",
     "offer_kind": "financing",
     "offer_label": "financing",
-    "source_checked_at": "2026-12-22T14:53:24.262853+00:00",
+    "source_checked_at": "2026-12-23T14:45:23.128456+00:00",
     "source_file_updated_at": "2026-10-08T14:39:50Z",
     "terms": {
       "version": 1,
@@ -164344,7 +164035,7 @@
     "original_source_text": "",
     "source_verification": "official_document",
     "id": "3b9d7240e72fa28c",
-    "source_checked_at": "2026-12-22T14:53:22.634085+00:00",
+    "source_checked_at": "2026-12-23T14:45:21.139472+00:00",
     "source_file_updated_at": "2026-11-24T19:07:11Z",
     "terms": {
       "version": 1,
@@ -164406,7 +164097,7 @@
     "original_source_text": "",
     "source_verification": "official_document",
     "id": "bb45c1ae4a33c58f",
-    "source_checked_at": "2026-12-22T14:53:22.634081+00:00",
+    "source_checked_at": "2026-12-23T14:45:21.139468+00:00",
     "source_file_updated_at": "2026-11-24T19:07:11Z",
     "terms": {
       "version": 1,
@@ -164471,7 +164162,7 @@
     "original_source_text": "",
     "source_verification": "official_document",
     "id": "429364a6f0ca746a",
-    "source_checked_at": "2026-12-22T14:53:22.634077+00:00",
+    "source_checked_at": "2026-12-23T14:45:21.139462+00:00",
     "source_file_updated_at": "2026-11-24T19:07:11Z",
     "terms": {
       "version": 1,
@@ -165141,7 +164832,7 @@
     "id": "a7b949f13e49e5b0",
     "offer_kind": "base",
     "offer_label": "base",
-    "source_checked_at": "2026-12-22T14:53:25.457482+00:00",
+    "source_checked_at": "2026-12-23T14:45:25.309153+00:00",
     "source_file_updated_at": "2026-10-08T14:39:50Z",
     "terms": {
       "version": 1,
@@ -165281,7 +164972,7 @@
     "original_source_text": "",
     "source_verification": "official_document",
     "id": "a8640f695e6666cb",
-    "source_checked_at": "2026-12-22T14:53:22.634075+00:00",
+    "source_checked_at": "2026-12-23T14:45:21.139459+00:00",
     "source_file_updated_at": "2026-11-24T19:07:11Z",
     "terms": {
       "version": 1,
@@ -165416,7 +165107,7 @@
     "original_source_text": "",
     "source_verification": "official_document",
     "id": "e5ccf83e338869e1",
-    "source_checked_at": "2026-12-22T14:53:22.634079+00:00",
+    "source_checked_at": "2026-12-23T14:45:21.139465+00:00",
     "source_file_updated_at": "2026-11-24T19:07:11Z",
     "terms": {
       "version": 1,
@@ -165481,7 +165172,7 @@
     "original_source_text": "",
     "source_verification": "official_document",
     "id": "33ce97745f1a32b4",
-    "source_checked_at": "2026-12-22T14:53:22.634078+00:00",
+    "source_checked_at": "2026-12-23T14:45:21.139463+00:00",
     "source_file_updated_at": "2026-11-24T19:07:11Z",
     "terms": {
       "version": 1,
@@ -165548,7 +165239,7 @@
     "original_source_text": "",
     "source_verification": "official_document",
     "id": "adf5bc3eb1fc7e00",
-    "source_checked_at": "2026-12-22T14:53:22.634058+00:00",
+    "source_checked_at": "2026-12-23T14:45:21.139433+00:00",
     "source_file_updated_at": "2026-11-24T19:07:11Z",
     "terms": {
       "version": 1,
@@ -165748,7 +165439,7 @@
     "original_source_text": "",
     "source_verification": "official_document",
     "id": "54a91ea9e6cf7029",
-    "source_checked_at": "2026-12-22T14:53:22.634087+00:00",
+    "source_checked_at": "2026-12-23T14:45:21.139476+00:00",
     "source_file_updated_at": "2026-11-24T19:07:11Z",
     "terms": {
       "version": 1,
@@ -165927,7 +165618,7 @@
     "original_source_text": "",
     "source_verification": "official_document",
     "id": "7cc59425003c2f58",
-    "source_checked_at": "2026-12-22T14:53:22.634080+00:00",
+    "source_checked_at": "2026-12-23T14:45:21.139467+00:00",
     "source_file_updated_at": "2026-11-24T19:07:11Z",
     "terms": {
       "version": 1,
@@ -166513,7 +166204,7 @@
     "original_source_text": "",
     "source_verification": "official_document",
     "id": "01621a30f042c5c9",
-    "source_checked_at": "2026-12-22T14:53:22.634086+00:00",
+    "source_checked_at": "2026-12-23T14:45:21.139474+00:00",
     "source_file_updated_at": "2026-11-24T19:07:11Z",
     "terms": {
       "version": 1,
@@ -176686,7 +176377,7 @@
     "id": "ae9a3adc116e96fd",
     "offer_kind": "financing",
     "offer_label": "financing",
-    "source_checked_at": "2026-12-22T14:53:27.581139+00:00",
+    "source_checked_at": "2026-12-23T14:45:27.160638+00:00",
     "source_file_updated_at": "2026-10-08T14:39:50Z",
     "terms": {
       "version": 1,
@@ -178426,7 +178117,7 @@
     "id": "6ae11ebb03bfffa6",
     "offer_kind": "base",
     "offer_label": "base",
-    "source_checked_at": "2026-12-22T14:53:26.702159+00:00",
+    "source_checked_at": "2026-12-23T14:45:26.596062+00:00",
     "source_file_updated_at": "2026-10-30T14:21:05-03:00",
     "terms": {
       "version": 1,

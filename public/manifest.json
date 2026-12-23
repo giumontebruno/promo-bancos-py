@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T15:04:53.192984+00:00",
-  "promotion_count": 4530,
+  "generated_at": "2026-12-23T14:57:18.653946+00:00",
+  "promotion_count": 4526,
   "banks": [
     "Atlas",
     "BNF",
@@ -90,7 +90,6 @@
     "Inmuebles",
     "Instituciones Educativas",
     "Itaú Personal Bank",
-    "Joyas",
     "Joyerías",
     "Jugueterías",
     "Katuete",
@@ -1410,8 +1409,6 @@
     "86328ecbc29316b9": "18ee707db8f25df2",
     "901da3d3735c0586": "8b9bcdaa7e1a7a8c",
     "acb847e0444f994d": "98870a251c0e86b0",
-    "5be761a00c26eee0": "cb504f0645c23bb9",
-    "64e525851130356d": "212dc96ffa193e97",
     "817073ae844aa943": "d2b00a19a3046ca8",
     "696de894ea530ba2": "6b15bb44df1c81cc",
     "ceddc53c71bf54bb": "0f0305cebd995af2",
@@ -1807,7 +1804,9 @@
     "92123a05ae227620": "edefbc3b78bc9a61",
     "112d24f302b101e5": "d6671e1813178371",
     "8d9f20eda917a838": "9015a0aef18883be",
-    "ae6b5d935d90d2f0": "57ec6497a05d9fc2"
+    "ae6b5d935d90d2f0": "09993855b27052f7",
+    "d70ba6f32e9a8624": "c70cf43bdf8155cb",
+    "57ec6497a05d9fc2": "09993855b27052f7"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {
@@ -5407,6 +5406,55 @@
       "merchant_name": "Koala",
       "source_url": "https://www.bancoatlas.com.py/web/beneficios",
       "last_known_ends_on": null
+    },
+    "8837d62a9b90cc72": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Miércoles Plus",
+      "source_url": "https://www.bancoatlas.com.py/web//Mi%C3%A9rcoles%20Plus%20Diciembre.jpg",
+      "last_known_ends_on": "2026-12-23"
+    },
+    "8e62a8c58750156e": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Joolz Aniversario",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "2cfb9cd8678d662c": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "BOX Mayorista",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "cb504f0645c23bb9": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "BURGER KING",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-burger-king-3.pdf",
+      "last_known_ends_on": "2027-05-31"
+    },
+    "212dc96ffa193e97": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "BURGER KING",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-burger-king-3.pdf",
+      "last_known_ends_on": "2027-05-31"
+    },
+    "b3c655e8e4df321c": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "CLUB DE LOS CONDENADOS",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20CLUB%20DE%20LOS%20CONDENADOS%202.pdf",
+      "last_known_ends_on": "2027-03-31"
+    },
+    "9f852ff826a56fe5": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "CLUB DE LOS CONDENADOS",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20CLUB%20DE%20LOS%20CONDENADOS%202.pdf",
+      "last_known_ends_on": "2027-03-31"
     }
   },
   "schema_version": 2

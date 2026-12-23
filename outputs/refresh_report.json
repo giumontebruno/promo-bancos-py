@@ -1,5 +1,5 @@
 {
-  "completed_at": "2026-12-22T15:04:53.708939+00:00",
+  "completed_at": "2026-12-23T14:57:19.300555+00:00",
   "failed_sources": [
     "GNB",
     "Familiar",
@@ -7,7 +7,6 @@
     "Itaú",
     "BNF",
     "Continental",
-    "Atlas",
     "Coop. Universitaria",
     "Basa",
     "Interfisa",
@@ -21,10 +20,10 @@
     "Sudameris": {
       "status": "partial",
       "records": 390,
-      "attempted_at": "2026-12-22T14:53:31.835669+00:00",
+      "attempted_at": "2026-12-23T14:45:32.260206+00:00",
       "checked_at": "2026-10-08T14:33:07.837064+00:00",
       "retrieval_status": "fetched",
-      "last_successful_fetch_at": "2026-12-22T14:53:31.835669+00:00",
+      "last_successful_fetch_at": "2026-12-23T14:45:32.260206+00:00",
       "pending_records": 327,
       "pending_items": 21,
       "pending_items_semantics": "largest_report_count_not_deduplicated_total",
@@ -42,7 +41,7 @@
     "Itaú": {
       "status": "failed",
       "records": 477,
-      "attempted_at": "2026-12-22T14:55:46.702296+00:00",
+      "attempted_at": "2026-12-23T14:47:51.014202+00:00",
       "checked_at": "2026-10-17T02:07:38.378271+00:00",
       "retrieval_status": "failed",
       "last_successful_fetch_at": "2026-12-17T14:14:00.249681+00:00",
@@ -63,7 +62,7 @@
     "BNF": {
       "status": "failed",
       "records": 65,
-      "attempted_at": "2026-12-22T14:55:50.944550+00:00",
+      "attempted_at": "2026-12-23T14:47:53.839327+00:00",
       "checked_at": "2026-11-30T20:16:00.132271+00:00",
       "retrieval_status": "failed",
       "last_successful_fetch_at": "2026-11-30T20:16:00.132271+00:00",
@@ -86,7 +85,7 @@
     "Continental": {
       "status": "failed",
       "records": 820,
-      "attempted_at": "2026-12-22T14:56:09.048793+00:00",
+      "attempted_at": "2026-12-23T14:48:15.872396+00:00",
       "checked_at": "2026-11-30T20:59:18.933026+00:00",
       "retrieval_status": "failed",
       "last_successful_fetch_at": "2026-11-30T20:59:18.933026+00:00",
@@ -105,13 +104,13 @@
       "exit_code": 1
     },
     "Atlas": {
-      "status": "failed",
+      "status": "fetched",
       "records": 40,
-      "attempted_at": "2026-12-22T14:56:19.486341+00:00",
-      "checked_at": "2026-11-30T20:16:03.976312+00:00",
-      "retrieval_status": "failed",
-      "last_successful_fetch_at": "2026-12-21T16:48:37.470146+00:00",
-      "pending_records": 1,
+      "attempted_at": "2026-12-23T14:48:19.549276+00:00",
+      "checked_at": "2026-12-23T14:48:19.549276+00:00",
+      "retrieval_status": "fetched",
+      "last_successful_fetch_at": "2026-12-23T14:48:19.549276+00:00",
+      "pending_records": 0,
       "pending_items": 0,
       "pending_items_semantics": "largest_report_count_not_deduplicated_total",
       "pending_counts_by_report": {
@@ -120,18 +119,15 @@
         "import_issues": 0
       },
       "evidence_paths": [],
-      "coverage_complete": false,
-      "error_type": "CalledProcessError",
-      "failed_step": "scrapers/extract_atlas.py",
-      "exit_code": 1
+      "coverage_complete": true
     },
     "Coop. Universitaria": {
       "status": "partial",
       "records": 70,
-      "attempted_at": "2026-12-22T14:57:48.474114+00:00",
+      "attempted_at": "2026-12-23T14:49:28.935411+00:00",
       "checked_at": "2026-10-30T15:54:02.018269+00:00",
       "retrieval_status": "fetched",
-      "last_successful_fetch_at": "2026-12-22T14:57:48.474114+00:00",
+      "last_successful_fetch_at": "2026-12-23T14:49:28.935411+00:00",
       "pending_records": 0,
       "pending_items": 10,
       "pending_items_semantics": "largest_report_count_not_deduplicated_total",
@@ -149,7 +145,7 @@
     "ueno bank": {
       "status": "failed",
       "records": 338,
-      "attempted_at": "2026-12-22T15:04:47.555579+00:00",
+      "attempted_at": "2026-12-23T14:57:08.979033+00:00",
       "checked_at": "2026-11-30T20:27:49.298022+00:00",
       "retrieval_status": "failed",
       "last_successful_fetch_at": "2026-11-30T20:27:49.298022+00:00",
@@ -174,7 +170,7 @@
     "Familiar": {
       "status": "failed",
       "records": 420,
-      "attempted_at": "2026-12-22T14:52:55.417594+00:00",
+      "attempted_at": "2026-12-23T14:44:53.248405+00:00",
       "checked_at": "2026-10-30T15:46:38.443850+00:00",
       "retrieval_status": "failed",
       "last_successful_fetch_at": "2026-11-27T17:24:50.641410+00:00",
@@ -197,7 +193,7 @@
     "GNB": {
       "status": "failed",
       "records": 283,
-      "attempted_at": "2026-12-22T14:52:55.099858+00:00",
+      "attempted_at": "2026-12-23T14:44:52.829076+00:00",
       "checked_at": "2026-10-26T14:04:23.468427+00:00",
       "retrieval_status": "failed",
       "last_successful_fetch_at": "2026-10-26T14:04:23.468427+00:00",
@@ -238,15 +234,15 @@
     "Basa": {
       "status": "partial",
       "records": 66,
-      "attempted_at": "2026-12-22T15:01:59.850812+00:00",
+      "attempted_at": "2026-12-23T14:54:18.373478+00:00",
       "checked_at": null,
       "retrieval_status": "partial",
       "last_successful_fetch_at": "2026-12-15T03:42:14.309121+00:00",
       "pending_records": 0,
-      "pending_items": 161,
+      "pending_items": 163,
       "pending_items_semantics": "largest_report_count_not_deduplicated_total",
       "pending_counts_by_report": {
-        "pending": 161,
+        "pending": 163,
         "skipped": 0,
         "import_issues": 0
       },
@@ -255,25 +251,25 @@
       ],
       "coverage_complete": false,
       "discovered": 227,
-      "fetched": 220,
-      "fetch_errors": 7,
+      "fetched": 218,
+      "fetch_errors": 9,
       "cache_replay": false,
-      "retained_rows": 0,
-      "retained_documents": 0,
+      "retained_rows": 2,
+      "retained_documents": 2,
       "retention_max_hours": 72
     },
     "Interfisa": {
       "status": "partial",
-      "records": 215,
-      "attempted_at": "2026-12-22T15:04:22.791403+00:00",
+      "records": 211,
+      "attempted_at": "2026-12-23T14:56:43.474274+00:00",
       "checked_at": null,
-      "retrieval_status": "fetched",
+      "retrieval_status": "partial",
       "last_successful_fetch_at": "2026-12-22T15:04:22.791403+00:00",
       "pending_records": 53,
-      "pending_items": 347,
+      "pending_items": 351,
       "pending_items_semantics": "largest_report_count_not_deduplicated_total",
       "pending_counts_by_report": {
-        "pending": 347,
+        "pending": 351,
         "skipped": 0,
         "import_issues": 0
       },
@@ -281,9 +277,9 @@
         "outputs/interfisa_source_meta.json"
       ],
       "coverage_complete": false,
-      "discovered": 398,
-      "fetched": 398,
-      "fetch_errors": 0,
+      "discovered": 400,
+      "fetched": 397,
+      "fetch_errors": 3,
       "cache_replay": false,
       "retained_rows": 0,
       "retained_documents": 0,
@@ -292,7 +288,7 @@
     "Bancop": {
       "status": "failed",
       "records": 42,
-      "attempted_at": "2026-12-22T15:04:23.716815+00:00",
+      "attempted_at": "2026-12-23T14:56:44.358080+00:00",
       "checked_at": null,
       "retrieval_status": "failed",
       "last_successful_fetch_at": "2026-12-21T16:54:45.005795+00:00",
@@ -317,10 +313,10 @@
     "Solar": {
       "status": "partial",
       "records": 48,
-      "attempted_at": "2026-12-22T15:04:45.316927+00:00",
+      "attempted_at": "2026-12-23T14:57:06.586132+00:00",
       "checked_at": null,
       "retrieval_status": "fetched",
-      "last_successful_fetch_at": "2026-12-22T15:04:45.316927+00:00",
+      "last_successful_fetch_at": "2026-12-23T14:57:06.586132+00:00",
       "pending_records": 0,
       "pending_items": 15,
       "pending_items_semantics": "largest_report_count_not_deduplicated_total",
@@ -339,7 +335,7 @@
     "Zeta": {
       "status": "blocked",
       "records": 0,
-      "attempted_at": "2026-12-22T15:04:47.235915+00:00",
+      "attempted_at": "2026-12-23T14:57:08.559125+00:00",
       "checked_at": null,
       "retrieval_status": "blocked",
       "last_successful_fetch_at": null,

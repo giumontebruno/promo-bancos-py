@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T15:04:53.192984+00:00",
-  "input_count": 3275,
-  "promotion_count": 4530,
+  "generated_at": "2026-12-23T14:57:18.653946+00:00",
+  "input_count": 3271,
+  "promotion_count": 4526,
   "duplicates_removed": -1255,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
@@ -1246,8 +1246,6 @@
     "86328ecbc29316b9": "18ee707db8f25df2",
     "901da3d3735c0586": "8b9bcdaa7e1a7a8c",
     "acb847e0444f994d": "98870a251c0e86b0",
-    "5be761a00c26eee0": "cb504f0645c23bb9",
-    "64e525851130356d": "212dc96ffa193e97",
     "817073ae844aa943": "d2b00a19a3046ca8",
     "696de894ea530ba2": "6b15bb44df1c81cc",
     "ceddc53c71bf54bb": "0f0305cebd995af2",
@@ -1643,7 +1641,9 @@
     "92123a05ae227620": "edefbc3b78bc9a61",
     "112d24f302b101e5": "d6671e1813178371",
     "8d9f20eda917a838": "9015a0aef18883be",
-    "ae6b5d935d90d2f0": "57ec6497a05d9fc2"
+    "ae6b5d935d90d2f0": "09993855b27052f7",
+    "d70ba6f32e9a8624": "c70cf43bdf8155cb",
+    "57ec6497a05d9fc2": "09993855b27052f7"
   },
   "by_bank": {
     "Atlas": 65,
@@ -1654,33 +1654,24 @@
     "Coop. Universitaria": 83,
     "Familiar": 420,
     "GNB": 579,
-    "Interfisa": 227,
+    "Interfisa": 223,
     "Itaú": 789,
     "Solar": 51,
     "Sudameris": 395,
     "ueno bank": 696
   },
   "issue_counts": {
-    "source_verification_pending": 393,
-    "limits_unconfirmed": 473,
-    "validity_unconfirmed": 54,
+    "limits_unconfirmed": 472,
+    "validity_unconfirmed": 52,
     "multiple_purchase_limits": 342,
     "source_amount_conflict": 21,
     "multiple_refund_limits": 195,
+    "source_verification_pending": 392,
     "conflicting_dates": 1
   },
   "review_queue": [
     {
-      "id": "8837d62a9b90cc72",
-      "bank": "Atlas",
-      "merchant": "Miércoles Plus",
-      "issues": [
-        "source_verification_pending"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web//Mi%C3%A9rcoles%20Plus%20Diciembre.jpg"
-    },
-    {
-      "id": "d70ba6f32e9a8624",
+      "id": "c70cf43bdf8155cb",
       "bank": "Atlas",
       "merchant": "Universidades",
       "issues": [
@@ -1829,16 +1820,6 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
-      "id": "8e62a8c58750156e",
-      "bank": "Atlas",
-      "merchant": "Joolz Aniversario",
-      "issues": [
-        "validity_unconfirmed",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
       "id": "5ebf48334c328f46",
       "bank": "Atlas",
       "merchant": "Artemera",
@@ -1852,15 +1833,6 @@
       "id": "dd57615188aaaac1",
       "bank": "Atlas",
       "merchant": "Sfera",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "2cfb9cd8678d662c",
-      "bank": "Atlas",
-      "merchant": "BOX Mayorista",
       "issues": [
         "validity_unconfirmed"
       ],
@@ -3914,14 +3886,14 @@
       "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797617948.pdf"
     },
     {
-      "id": "57ec6497a05d9fc2",
+      "id": "09993855b27052f7",
       "bank": "Coop. Universitaria",
       "merchant": "ARK GYM - ARK GYM MARISCAL",
       "issues": [
         "validity_unconfirmed",
         "limits_unconfirmed"
       ],
-      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797853880.pdf"
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797963764.pdf"
     },
     {
       "id": "e007fa2cca116af3",

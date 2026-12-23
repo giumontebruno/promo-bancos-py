@@ -55,7 +55,7 @@ Total de beneficios verificados: 70
 
 | Comercio/Promoción | Beneficio | Día | Vigencia | Bases |
 |---|---|---|---|---|
-| ARK GYM - ARK GYM MARISCAL | 10% de reintegro | Todos los días | Vigencia Desde el 11 de diciembre de 2026 hasta el 28 febrero de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797853880.pdf) |
+| ARK GYM - ARK GYM MARISCAL | 10% de reintegro | Todos los días | Vigencia Desde el 11 de diciembre de 2026 hasta el 28 febrero de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1797963764.pdf) |
 
 ## Hoteles
 

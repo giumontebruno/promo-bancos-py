@@ -8,7 +8,7 @@ Total de beneficios: 40
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
-| Miércoles Plus | 20% de descuento; +20% de reintegr; 3 cuotas sin intereses | 23 de diciembre | Desde 2026-12-23 hasta 2026-12-23 |
+| Mariscal - Miércoles Plus | 20% de descuento; +20% de reintegr; 3 cuotas sin intereses | 23 de diciembre | Desde 2026-12-23 hasta 2026-12-23 |
 | Prepaga Joven | 20% de reintegro; En tiendas adheridas: | Todos los días | Válido exclusivamente para compras realizadas con tarjeta de crédito Prepaga Joven Atlas, a través del POS de la Red Infonet. Tope de compra mensual Gs. 1.000.000 acumulado en locales adheridos. Vigente a partir del 20 d |
 
 ## Educación
@@ -16,7 +16,7 @@ Total de beneficios: 40
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
 | Anualidad Escolar | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas deberá solicitarse al momento del pago en caja, válido para compras a partir de Gs. 10.000.000 y transacciones realizadas a través de POS de la red Infonet. Vigente desde el 1 de octubre del 2026 ha |
-| Universidades | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas se solicita en caja, hasta 12 cuotas sin intereses para compras a partir de Gs. 200.000 a través del POS de la Red Infonet en comercios adheridos a los rubros mencionados. Beneficio exclusivo para c |
+| Universidades | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas se solicita en caja, hasta 12 cuotas sin intereses para compras a partir de Gs. 1.000.000 a través del POS de la Red Infonet en comercios adheridos a los rubros mencionados. Beneficio exclusivo para |
 
 ## Gastronomía
 
@@ -55,26 +55,21 @@ Total de beneficios: 40
 | Renová tu Hogar | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas se solicita en caja, hasta 12 cuotas sin intereses para compras a partir de Gs. 1.000.000 a través del POS de la Red Infonet en comercios adheridos a los rubros mencionados. Beneficio exclusivo para |
 | SUEÑOLAR | 18 Cuotas sin intereses | Todos los días | La cantidad de cuotas se solicita en caja para compras a partir de Gs. 1.000.000 y transacciones realizadas a través del POS de la red Infonet. Válido todos los días hasta el 31 de diciembre en las tiendas Sueñolar y tie |
 
-## Joyas
-
-| Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
-|---|---|---|---|
-| Joolz Aniversario | 35% de reintegro; 12 cuotas sin intereses | 21 de diciembre | La cantidad de cuotas debe ser solicitada en caja para compras a partir de Gs. 200.000 y transacciones realizadas a través del POS de la Red Infonet (Bancard). Tope de compra por cuenta de tarjeta Gs. 1.500.000 para TC S |
-
 ## Moda
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
 | Artemera | 25% de reintegro; 20% de reintegro; 3 Cuotas sin intereses | 21 al 23 de diciembre | La cantidad de cuotas debe ser solicitada en la caja y es válido solo para compras a partir de Gs. 200.000 y transacciones realizadas por el POS de la red Infonet. Se excluyen las tarjetas prepago, corporativas, gourmet  |
 | H&M | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas se solicita en caja para compras a partir de Gs. 1.000.000 para compras realizadas a través del POS de la Red Infonet .Válido para las sucursales de Paseo La Galería, Distrito Perseverancia y su E-  |
+| Hugo Boss delSol | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 22 al 24 de diciembre | Tope de compra Gs. 5.000.000 por cuenta de tarjeta para los locales SAX y Hugo Boss en delSol Shopping. La cantidad de cuotas debe ser solicitado en caja para compras a partir de Gs. 200.000 y transacciones realizadas a  |
 | Miércoles Mariscal | 20% de descuento; Hasta 3 cuotas sin intereses | Todos los Miércoles | El descuento se realiza en caja. Aplica para tiendas adheridas a la promoción y pagos realizados a través del POS de la Red Infonet. La cantidad de cuotas se solicita en caja, hasta 3 cuotas sin intereses para compras a  |
+| SAX delSol | 25% de reintegro; 20% reintegro; 12 cuotas sin intereses | 22 al 24 de diciembre | Tope de compra Gs. 5.000.000 por cuenta de tarjeta para los locales SAX y Hugo Boss en delSol Shopping. La cantidad de cuotas debe ser solicitado en caja para compras a partir de Gs. 200.000 y transacciones realizadas a  |
 | Sfera | 20% de reintegro; Exclusivo para pagos con QR; 12 cuotas sin intereses | Todos los Sábados | Valido para la tienda Sfera de Distrito Perseverancia. Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 para las tarjetas de crédito Visa Infinite, Visa Signature, Mastercard Black, Visa Clásica y Visa Oro. P |
 
 ## Supermercados
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
-| BOX Mayorista | 20% de reintegro | Tercer Lunes del mes | Tope de compra mensual acumulado por cuenta de tarjeta Gs. 1.000.000 para todas las tarjetas de crédito. Las transacciones deben ser realizadas a través del POS de la Red Infonet. Beneficio exclusivo para consumo persona |
 | Delimarket | 20% de reintegro; 15% de reintegro | Todos los Sábados | Tope de compra acumulado por cuenta de tarjeta Gs. 2.000.000 para tarjetas de crédito delSol Atlas Visa Signature, Gs. 1.500.000 para tarjetas de crédito delSol Atlas Visa Clásica. Aplica para compras realizadas a través |
 | Supermercados | 20% de reintegro | Todos los Viernes | Mínimo de compra para todas las afinidades Gs. 200.000.Tope de compra mensual acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Mastercard Black y Visa Signature y Gs. 700.000 para tar |
 | Supermercados | 15% de reintegro | Todos los Viernes | Mínimo de compra para todas las afinidades Gs. 200.000.Tope de compra mensual acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Mastercard Black y Visa Signature y Gs. 700.000 para tar |
