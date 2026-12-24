@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T14:57:18.653946+00:00",
-  "promotion_count": 4526,
+  "generated_at": "2026-12-24T14:55:45.975070+00:00",
+  "promotion_count": 4529,
   "banks": [
     "Atlas",
     "BNF",
@@ -5428,33 +5428,19 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios",
       "last_known_ends_on": null
     },
-    "cb504f0645c23bb9": {
+    "b7c2cef1917f3a65": {
       "reason": "not_in_current_sources",
-      "bank": "Interfisa",
-      "merchant_name": "BURGER KING",
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-burger-king-3.pdf",
-      "last_known_ends_on": "2027-05-31"
+      "bank": "Atlas",
+      "merchant_name": "DG Market",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
     },
-    "212dc96ffa193e97": {
+    "5ebf48334c328f46": {
       "reason": "not_in_current_sources",
-      "bank": "Interfisa",
-      "merchant_name": "BURGER KING",
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-burger-king-3.pdf",
-      "last_known_ends_on": "2027-05-31"
-    },
-    "b3c655e8e4df321c": {
-      "reason": "not_in_current_sources",
-      "bank": "Interfisa",
-      "merchant_name": "CLUB DE LOS CONDENADOS",
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20CLUB%20DE%20LOS%20CONDENADOS%202.pdf",
-      "last_known_ends_on": "2027-03-31"
-    },
-    "9f852ff826a56fe5": {
-      "reason": "not_in_current_sources",
-      "bank": "Interfisa",
-      "merchant_name": "CLUB DE LOS CONDENADOS",
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20CLUB%20DE%20LOS%20CONDENADOS%202.pdf",
-      "last_known_ends_on": "2027-03-31"
+      "bank": "Atlas",
+      "merchant_name": "Artemera",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
     }
   },
   "schema_version": 2

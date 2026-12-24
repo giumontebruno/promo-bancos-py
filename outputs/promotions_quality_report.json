@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-23T14:57:18.653946+00:00",
+  "generated_at": "2026-12-24T14:55:45.975070+00:00",
   "input_count": 3271,
-  "promotion_count": 4526,
-  "duplicates_removed": -1255,
+  "promotion_count": 4529,
+  "duplicates_removed": -1258,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -1646,7 +1646,7 @@
     "57ec6497a05d9fc2": "09993855b27052f7"
   },
   "by_bank": {
-    "Atlas": 65,
+    "Atlas": 63,
     "BNF": 142,
     "Bancop": 44,
     "Basa": 66,
@@ -1654,19 +1654,19 @@
     "Coop. Universitaria": 83,
     "Familiar": 420,
     "GNB": 579,
-    "Interfisa": 223,
+    "Interfisa": 227,
     "Itaú": 789,
     "Solar": 51,
-    "Sudameris": 395,
+    "Sudameris": 396,
     "ueno bank": 696
   },
   "issue_counts": {
-    "limits_unconfirmed": 472,
-    "validity_unconfirmed": 52,
+    "limits_unconfirmed": 470,
+    "validity_unconfirmed": 51,
     "multiple_purchase_limits": 342,
     "source_amount_conflict": 21,
     "multiple_refund_limits": 195,
-    "source_verification_pending": 392,
+    "source_verification_pending": 393,
     "conflicting_dates": 1
   },
   "review_queue": [
@@ -1746,25 +1746,6 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
-      "id": "40d98bc3bef6abb2",
-      "bank": "Atlas",
-      "merchant": "Corazón de melón",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "b7c2cef1917f3a65",
-      "bank": "Atlas",
-      "merchant": "DG Market",
-      "issues": [
-        "validity_unconfirmed",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
       "id": "c518393e58fbd72c",
       "bank": "Atlas",
       "merchant": "Impuestos al día",
@@ -1779,15 +1760,6 @@
       "merchant": "Johnnie Walker",
       "issues": [
         "validity_unconfirmed",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "389a12a60df90cb4",
-      "bank": "Atlas",
-      "merchant": "TiquiLand",
-      "issues": [
         "limits_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
@@ -1816,16 +1788,6 @@
       "merchant": "SUEÑOLAR",
       "issues": [
         "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "5ebf48334c328f46",
-      "bank": "Atlas",
-      "merchant": "Artemera",
-      "issues": [
-        "validity_unconfirmed",
-        "limits_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
@@ -6234,6 +6196,16 @@
       "source_url": "https://www.sudameris.com.py/beneficios/destacado/708/detalle"
     },
     {
+      "id": "38920d5aedc6a862",
+      "bank": "Sudameris",
+      "merchant": "Biggie Farma",
+      "issues": [
+        "source_verification_pending",
+        "validity_unconfirmed"
+      ],
+      "source_url": "https://www.sudameris.com.py/personas/beneficios/biggie-farma"
+    },
+    {
       "id": "77573d320c740614",
       "bank": "Sudameris",
       "merchant": "Catedral",
@@ -9797,6 +9769,24 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.ueno.com.py/wp-content/uploads/2026/10/Beneficio-de-Reintegro-BLACK-VIAJES-_-NOV-2026v1.pdf"
+    },
+    {
+      "id": "40d98bc3bef6abb2",
+      "bank": "Atlas",
+      "merchant": "Corazón de melón",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "389a12a60df90cb4",
+      "bank": "Atlas",
+      "merchant": "TiquiLand",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
       "id": "73ff3489ddca6103",

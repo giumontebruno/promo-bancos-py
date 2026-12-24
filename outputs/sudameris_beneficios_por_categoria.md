@@ -1,6 +1,6 @@
 # Sudameris - beneficios por categoria
 
-Total de promociones: 390
+Total de promociones: 391
 
 ## Clubes
 
@@ -183,6 +183,7 @@ Total de promociones: 390
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
 | BIGGIE FARMA | 10%; 20%; Hasta 12 cuotas sin interés | primer Jueves; Solo el primer Jueves | • Desde el 01 de julio hasta el 01 de octubre 2026. • Solo el primer Jueves de cada mes: • 02 de julio. • 06 de agosto. • 03 de septiembre. • 01 de octubre. |
+| Biggie Farma | 20%; Hasta 12 cuotas sin interés | No especificado | • 24 de diciembre 2026. |
 | Catedral | 10%; 25%; hasta 12 cuotas sin intereses | Todos los lunes | Desde el 01 de julio hasta el 31 de diciembre 2026. |
 | Catedral | Hasta 25% de descuento en caja en todos los productos | Lunes | Desde 2026-07-01 hasta 2026-12-31 |
 | Catedral | 25% de descuento en caja en medicamentos nacionales y preparados magistrales | Lunes | Desde 2026-07-01 hasta 2026-12-31 |
