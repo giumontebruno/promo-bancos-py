@@ -2,7 +2,7 @@
 
 Fuente: https://www.bancoatlas.com.py/web/beneficios
 
-Total de beneficios: 35
+Total de beneficios: 33
 
 ## Bienestar
 
@@ -56,9 +56,7 @@ Total de beneficios: 35
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
 | H&M | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas se solicita en caja para compras a partir de Gs. 1.000.000 para compras realizadas a través del POS de la Red Infonet .Válido para las sucursales de Paseo La Galería, Distrito Perseverancia y su E-  |
-| Hugo Boss delSol | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 22 al 24 de diciembre | Tope de compra Gs. 5.000.000 por cuenta de tarjeta para los locales SAX y Hugo Boss en delSol Shopping. La cantidad de cuotas debe ser solicitado en caja para compras a partir de Gs. 200.000 y transacciones realizadas a  |
 | Miércoles Mariscal | 20% de descuento; Hasta 3 cuotas sin intereses | Todos los Miércoles | El descuento se realiza en caja. Aplica para tiendas adheridas a la promoción y pagos realizados a través del POS de la Red Infonet. La cantidad de cuotas se solicita en caja, hasta 3 cuotas sin intereses para compras a  |
-| SAX delSol | 25% de reintegro; 20% reintegro; 12 cuotas sin intereses | 22 al 24 de diciembre | Tope de compra Gs. 5.000.000 por cuenta de tarjeta para los locales SAX y Hugo Boss en delSol Shopping. La cantidad de cuotas debe ser solicitado en caja para compras a partir de Gs. 200.000 y transacciones realizadas a  |
 | Sfera | 20% de reintegro; Exclusivo para pagos con QR; 12 cuotas sin intereses | Todos los Sábados | Valido para la tienda Sfera de Distrito Perseverancia. Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 para las tarjetas de crédito Visa Infinite, Visa Signature, Mastercard Black, Visa Clásica y Visa Oro. P |
 
 ## Supermercados

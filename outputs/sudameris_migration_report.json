@@ -1,20 +1,10 @@
 {
-  "checked_at": "2026-12-24T14:45:24.175745+00:00",
-  "campaigns": 68,
+  "checked_at": "2026-12-25T14:38:26.350143+00:00",
+  "campaigns": 60,
   "failures": [
-    {
-      "campaign": "PURO VERANO 2026 - 2027",
-      "url": "https://www.sudameris.com.py/personas/beneficios/temporada-verano-2026-2027",
-      "reason": "No quantified benefit on official page; retained in staging only"
-    },
     {
       "campaign": "FIN DE AÑO 2026",
       "url": "https://www.sudameris.com.py/personas/beneficios/fin-de-ano-2026",
-      "reason": "No quantified benefit on official page; retained in staging only"
-    },
-    {
-      "campaign": "FIN DE AÑO 2026 – DISTRITO PERSEVERANCIA",
-      "url": "https://www.sudameris.com.py/personas/beneficios/fin-de-ano-2026-distrito-perseverancia",
       "reason": "No quantified benefit on official page; retained in staging only"
     },
     {
