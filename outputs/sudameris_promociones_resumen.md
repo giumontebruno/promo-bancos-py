@@ -2,7 +2,7 @@
 
 Extraidas desde https://www.sudameris.com.py/personas/beneficios
 
-Total: 60
+Total: 59
 
 | Banco | Comercio/Promocion | Vigencia | Beneficios | URL |
 |---|---|---|---|---|
@@ -53,7 +53,6 @@ Total: 60
 | Sudameris | REAL SUPERMERCADOS | Desde el 01 de julio hasta el 31 de diciembre 2026. | • 20% de reintegro directo pagando con tarjetas de crédito de Sudameris. • Hasta 12 cuotas sin interés Solo el primer viernes de cada mes: • 03 de julio. • 07 de agosto. • 04 de septiembre. • 02 de octubre. • 06 de novie | https://www.sudameris.com.py/beneficios/destacado/483/detalle |
 | Sudameris | Bodega Boutique | • Del 5 de noviembre 2026 al 28 de febrero 2027. | • Jueves a domingos. • Del 5 de noviembre 2026 al 28 de febrero 2027. • 20% de reintegro directo con tarjetas de crédito de Sudameris. | https://www.sudameris.com.py/personas/beneficios/bodega-boutique |
 | Sudameris | Compras en el Exterior | Todos los días hasta el 31 de diciembre del 2026. | 6 cuotas sin interés | https://www.sudameris.com.py/personas/beneficios/compras-en-el-exterior |
-| Sudameris | CHEF’S KITCHEN | Desde el 28 de agosto hasta el 26 de diciembre 2026. | Viernes y sábados • 20% de reintegro directo pagando con tarjetas de crédito. • 25% de reintegro directo pagando con tarjetas de crédito MasterCard Black y Visa Infinite. | https://www.sudameris.com.py/beneficios/destacado/738/detalle |
 | Sudameris | Biggie Express | Desde el 01 de julio hasta el 31 de diciembre 2026 | • El 01 de cada mes. | https://www.sudameris.com.py/personas/beneficios/biggie-express |
 | Sudameris | TARJETAS EMPRESARIALES | Desde el 01 de enero hasta el 31 de diciembre de 2026. | • Todos los días. | https://www.sudameris.com.py/beneficios/destacado/742/detalle |
 | Sudameris | CLUB PORVENIR GUAIREÑO | Todos los días desde el 21 de mayo 2024 al 15 de marzo 2027 | Beneficios en Club Porvenir Guaireño: 10% de reintegro en cuotas sociales mediante débito automático y hasta 12 cuotas sin intereses con Tarjetas de Crédito Sudameris. | https://www.sudameris.com.py/beneficios/destacado/451/detalle |

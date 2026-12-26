@@ -2,7 +2,7 @@
 
 Fuente: https://www.bancoatlas.com.py/web/beneficios
 
-Total de beneficios: 33
+Total de beneficios: 32
 
 ## Bienestar
 
@@ -41,7 +41,6 @@ Total de beneficios: 33
 | Impuestos al día | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas se solicita en caja, hasta 12 cuotas sin intereses para compras a partir de Gs. 1.000.000 a través del POS de la Red Infonet en comercios adheridos a los rubros mencionados. Beneficio exclusivo para |
 | Johnnie Walker | 25% de reintegro; 20% de reintegro; 12 cuotas sin intereses | 23 al 31 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 2.000.000 para TC Visa Infinite y Gs. 1.000.000 para TC MasterCard Black, Visa Signature, Oro y Clásicas. Válido para transacciones realizadas a través del POS de la Red |
 | L'uomo | 6 cuotas sin intereses | Todos los días | Desde 2026-06-01 hasta 2026-12-31 |
-| Pinedo Shopping | 20% de descuento; 3 cuotas sin intereses | Todos los viernes | El descuento se realiza en caja. La cantidad de cuotas se solicita en caja, hasta 3 cuotas sin intereses para compras a partir de Gs. 200.000 a través del POS de la Red Infonet. Aplica para tiendas adheridas a la promoci |
 | delSol | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas debe ser solicitada en caja para compras a partir de Gs. 200.000 y transacciones realizadas a través del POS de la red Infonet. Promoción válida todos los días para tarjetas afinidad delSol en todos |
 
 ## Hogar

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T14:45:50.491210+00:00",
-  "promotion_count": 4529,
+  "generated_at": "2026-12-26T14:10:15.806020+00:00",
+  "promotion_count": 4528,
   "banks": [
     "Atlas",
     "BNF",
@@ -5441,6 +5441,13 @@
       "merchant_name": "Artemera",
       "source_url": "https://www.bancoatlas.com.py/web/beneficios",
       "last_known_ends_on": null
+    },
+    "e5e058339b15df8e": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Pinedo Shopping",
+      "source_url": "https://www.bancoatlas.com.py/web/Tiendas%20adheridas%20Pinedo.jpg",
+      "last_known_ends_on": "2027-02-26"
     }
   },
   "schema_version": 2
