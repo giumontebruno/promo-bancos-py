@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26T14:10:15.806020+00:00",
-  "input_count": 3268,
+  "generated_at": "2026-12-27T14:29:40.560147+00:00",
+  "input_count": 3265,
   "promotion_count": 4528,
-  "duplicates_removed": -1260,
+  "duplicates_removed": -1263,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -1680,15 +1680,6 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
-      "id": "961ac08764510df9",
-      "bank": "Atlas",
-      "merchant": "Beneficios gastronómicos",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web//Restaurantes%20adheridos%20oct.jpg"
-    },
-    {
       "id": "bbca9c1b1ccde9ac",
       "bank": "Atlas",
       "merchant": "Delicias de Juju",
@@ -1716,15 +1707,6 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "eac8290daab7da6e",
-      "bank": "Atlas",
-      "merchant": "Beneficios Spa y Peluquerías",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/Spa%20y%20Peluqueria%20adheridas.png"
     },
     {
       "id": "db55a22446d824b0",
@@ -1797,15 +1779,6 @@
       "merchant": "Sfera",
       "issues": [
         "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "452dc4accc34f4fc",
-      "bank": "Atlas",
-      "merchant": "Delimarket",
-      "issues": [
-        "limits_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
@@ -9769,6 +9742,33 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.ueno.com.py/wp-content/uploads/2026/10/Beneficio-de-Reintegro-BLACK-VIAJES-_-NOV-2026v1.pdf"
+    },
+    {
+      "id": "961ac08764510df9",
+      "bank": "Atlas",
+      "merchant": "Beneficios gastronómicos",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web//Restaurantes%20adheridos%20oct.jpg"
+    },
+    {
+      "id": "eac8290daab7da6e",
+      "bank": "Atlas",
+      "merchant": "Beneficios Spa y Peluquerías",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/Spa%20y%20Peluqueria%20adheridas.png"
+    },
+    {
+      "id": "452dc4accc34f4fc",
+      "bank": "Atlas",
+      "merchant": "Delimarket",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
       "id": "40d98bc3bef6abb2",

@@ -2,7 +2,7 @@
 
 Fuente: https://www.bancoatlas.com.py/web/beneficios
 
-Total de beneficios: 32
+Total de beneficios: 29
 
 ## Bienestar
 
@@ -22,7 +22,6 @@ Total de beneficios: 32
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
 | AgroShopping | 20% de reintegro | Todos los Martes | Tope de compra por cuenta de tarjeta Gs. 500.000. Promo válida para compras realizadas a través del POS de la red infonet en stands adheridos. Vigente todos los martes, del 1 de septiembre al 29 de diciembre del 2026. Be |
-| Beneficios gastronómicos | 25% de reintegro; 20% de reintegro | Viernes y Sábados | Tope de compra acumulado por cuenta de tarjeta Gs. 2.000.000 para tarjetas de crédito Visa Infinite, Gs. 1.000.000 para tarjeta Visa Signature y Mastercard Black y Gs. 500.000 para tarjetas de crédito Visa Clásica y Visa |
 | Delicias de Juju | 25% de reintegro | Todos los días | Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Visa Signature y Mastercard Black. Las transacciones deben ser realizadas a través del POS de la Red Infonet. Beneficio |
 | Gastro Mariscal | 20% de reintegro | Lunes a Viernes | Mínimo de compra Gs. 50.000. Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Gs. 800.000 para tarjetas de crédito Mastercard Black, Gs. 500.000 para tarjetas de crédit |
 | Restaurantes Brasil y Uruguay | 20% de reintegro | Del 15 de diciembre del 2026 al 15 de febrero del 2027 | Tope de compra acumulado por cuenta de tarjeta Gs. 5.000.000 para tarjetas Visa Infinite, Gs. 4.000.000 para tarjetas MasterCard Black y Visa Signature y Gs. 3.000.000 para tarjetas Visa Oro y Visa Clásicas en el conjunt |
@@ -32,7 +31,6 @@ Total de beneficios: 32
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
-| Beneficios Spa y Peluquerías | 25% de reintegro; 20% de reintegro | Todos los Sábados | Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjeta de crédito Visa Infinite, Gs. 800.000 para tarjetas de crédito Visa Signature y Mastercard Black y Gs. 500.000 para tarjetas de crédito Clásica y  |
 | Biggie - Promo Verano | 25% de reintegro; 20% de reintegro | del 5 de diciembre al 14 de febrero | Monto mínimo de compra Gs. 50.000. Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Gs. 800.000 para tarjetas Visa Signature y Mastercard Black y Gs. 400.000 para tarje |
 | Biggie Farma | 20% de descuento; +10% de reintegro | Todos los Lunes | Monto mínimo de compra Gs. 50.000.Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Visa Signature y Mastercard Black, Gs. 500.000 para tarjetas de crédito Clásica y Oro |
 | Bodega Boutique | 25% de reintegro; 20% de reintegro | 29 y 30 de diciembre | Tope de compra acumulado por cuenta de tarjeta Gs. 2.500.000 para TC Visa Infinite y Gs. 2.000.000 para TC Visa Signature, Mastercard Black, Visa Clásica y Visa Oro. Válido para transacciones realizadas a través del POS  |
@@ -62,7 +60,6 @@ Total de beneficios: 32
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
-| Delimarket | 20% de reintegro; 15% de reintegro | Todos los Sábados | Tope de compra acumulado por cuenta de tarjeta Gs. 2.000.000 para tarjetas de crédito delSol Atlas Visa Signature, Gs. 1.500.000 para tarjetas de crédito delSol Atlas Visa Clásica. Aplica para compras realizadas a través |
 | Supermercados | 20% de reintegro | Todos los Viernes | Mínimo de compra para todas las afinidades Gs. 200.000.Tope de compra mensual acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Mastercard Black y Visa Signature y Gs. 700.000 para tar |
 | Supermercados | 15% de reintegro | Todos los Viernes | Mínimo de compra para todas las afinidades Gs. 200.000.Tope de compra mensual acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Mastercard Black y Visa Signature y Gs. 700.000 para tar |
 | Supermercados - Promo Verano | 20% de reintegro; 15% de reintegro | 5 de diciembre al 14 de febrero | Mínimo de compra para todas las afinidades Gs. 150.000.Tope de compra mensual acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Gs. 800.000 para Mastercard Black y Visa Signature y Gs. |
