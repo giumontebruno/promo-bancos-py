@@ -2,7 +2,7 @@
 
 Fuente: https://www.itau.com.py/beneficios
 
-Total de beneficios: 553
+Total de beneficios: 554
 
 ## Alemania Cell
 
@@ -61,6 +61,7 @@ Total de beneficios: 553
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
 | El Mundo del Asado | 10 Cuotas sin intereses 20 % Hasta; Tenes 15% de ahorro con todas las tarjetas de crédito + 5% con las tarjetas de crédito Personal Bank y hasta 10 cuotas sin intereses | No especificado | 2026-06-05 hasta 2027-01-31 |
+| Festa | 20 %; Tenes 20% de ahorro. | No especificado | 2026-01-01 hasta 2027-01-31 |
 
 ## H&M
 

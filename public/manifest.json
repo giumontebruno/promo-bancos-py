@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T04:04:45.189320+00:00",
-  "promotion_count": 4795,
+  "generated_at": "2026-12-28T17:50:51.291613+00:00",
+  "promotion_count": 4805,
   "banks": [
     "Atlas",
     "BNF",
@@ -79,6 +79,7 @@
     "Hogar",
     "Hogar y construcción",
     "Hogar y tecnología",
+    "Hotel",
     "Hoteles",
     "Hoteles y gastronomía",
     "Indumentaria",
@@ -2154,7 +2155,8 @@
     "5f0bf70114c20206": "869693024ca8f92d",
     "59763a7398592a56": "7169755bedef5f56",
     "334a4c57e0b45eaf": "c7ca98d4ce3e02e5",
-    "5147e83072002785": "f013429681793001"
+    "5147e83072002785": "f013429681793001",
+    "8f681222885b27df": "45d06f494a88bd07"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {
@@ -5831,6 +5833,34 @@
       "merchant_name": "PedidosYa",
       "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=15252&c=31289",
       "last_known_ends_on": "2026-12-31"
+    },
+    "930abd70993658be": {
+      "reason": "not_in_current_sources",
+      "bank": "Continental",
+      "merchant_name": "Churrasquería García",
+      "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1",
+      "last_known_ends_on": "2027-10-25"
+    },
+    "f8d9e22adfad4084": {
+      "reason": "not_in_current_sources",
+      "bank": "Continental",
+      "merchant_name": "Churrasquería García",
+      "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1",
+      "last_known_ends_on": "2027-10-25"
+    },
+    "58206f24927dc40c": {
+      "reason": "not_in_current_sources",
+      "bank": "Continental",
+      "merchant_name": "Kelita Supermarket - Miércoles de Supermercados",
+      "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1",
+      "last_known_ends_on": "2027-06-30"
+    },
+    "e43f0892c12c19fe": {
+      "reason": "not_in_current_sources",
+      "bank": "Continental",
+      "merchant_name": "Guns Urban Wear.",
+      "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1",
+      "last_known_ends_on": "2027-12-23"
     }
   },
   "schema_version": 2

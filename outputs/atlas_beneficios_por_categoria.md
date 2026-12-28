@@ -2,7 +2,7 @@
 
 Fuente: https://www.bancoatlas.com.py/web/beneficios
 
-Total de beneficios: 29
+Total de beneficios: 30
 
 ## Bienestar
 
@@ -68,6 +68,7 @@ Total de beneficios: 29
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
+| Nissei | Hasta 50% de descuento; +20% de reintegro; 12 cuotas sin intereses | Del 28 de diciembre al 10 de enero | Tope de compra acumulado por cuenta de tarjeta Gs.2.000.000 para TC Infinite, Gs. 1.500.000 para TC Visa Signature y Mastercard Black y Gs. 800.000 con TC Visa Clásica y Oro. La cantidad de cuotas se solicita en caja par |
 | Tecnología a tu alcance | 12 cuotas sin intereses | Todos los días | La cantidad de cuotas se solicita en caja, hasta 12 cuotas sin intereses para compras a partir de Gs. 1.000.000 a través del POS de la Red Infonet en comercios adheridos a los rubros mencionados. Beneficio exclusivo para |
 
 ## Vehículo
