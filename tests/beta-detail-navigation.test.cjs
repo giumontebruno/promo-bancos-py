@@ -80,9 +80,9 @@ test('stale selection and injection strings cannot create a route',()=>{
  const c=context();c.state.locations=[{...branch,qa_hold:true}];c.detailLocationState={promo,selectedKey:c.getPlaceGroupKey(branch)};c.render=()=>{throw Error('must not open map');};c.openDetailMap();
  const unsafe={...branch,name:'<img src=x onerror=alert(1)>',address:'<script>bad</script>'};const html=c.renderDetailDestination({places:[unsafe],selectedKey:c.getPlaceGroupKey(unsafe)});assert.doesNotMatch(html,/<img|<script>/);assert.match(html,/&lt;script>/);
 });
-test('Ajos is not assigned an arbitrary branch from the real catalog',()=>{
+test('Historical Ajos offer is not assigned an arbitrary branch from the current map',()=>{
  const c=context();const promos=JSON.parse(fs.readFileSync('public/promotions.json','utf8'));const data=JSON.parse(fs.readFileSync('public/locations.json','utf8'));c.state.locations=Array.isArray(data)?data:data.locations;
- const ajos=promos.find(p=>p.id==='27d2e79d2dc2d30b');assert.ok(ajos);assert.equal(c.getDetailPlaces(ajos).length,0);
+ const ajos=promos.find(p=>p.id==='27d2e79d2dc2d30b')||JSON.parse(fs.readFileSync('tests/fixtures/historical-ajos-20261227.json','utf8'));assert.equal(ajos.id,'27d2e79d2dc2d30b');assert.equal(c.getDetailPlaces(ajos).length,0);
 });
 test('keyboard/native branch change updates links without opening a map or external page',()=>{
  const c=context();const node={};c.detailLocationState={places:[branch],selectedKey:''};let handler;c.els.dialogContent={addEventListener:(type,fn)=>handler=fn,querySelector:()=>node};

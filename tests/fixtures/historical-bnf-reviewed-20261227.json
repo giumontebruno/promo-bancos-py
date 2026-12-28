@@ -1,0 +1,3203 @@
+[
+  {
+    "id": "d34d7a1008686a34",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Estaciones_de_Servicio_2026_OCT_4d8595ce5f.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-28",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), el cual aplica de forma conjunta a locales participantes en la promoción del rubro: ESTACIONES DE SERVICIO"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito será de Gs. 200.000, el cual aplica al conjunto de estaciones de servicio adheridas a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "59ec30d50131fb35",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Estaciones_de_Servicio_2026_OCT_4d8595ce5f.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-28",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), el cual aplica de forma conjunta a locales participantes en la promoción del rubro: ESTACIONES DE SERVICIO"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito será de Gs. 200.000, el cual aplica al conjunto de estaciones de servicio adheridas a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "b54fe092f25f2f7c",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Estaciones_de_Servicio_2026_OCT_4d8595ce5f.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-28",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), el cual aplica de forma conjunta a locales participantes en la promoción del rubro: ESTACIONES DE SERVICIO"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito será de Gs. 200.000, el cual aplica al conjunto de estaciones de servicio adheridas a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de la App “COPETROL VAMOS” en estaciones de servicios seleccionadas, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "c43dcda6b5b18b47",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Estaciones_de_Servicio_2026_OCT_4d8595ce5f.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-28",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), el cual aplica de forma conjunta a locales participantes en la promoción del rubro: ESTACIONES DE SERVICIO"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito será de Gs. 200.000, el cual aplica al conjunto de estaciones de servicio adheridas a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "0e8cf5ee262d3f87",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Estaciones_de_Servicio_2026_OCT_4d8595ce5f.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-28",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), el cual aplica de forma conjunta a locales participantes en la promoción del rubro: ESTACIONES DE SERVICIO"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito será de Gs. 200.000, el cual aplica al conjunto de estaciones de servicio adheridas a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "bd2254e3f8f89b41",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Farmacias_2026_OCT_984395888b.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-26",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por tarjeta de crédito Gs. 1.000.000, el cual aplica al conjunto de locales adheridos de: ASISMED DRUGSTORE, FARMACIAS CATEDRAL, FARMACIA VICENTE SCAVONE, FARMACENTER, FARMA KOKE (Concepción) y FARMACIA SANTA VICTORIA (Villarrica)"
+        },
+        {
+          "kind": "refund",
+          "amount": 100000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito será de Gs. 100.000, el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Para las cadenas con presencia en múltiples localidades, el tope no se multiplicará por sucursal, sino que se unificará bajo el mismo sello comercial",
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "10% reintegro"
+  },
+  {
+    "id": "bd2254e3f8f89b41-4b95294e",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Farmacias_2026_OCT_984395888b.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-26",
+      "conflicting_dates": false,
+      "limits": [],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [],
+      "additional": [],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "12 cuotas sin intereses"
+  },
+  {
+    "id": "ff137faf60e26e24",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Farmacias_2026_OCT_984395888b.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-26",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por tarjeta de crédito Gs. 1.000.000, el cual aplica al conjunto de locales adheridos de: ASISMED DRUGSTORE, FARMACIAS CATEDRAL, FARMACIA VICENTE SCAVONE, FARMACENTER, FARMA KOKE (Concepción) y FARMACIA SANTA VICTORIA (Villarrica)"
+        },
+        {
+          "kind": "refund",
+          "amount": 100000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito será de Gs. 100.000, el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Para las cadenas con presencia en múltiples localidades, el tope no se multiplicará por sucursal, sino que se unificará bajo el mismo sello comercial",
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "10% reintegro"
+  },
+  {
+    "id": "ff137faf60e26e24-fb4a43ca",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Farmacias_2026_OCT_984395888b.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-26",
+      "conflicting_dates": false,
+      "limits": [],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [],
+      "additional": [],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "12 cuotas sin intereses"
+  },
+  {
+    "id": "fff06c1bdd0c75f5",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Farmacias_2026_OCT_984395888b.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-26",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por tarjeta de crédito Gs. 1.000.000, el cual aplica al conjunto de locales adheridos de: ASISMED DRUGSTORE, FARMACIAS CATEDRAL, FARMACIA VICENTE SCAVONE, FARMACENTER, FARMA KOKE (Concepción) y FARMACIA SANTA VICTORIA (Villarrica)"
+        },
+        {
+          "kind": "refund",
+          "amount": 100000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito será de Gs. 100.000, el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Para las cadenas con presencia en múltiples localidades, el tope no se multiplicará por sucursal, sino que se unificará bajo el mismo sello comercial",
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "10% reintegro"
+  },
+  {
+    "id": "fff06c1bdd0c75f5-b44596db",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Farmacias_2026_OCT_984395888b.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-26",
+      "conflicting_dates": false,
+      "limits": [],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [],
+      "additional": [],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "12 cuotas sin intereses"
+  },
+  {
+    "id": "3b995036eda8f285",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Farmacias_2026_OCT_984395888b.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-26",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por tarjeta de crédito Gs. 1.000.000, el cual aplica al conjunto de locales adheridos de: ASISMED DRUGSTORE, FARMACIAS CATEDRAL, FARMACIA VICENTE SCAVONE, FARMACENTER, FARMA KOKE (Concepción) y FARMACIA SANTA VICTORIA (Villarrica)"
+        },
+        {
+          "kind": "refund",
+          "amount": 100000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito será de Gs. 100.000, el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Para las cadenas con presencia en múltiples localidades, el tope no se multiplicará por sucursal, sino que se unificará bajo el mismo sello comercial",
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "10% reintegro"
+  },
+  {
+    "id": "3b995036eda8f285-a645c1b4",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Farmacias_2026_OCT_984395888b.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-26",
+      "conflicting_dates": false,
+      "limits": [],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [],
+      "additional": [],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "12 cuotas sin intereses"
+  },
+  {
+    "id": "4adbe4b3f53f0ddf",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Farmacias_2026_OCT_984395888b.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-26",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por tarjeta de crédito Gs. 1.000.000, el cual aplica al conjunto de locales adheridos de: ASISMED DRUGSTORE, FARMACIAS CATEDRAL, FARMACIA VICENTE SCAVONE, FARMACENTER, FARMA KOKE (Concepción) y FARMACIA SANTA VICTORIA (Villarrica)"
+        },
+        {
+          "kind": "refund",
+          "amount": 100000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito será de Gs. 100.000, el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Para las cadenas con presencia en múltiples localidades, el tope no se multiplicará por sucursal, sino que se unificará bajo el mismo sello comercial",
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "10% reintegro"
+  },
+  {
+    "id": "4adbe4b3f53f0ddf-8fa38f09",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Farmacias_2026_OCT_984395888b.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-26",
+      "conflicting_dates": false,
+      "limits": [],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [],
+      "additional": [],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "12 cuotas sin intereses"
+  },
+  {
+    "id": "ea0bbfb211f95984",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Farmacias_2026_OCT_984395888b.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-26",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por tarjeta de crédito Gs. 1.000.000, el cual aplica al conjunto de locales adheridos de: ASISMED DRUGSTORE, FARMACIAS CATEDRAL, FARMACIA VICENTE SCAVONE, FARMACENTER, FARMA KOKE (Concepción) y FARMACIA SANTA VICTORIA (Villarrica)"
+        },
+        {
+          "kind": "refund",
+          "amount": 100000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito será de Gs. 100.000, el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Para las cadenas con presencia en múltiples localidades, el tope no se multiplicará por sucursal, sino que se unificará bajo el mismo sello comercial",
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "10% reintegro"
+  },
+  {
+    "id": "ea0bbfb211f95984-cf134d8f",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Farmacias_2026_OCT_984395888b.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-26",
+      "conflicting_dates": false,
+      "limits": [],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica, Oro y Platinum BNF"
+      ],
+      "exclusions": [],
+      "additional": [],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "12 cuotas sin intereses"
+  },
+  {
+    "id": "896de7bffb9bce58",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Frigorificos_2026_OCT_4204e066ab.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-30",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de Tarjetas Visa Clásica, Oro y Platinum, el cual aplica al conjunto de salones y puntos de venta adheridos al Rubro: Frigoríficos"
+        },
+        {
+          "kind": "refund",
+          "amount": 300000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Tope de reintegro máximo por cuenta de tarjeta de crédito Visa Oro y Platinum BNF Gs. 300.000 (guaraníes trescientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "896de7bffb9bce58-1fc80634",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Frigorificos_2026_OCT_4204e066ab.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-30",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de Tarjetas Visa Clásica, Oro y Platinum, el cual aplica al conjunto de salones y puntos de venta adheridos al Rubro: Frigoríficos"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Tope de reintegro máximo por cuenta de tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "41f18a27d2ea14dc",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Frigorificos_2026_OCT_4204e066ab.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-30",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de Tarjetas Visa Clásica, Oro y Platinum, el cual aplica al conjunto de salones y puntos de venta adheridos al Rubro: Frigoríficos"
+        },
+        {
+          "kind": "refund",
+          "amount": 300000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Tope de reintegro máximo por cuenta de tarjeta de crédito Visa Oro y Platinum BNF Gs. 300.000 (guaraníes trescientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "41f18a27d2ea14dc-7b402b51",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Frigorificos_2026_OCT_4204e066ab.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-30",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de Tarjetas Visa Clásica, Oro y Platinum, el cual aplica al conjunto de salones y puntos de venta adheridos al Rubro: Frigoríficos"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": null,
+          "evidence": "Tope de reintegro máximo por cuenta de tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "56557a2992fc18dd",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Mayoristas_2026_OCT_1_dc83942abc.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "56557a2992fc18dd-18ff8063",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Mayoristas_2026_OCT_1_dc83942abc.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 2000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 2.000.000 (guaraníes dos millones), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF, el cual aplica de forma conjunta a locales participantes en la promoción del rubro: Mayoristas"
+        },
+        {
+          "kind": "refund",
+          "amount": 600000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 600.000 (guaraníes seiscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "9653ad5fd2878c32",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Mayoristas_2026_OCT_1_dc83942abc.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "9653ad5fd2878c32-4ba11692",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Mayoristas_2026_OCT_1_dc83942abc.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 2000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 2.000.000 (guaraníes dos millones), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF, el cual aplica de forma conjunta a locales participantes en la promoción del rubro: Mayoristas"
+        },
+        {
+          "kind": "refund",
+          "amount": 600000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 600.000 (guaraníes seiscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "38a248136902a06b",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Mayoristas_2026_OCT_1_dc83942abc.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "38a248136902a06b-bd6fab39",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Mayoristas_2026_OCT_1_dc83942abc.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 2000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 2.000.000 (guaraníes dos millones), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF, el cual aplica de forma conjunta a locales participantes en la promoción del rubro: Mayoristas"
+        },
+        {
+          "kind": "refund",
+          "amount": 600000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 600.000 (guaraníes seiscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "56cd290bb43547ba",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Mayoristas_2026_OCT_1_dc83942abc.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "56cd290bb43547ba-b33583cc",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Mayoristas_2026_OCT_1_dc83942abc.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 2000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 2.000.000 (guaraníes dos millones), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF, el cual aplica de forma conjunta a locales participantes en la promoción del rubro: Mayoristas"
+        },
+        {
+          "kind": "refund",
+          "amount": 600000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 600.000 (guaraníes seiscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "92c124e841aedb17",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Mayoristas_2026_OCT_1_dc83942abc.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "92c124e841aedb17-5a446b6a",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Mayoristas_2026_OCT_1_dc83942abc.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-31",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 2000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 2.000.000 (guaraníes dos millones), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF, el cual aplica de forma conjunta a locales participantes en la promoción del rubro: Mayoristas"
+        },
+        {
+          "kind": "refund",
+          "amount": 600000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 600.000 (guaraníes seiscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "8dd27327e7d895d5",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "8dd27327e7d895d5-c29e4cc6",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "53f3400657b41e35",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "53f3400657b41e35-519d1e31",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "715a378779a05757",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "715a378779a05757-8ffef06a",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "16e3d50d528cb959",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "16e3d50d528cb959-fe35a3a1",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "e7e3adbc5c2e066a",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "e7e3adbc5c2e066a-dc389505",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "c8cf9116b5b7be08",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "c8cf9116b5b7be08-f3690628",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "de04d2b0dd06ae42",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "de04d2b0dd06ae42-b1dab444",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "37b656d604c86282",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "37b656d604c86282-6a29065d",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "8aeac92c0c41f161",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "8aeac92c0c41f161-73643034",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "53301f2102787ec4",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "53301f2102787ec4-5c71c1d9",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "9a2f15344977f3e5",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "9a2f15344977f3e5-5129d309",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "2e765ad628e2a9a3",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "2e765ad628e2a9a3-19d68ad2",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "2765dd349f2a0729",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "2765dd349f2a0729-25a27bb5",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "0b1ce18d8fed3eed",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "0b1ce18d8fed3eed-b9f7741e",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "c363775cad9ae67b",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "c363775cad9ae67b-1a3ce080",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "e371de5c6fe93496",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "e371de5c6fe93496-c02d2a18",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "862ac4bf1f1c5ba7",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "862ac4bf1f1c5ba7-00ebd175",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "c503e64f22e2d641",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "c503e64f22e2d641-5fddc8a9",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "c4493ca61fca5f45",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "c4493ca61fca5f45-09eeddfd",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "c9c3fecfaf9686cc",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "c9c3fecfaf9686cc-63349d42",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "88a468afc49ca7f2",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "88a468afc49ca7f2-eaab6316",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "3ba2db538d4d96b9",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "3ba2db538d4d96b9-686aec29",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  },
+  {
+    "id": "df43987c78ab0694",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1500000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.500.000 (guaraníes un millón quinientos mil), para clientes poseedores de tarjetas de crédito Visa Oro y Platinum BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 450000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Oro y Platinum BNF Gs. 450.000 (guaraníes cuatrocientos cincuenta mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Oro y Platinum BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "30% reintegro"
+  },
+  {
+    "id": "df43987c78ab0694-18b827ac",
+    "bank": "BNF",
+    "source_url": "https://www.bnf.gov.py/uploads/Promocion_Reintegro_Supermercados_2026_OCT_46a1fa453e.pdf",
+    "terms": {
+      "version": 1,
+      "starts_on": null,
+      "ends_on": "2026-10-29",
+      "conflicting_dates": false,
+      "limits": [
+        {
+          "kind": "purchase",
+          "amount": 1000000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de compra mensual por cuenta de tarjeta de crédito (incluye titular y adicionales) Gs. 1.000.000 (guaraníes un millón), para clientes poseedores de tarjetas de crédito Visa Clásica BNF"
+        },
+        {
+          "kind": "refund",
+          "amount": 200000,
+          "currency": "PYG",
+          "period": "mensual",
+          "evidence": "Tope de reintegro máximo mensual por tarjeta de crédito Visa Clásica BNF Gs. 200.000 (guaraníes doscientos mil), el cual aplica al conjunto de locales adheridos a la promoción"
+        }
+      ],
+      "cards": [
+        "Tarjetas de crédito Visa Clásica BNF"
+      ],
+      "exclusions": [
+        "Se excluyen del beneficio los pagos realizados con tarjetas de débito",
+        "Se excluyen expresamente las compras que sean financiadas o realizadas en cuotas",
+        "No aplica a transacciones efectuadas mediante otras procesadoras tales como Dinelco, Cabal, Pagopar, entre otras)",
+        "Se excluyen de la promoción las compras realizadas en plataformas digitales ajenas a la marca (PedidosYa, Monchis, Pedile a Charly, Gu, etc"
+      ],
+      "additional": [
+        "Aplica única y exclusivamente a compras realizadas con tarjetas de crédito Visa BNF a través del POS de Bancard (Red Infonet), en locales adheridos a la promoción",
+        "Las compras a través de App PLUB y web ecommerce según disponibilidad del comercio, única y exclusivamente realizadas vía VPOS Bancard (Red Infonet)",
+        "Acreditación del reintegro: hasta 10 días hábiles."
+      ],
+      "issues": [],
+      "status": "parsed"
+    },
+    "benefit_summary": "20% reintegro"
+  }
+]

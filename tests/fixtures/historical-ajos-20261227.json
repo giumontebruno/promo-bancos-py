@@ -1,0 +1,57 @@
+{
+  "bank": "Itaú",
+  "category": "Coronel Oviedo",
+  "merchant_name": "Ajos la tienda",
+  "merchant_locations_or_group": "",
+  "benefit_summary": "20% 6 Cuotas sin intereses; 20% de reintegro y hasta 6 cuotas sin intereses.",
+  "benefit_type": "reintegro",
+  "percentages": [
+    "20%"
+  ],
+  "promotion_days": [
+    "jueves",
+    "viernes",
+    "sábado"
+  ],
+  "month_days": [],
+  "last_days_of_month": 0,
+  "ordinal_weekdays": [],
+  "day_text": "Aplica jueves, viernes y sábado",
+  "validity": "2025-08-18 hasta 2026-12-31",
+  "source_period_end": "",
+  "caps_and_minimums": "",
+  "level_rules": "",
+  "level_benefits": [],
+  "special_flags": [],
+  "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16609&c=31003",
+  "source_page_url": "https://www.itau.com.py/beneficios2/Detalle?b=16609&c=31003",
+  "raw_detail": "Hasta el 31 de diciembre de 2026. Pagando con tus tarjetas de crédito Itaú. Tenes 20% de reintegro y hasta 6 cuotas sin intereses. Aplica jueves, viernes y sábado. Tope de reintegro por rubro, por mes, por cuenta Gs. 1.000.000.",
+  "source_warning": "",
+  "verified_cards": "",
+  "original_source_text": "",
+  "id": "27d2e79d2dc2d30b",
+  "source_checked_at": "2026-10-17T02:07:38.378271+00:00",
+  "source_file_updated_at": "2026-10-30T14:21:05-03:00",
+  "terms": {
+    "version": 1,
+    "starts_on": null,
+    "ends_on": "2026-12-31",
+    "conflicting_dates": false,
+    "limits": [
+      {
+        "kind": "refund",
+        "amount": 1000000,
+        "currency": "PYG",
+        "period": "mensual",
+        "evidence": "Tope de reintegro por rubro, por mes, por cuenta Gs. 1.000.000."
+      }
+    ],
+    "cards": [
+      "Tarjetas de crédito Itaú"
+    ],
+    "exclusions": [],
+    "additional": [],
+    "issues": [],
+    "status": "parsed"
+  }
+}

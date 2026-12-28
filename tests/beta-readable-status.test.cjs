@@ -8,7 +8,8 @@ test('consumer beta has no operational diagnostics panel or dropdown',()=>{
 });
 test('operational source evidence stays available outside the consumer UI',()=>{
  const health=JSON.parse(read('public/source_status.json'));assert.ok(Object.keys(health).length);
- for(const entry of Object.values(health))assert.ok(['fetched','failed','partial','blocked'].includes(entry.status));
+ const suspended=JSON.parse(read('public/promotion-suspensions.json')).banks;
+ for(const [bank,entry] of Object.entries(health)){assert.ok(['fetched','failed','partial','blocked','suspended'].includes(entry.status));if(entry.status==='suspended'){assert.ok(suspended.includes(bank));assert.equal(entry.coverage_complete,false);} }
  assert.ok(read('scripts/publication-snapshot.mjs').includes('source_status.json'));
 });
 test('per-promotion uncertainty and financial safeguards are not hidden with diagnostics',()=>{
