@@ -203,6 +203,37 @@ def segment_row(row):
     return result
 
 
+def validated_merchant(item):
+    """Recover an absent display name only when two official fields agree.
+
+    On 2026-12-27 the source returned merchant ID 1950 with nombre=null,
+    but both its description heading and logo name say Supermercado Fernheim.
+    Never infer a merchant from a logo alone, an arbitrary mention in the
+    conditions, or a partially populated response; those still fail the
+    whole refresh to protect prior verified records.
+    """
+    if not isinstance(item, dict) or not item.get("id"):
+        raise IncompletePayload("Continental returned an invalid merchant catalog; preserving previous export.")
+    name = item.get("nombre")
+    if isinstance(name, str) and name.strip():
+        return item
+    logo = item.get("logo")
+    description = item.get("descripcion")
+    if name is not None and not (isinstance(name, str) and not name.strip()):
+        raise IncompletePayload("Continental returned an invalid merchant name; preserving previous export.")
+    if isinstance(logo, dict) and isinstance(logo.get("name"), str) and isinstance(description, str):
+        # Only the opening heading has the campaign identity. Markdown/HTML
+        # styling is removed without including later mentions or qualifiers.
+        heading = clean(description.splitlines()[0]) if description.splitlines() else ""
+        match = re.fullmatch(
+            r"(?:Todos los días|Los (?:lunes|martes|miércoles|miercoles|jueves|viernes|sábados|sabados|domingos)),\s+en\s+(.+?)\.?$", heading, re.I
+        )
+        logo_name = clean(logo['name'])
+        if match and logo_name and match.group(1).casefold() == logo_name.casefold():
+            return {**item, "nombre": logo_name}
+    raise IncompletePayload("Continental returned an unidentified merchant; preserving previous export.")
+
+
 def load_merchants():
     def read():
         response = requests.get(API, timeout=(10, 30))
@@ -211,11 +242,9 @@ def load_merchants():
             merchants = response.json()
         except requests.exceptions.JSONDecodeError as error:
             raise IncompletePayload("Continental did not return usable JSON; preserving previous export.") from error
-        if not isinstance(merchants, list) or not merchants or not all(
-            isinstance(item, dict) and item.get("id") and item.get("nombre") for item in merchants
-        ):
+        if not isinstance(merchants, list) or not merchants:
             raise IncompletePayload("Continental returned an invalid merchant catalog; preserving previous export.")
-        return merchants
+        return [validated_merchant(item) for item in merchants]
 
     return load_with_retry(read)
 

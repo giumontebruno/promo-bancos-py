@@ -8,6 +8,7 @@ import hashlib
 import io
 import json
 import re
+import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timezone, timedelta
 from pathlib import Path
@@ -52,6 +53,19 @@ def download(url, page):
                 chunks.append(chunk)
             return b''.join(chunks)
     raise ValueError('Too many redirects')
+
+
+def download_basa_document(url, page):
+    """Retry a transient transport failure once; not HTTP or validation errors."""
+    try:
+        return download(url, page)
+    except (requests.Timeout, requests.ConnectionError) as exc:
+        # Certificate/proxy failures are configuration/access problems, not a
+        # reason to retry against the bank.
+        if isinstance(exc, (requests.exceptions.SSLError, requests.exceptions.ProxyError)):
+            raise
+        time.sleep(1)
+        return download(url, page)
 
 
 def document_provenance(url, blob, cache_path=None):
@@ -211,7 +225,8 @@ def run(bank, page, parser, *, cache=None, html=None, today=None):
         try:
             official_url(item['url'], page)
             path = cache / (item['key'] + '.pdf') if cache else None
-            blob = path.read_bytes() if path and path.exists() else download(item['url'], page)
+            fetch_document = download_basa_document if bank == 'basa' else download
+            blob = path.read_bytes() if path and path.exists() else fetch_document(item['url'], page)
             if len(blob) > MAX_BYTES:
                 raise ValueError('Document exceeds byte budget')
             provenance = document_provenance(item['url'], blob, path if path and path.exists() else None)
@@ -236,7 +251,7 @@ def run(bank, page, parser, *, cache=None, html=None, today=None):
                     item['retrieval_error'] = state
                     return item, retained, 'retained_transient_failure'
             return item, [], state
-    # The index is finite. Three concurrent requests; no recursion, logins or retries.
+    # The index is finite. Three concurrent requests; Basa transport-only retry once.
     rows, states = [], []
     with ThreadPoolExecutor(max_workers=3) as pool:
         for item, published, state in pool.map(get, items):

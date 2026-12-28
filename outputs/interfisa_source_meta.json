@@ -7,15 +7,15 @@
   "unique_documents": 401,
   "fetched": 401,
   "fetched_records": 401,
-  "published_rows": 215,
-  "published_documents": 98,
+  "published_rows": 217,
+  "published_documents": 99,
   "native_text_documents": 401,
   "fetch_errors": 0,
   "retained_rows": 0,
   "retained_documents": 0,
   "retention_max_hours": 0,
   "expired": 2,
-  "pending": 350,
+  "pending": 349,
   "documents": [
     {
       "name": "INTERPUNTOS",
@@ -1597,11 +1597,11 @@
       "category": "Gastronomia",
       "key": "55385142d472faf5",
       "sha256": "4d086fd3cd757172b7b218d16f5b9ffe896fb7ce93214a0d060aeb9ab9cf61e5",
-      "fetched_at": "2026-12-27T14:27:47.679949+00:00",
+      "fetched_at": "2026-12-28T03:57:42.165551+00:00",
       "retrieval": "live",
       "native_text_sha256": "ce9a76b51e994f1d69624b31ec1ba30e03929d670c1e7b2681a8606eccd1ae62",
-      "state": "review_required: additional or unsupported validity conditions",
-      "published_rows": 0
+      "state": "published",
+      "published_rows": 2
     },
     {
       "name": "LA CAROLINA - CDE",
@@ -5232,7 +5232,7 @@
     }
   ],
   "published_unconfirmed_rows": 53,
-  "published_confirmed_rows": 162,
+  "published_confirmed_rows": 164,
   "status": "partial",
   "authoritative_export": false
 }

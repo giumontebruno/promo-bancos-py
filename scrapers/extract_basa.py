@@ -34,7 +34,7 @@ def parse(item, text, today):
                 record = row('Basa', {**item, 'name': merchant}, text, scope['benefit'], scope['cards'],
                              scope.get('day', review['day']), date.fromisoformat(start) if start else None,
                              end, caps, scope['key'], review['category'], detail=detail)
-                record['Tipo de beneficio verificado'] = 'reintegro'
+                record['Tipo de beneficio verificado'] = scope.get('benefit_type', 'reintegro')
                 rows.append(record)
         return rows, 'published_partial: nationwide financing scope not mapped' if review['name'] == 'HOTELES' else 'published'
     value = clean(text)

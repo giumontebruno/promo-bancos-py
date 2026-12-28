@@ -2,6 +2,8 @@ import csv
 import json
 import re
 import unittest
+from datetime import date
+from unittest.mock import patch
 from pathlib import Path
 from scrapers.familiar_offers import split_offers
 from scrapers.build_familiar_table import convert
@@ -9,6 +11,15 @@ from promo_backend.normalize import normalize_row
 from promo_backend.quality import deduplicate
 
 ROOT = Path(__file__).resolve().parents[1]
+
+def convert_at_snapshot(record, snapshot):
+    class SnapshotDate(date):
+        @classmethod
+        def today(cls):
+            return date.fromisoformat(snapshot[:10])
+    with patch('scrapers.build_familiar_table.date', SnapshotDate):
+        return convert(record)
+
 
 class FamiliarOfferTests(unittest.TestCase):
     @classmethod
@@ -18,7 +29,7 @@ class FamiliarOfferTests(unittest.TestCase):
         cls.rows = {}
         for record in records:
             try:
-                row = convert(record)
+                row = convert_at_snapshot(record, '2026-10-30')
                 cls.rows[row['Comercio']] = row
             except ValueError:
                 continue
@@ -116,11 +127,12 @@ class FamiliarOfferTests(unittest.TestCase):
 
     def test_all_supported_rows_normalize_and_have_stable_ids(self):
         count=0
-        records = json.loads((ROOT / 'outputs/familiar_extraction_review.json').read_text())['records']
+        captured = json.loads((ROOT / 'outputs/familiar_extraction_review.json').read_text())
+        records = captured['records']
         current_rows = {}
         for record in records:
             try:
-                row = convert(record)
+                row = convert_at_snapshot(record, captured['checked_at'])
                 current_rows[row['Comercio']] = row
             except ValueError:
                 continue

@@ -262,6 +262,12 @@ def apply_result(item, result):
 
 
 def main():
+    if LIMIT == 0:
+        save_json(ROOT / "outputs/google_enrichment_report.json", {"attempted": 0, "matched": 0,
+                  "review_count": 0, "request_failed": False, "skipped": "zero_lookup_budget",
+                  "updated_at": datetime.now(timezone.utc).isoformat()})
+        print("Google enrichment skipped: zero lookup budget.")
+        return
     if not GOOGLE_KEY:
         raise RuntimeError("GOOGLE_MAPS_BACKEND_API_KEY is not set; location enrichment was not performed.")
     payload = load_json(LOCATIONS_JSON, {})

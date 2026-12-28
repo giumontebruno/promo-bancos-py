@@ -470,7 +470,7 @@ Total de promociones: 391
 | Copemarket | 20% de reintegro en locales adheridos | Todos los días | Desde 2026-07-01 hasta 2026-12-31 |
 | Copemarket | 25% de reintegro en locales adheridos | Todos los días | Desde 2026-07-01 hasta 2026-12-31 |
 | Frigomas - Paseo Miraflores | 25% de reintegro directo | Viernes | Desde 2026-08-07 hasta 2026-12-25 |
-| LUISITO | 20% de reintegro | Martes | Desde 2026-05-26 hasta 2026-11-30 |
+| LUISITO | 20% de reintegro directo en extracto | Martes | Desde 2026-12-01 hasta 2027-05-31 |
 | REAL SUPERMERCADOS | 20%; Hasta 12 cuotas sin interés | primer viernes; Solo el primer viernes; todos los días | Desde el 01 de julio hasta el 31 de diciembre 2026. |
 | Real Supermercados | 20% de reintegro directo | Primer viernes de cada mes: 03/07, 07/08, 04/09, 02/10, 06/11 y 04/12 de 2026 | Desde 2026-07-01 hasta 2026-12-31 |
 | Real Supermercados - Cuotas | Hasta 12 cuotas sin interés en electrodomésticos, artículos de jardín y decoración | Todos los días | Desde 2026-07-01 hasta 2026-12-31 |

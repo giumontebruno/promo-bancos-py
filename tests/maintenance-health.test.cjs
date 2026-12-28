@@ -76,3 +76,21 @@ test('CLI blocks incomplete normalization and emits usable failure artifact', as
     assert.match(report.errors[0], /did not finish normalization/);
   } finally { rmSync(root, {recursive: true, force: true}); }
 });
+
+test('intentional suspension is reported without pretending a successful retrieval', async () => {
+  const { assessHealth, input } = await fixture();
+  input.suspendedBanks = ['ueno bank'];
+  input.sources['ueno bank'] = {status:'suspended', retrieval_status:'suspended', coverage_complete:false, records:4, checked_at:'2026-09-01T00:00:00Z'};
+  let result = assessHealth(input);
+  assert.equal(result.healthy, true);
+  assert.equal(result.sources.find(x => x.bank === 'ueno bank').status, 'suspended');
+  // The policy never suppresses unrelated source errors or data loss.
+  input.sources.GNB.status = 'failed';
+  result = assessHealth(input);
+  assert.equal(result.healthy, false);
+  assert.ok(result.warnings.some(x => x.startsWith('GNB:')));
+  assert.ok(!result.warnings.some(x => x.startsWith('ueno bank:')));
+  input.promotions = input.promotions.filter(x => x.bank !== 'ueno bank');
+  input.manifest.promotion_count = input.promotions.length;
+  assert.equal(assessHealth(input).safe_to_commit, false);
+});

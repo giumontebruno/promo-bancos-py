@@ -35,6 +35,27 @@ class BankDocumentTests(unittest.TestCase):
         rosarina = [r for r in rows if r['Comercio/Promoción'] == 'La Rosarina']
         self.assertTrue(all('2026-09-10' in r['Vigencia'] for r in rosarina))
 
+    def test_basa_recovered_energy_green_and_koncept_document_scopes(self):
+        from scrapers.extract_basa import REVIEWS
+        from promo_backend.normalize import normalize_row
+        for name, expected in [('Energy Green', ['10% de descuento en caja + hasta 12 cuotas sin intereses']),
+                               ('Koncept', ['10% de descuento en caja + hasta 12 cuotas sin intereses',
+                                            '15% de descuento en caja + hasta 18 cuotas sin intereses'])]:
+            review = next(r for r in REVIEWS if r['name'] == name)
+            item = {'name': name, 'url': review['url'], 'sha256': review['sha256']}
+            rows, state = basa(item, 'verified official native PDF text', date(2026, 12, 28))
+            self.assertEqual(state, 'published')
+            self.assertEqual([r['Cantidad de descuento / beneficio'] for r in rows], expected)
+            self.assertTrue(all(r['Tipo de beneficio verificado'] == 'descuento' for r in rows))
+            self.assertTrue(all(normalize_row('Basa', r)['benefit_type'] == 'descuento' for r in rows))
+            self.assertTrue(all(r['Vigencia'] == 'Hasta 2027-06-30' for r in rows))
+            self.assertTrue(all('No especificado' in r['Montos / topes'] for r in rows))
+            self.assertEqual(basa({**item, 'sha256': 'changed'}, '', date(2026,12,28))[0], [])
+            self.assertEqual(basa(item, '', date(2027,7,1)), ([], 'expired'))
+            if name == 'Koncept':
+                self.assertNotIn('MasterCard Black', rows[0]['Tarjetas verificadas'])
+                self.assertEqual(rows[1]['Tarjetas verificadas'], 'MasterCard Black')
+
     def test_review_invalidated_when_pdf_changes(self):
         item, text = fixture('basa3')
         rows, state = basa({**item, 'sha256': 'changed'}, text, date(2026, 10, 30))

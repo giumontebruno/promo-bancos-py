@@ -5,17 +5,17 @@
   "cache_replay": false,
   "discovered": 227,
   "unique_documents": 227,
-  "fetched": 224,
-  "fetched_records": 224,
-  "published_rows": 66,
-  "published_documents": 66,
-  "native_text_documents": 224,
-  "fetch_errors": 3,
-  "retained_rows": 1,
-  "retained_documents": 1,
+  "fetched": 227,
+  "fetched_records": 227,
+  "published_rows": 69,
+  "published_documents": 68,
+  "native_text_documents": 227,
+  "fetch_errors": 0,
+  "retained_rows": 0,
+  "retained_documents": 0,
   "retention_max_hours": 72,
   "expired": 0,
-  "pending": 162,
+  "pending": 159,
   "documents": [
     {
       "name": "Farmacenter",
@@ -1024,8 +1024,12 @@
       "caption": "",
       "category": "Sin categoría",
       "key": "b199d2b5f0a23d21",
-      "state": "fetch_or_parse_error: HTTPSConnectionPool(host='www.bancobasa.com.py', port=443): Read timed out.",
-      "published_rows": 0
+      "sha256": "4a11ab0efbb65931e0081cd711056d1aa607ffc6f0392245f78c2d98ff45b169",
+      "fetched_at": "2026-12-28T04:00:30.003057+00:00",
+      "retrieval": "live",
+      "native_text_sha256": "e9d919b410e2d2ea077f6445d2fd32fef01c95207d41f008938efaf264eb8cf2",
+      "state": "published",
+      "published_rows": 1
     },
     {
       "name": "Electroban",
@@ -1215,12 +1219,11 @@
       "caption": "",
       "category": "Sin categoría",
       "key": "9367ed4749b1a341",
-      "retained_sha256": "c84ad3f0434d9cfd034a28004de73006c90b5e0552e13efcce0e8b6e95208716",
-      "retained_fetched_at": "2026-12-26T14:06:15.001494+00:00",
-      "retention_expires_at": "2026-12-29T14:06:15.001494+00:00",
-      "retrieval": "retained_after_transient_failure",
-      "retrieval_error": "fetch_or_parse_error: HTTPSConnectionPool(host='www.bancobasa.com.py', port=443): Read timed out. (read timeout=40)",
-      "state": "retained_transient_failure",
+      "sha256": "c84ad3f0434d9cfd034a28004de73006c90b5e0552e13efcce0e8b6e95208716",
+      "fetched_at": "2026-12-28T04:00:29.982172+00:00",
+      "retrieval": "live",
+      "native_text_sha256": "ce3202ed97586fe3f60eed1c22220f74fb450232c3bb664a4326c723233ba2da",
+      "state": "published",
       "published_rows": 1
     },
     {
@@ -1515,8 +1518,12 @@
       "caption": "",
       "category": "Sin categoría",
       "key": "a6efc5298bdd8f42",
-      "state": "fetch_or_parse_error: HTTPSConnectionPool(host='www.bancobasa.com.py', port=443): Read timed out.",
-      "published_rows": 0
+      "sha256": "fdd8df3ed9fb8634f2538f01ace19dddf01559d28aede79308336c16ebd49a30",
+      "fetched_at": "2026-12-28T04:00:29.846408+00:00",
+      "retrieval": "live",
+      "native_text_sha256": "afc0b9ec2be346f67b1292a09834fd4451ed1c0b11c37175c271415be83100b8",
+      "state": "published",
+      "published_rows": 2
     },
     {
       "name": "LA CAFEBRERIA",
@@ -2963,7 +2970,53 @@
     }
   ],
   "published_unconfirmed_rows": 0,
-  "published_confirmed_rows": 66,
+  "published_confirmed_rows": 69,
   "status": "partial",
-  "authoritative_export": true
+  "authoritative_export": true,
+  "targeted_recovery": {
+    "scope": "Three previously unavailable PDFs only. Current aggregate counts combine the existing index snapshot and individual live retrievals; no new full-index refresh or review of other documents was performed.",
+    "recovered_at": "2026-12-28T04:00:30.003057+00:00",
+    "index_attempted_at": "2026-12-27T14:23:57.311924+00:00",
+    "previous_counts": {
+      "fetched": 224,
+      "fetch_errors": 3,
+      "published_rows": 66,
+      "retained_rows": 1,
+      "pending": 162
+    },
+    "prior_documents": [
+      {
+        "name": "Energy Green",
+        "url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/Energy%20Green.pdf",
+        "caption": "",
+        "category": "Sin categoría",
+        "key": "b199d2b5f0a23d21",
+        "state": "fetch_or_parse_error: HTTPSConnectionPool(host='www.bancobasa.com.py', port=443): Read timed out.",
+        "published_rows": 0
+      },
+      {
+        "name": "Fuzion Internacional",
+        "url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/Fuzion%20internacional.pdf",
+        "caption": "",
+        "category": "Sin categoría",
+        "key": "9367ed4749b1a341",
+        "retained_sha256": "c84ad3f0434d9cfd034a28004de73006c90b5e0552e13efcce0e8b6e95208716",
+        "retained_fetched_at": "2026-12-26T14:06:15.001494+00:00",
+        "retention_expires_at": "2026-12-29T14:06:15.001494+00:00",
+        "retrieval": "retained_after_transient_failure",
+        "retrieval_error": "fetch_or_parse_error: HTTPSConnectionPool(host='www.bancobasa.com.py', port=443): Read timed out. (read timeout=40)",
+        "state": "retained_transient_failure",
+        "published_rows": 1
+      },
+      {
+        "name": "Koncept",
+        "url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/Koncept.pdf",
+        "caption": "",
+        "category": "Sin categoría",
+        "key": "a6efc5298bdd8f42",
+        "state": "fetch_or_parse_error: HTTPSConnectionPool(host='www.bancobasa.com.py', port=443): Read timed out.",
+        "published_rows": 0
+      }
+    ]
+  }
 }

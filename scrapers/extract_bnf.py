@@ -23,11 +23,23 @@ CATEGORY_NAMES = {
     "ESTACIONES DE SERVICIO": "Estaciones de Servicio",
     "SUPERMERCADOS": "Supermercados",
     "FRIGORÍFICOS": "Frigoríficos",
+    "FRIGORIFICOS": "Frigoríficos",
 }
 
 
 def clean(text):
     return re.sub(r"\s+", " ", text or "").strip()
+
+
+def official_pdf_link(description):
+    """Current Markdown links can wrap across a newline before /uploads/."""
+    candidates = set()
+    for link in re.findall(r"\(\s*((?:https?://[^/\s()]+)?/uploads/[^\s()]+\.pdf)\s*\)", description, re.I):
+        parsed = urlparse(urljoin(BNF_BASE, link))
+        if parsed.scheme in {"http", "https"} and parsed.netloc.lower() in {"bnf.gov.py", "www.bnf.gov.py"}:
+            candidates.add(urljoin(BNF_BASE, parsed.path))
+    # A missing or ambiguous current document must not certify a replacement.
+    return next(iter(candidates)) if len(candidates) == 1 else None
 
 
 def discover_promos():
@@ -49,9 +61,9 @@ def discover_promos():
     promos = []
     for card in cards:
         description = card.get("descripcion_larga") or ""
-        pdf_match = re.search(r"\((?:https?://[^/]+)?(/uploads/[^)]+\.pdf)\)", description, re.I)
-        if not pdf_match:
-            raise ValueError(f"BNF {card.get('nombre')}: official PDF link not found")
+        pdf_url = official_pdf_link(description)
+        if not pdf_url:
+            raise ValueError(f"BNF {card.get('nombre')}: official PDF link not found or ambiguous")
         day_match = re.search(r"\b(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bados?|domingos?)\b", description, re.I)
         list_items = [clean(item) for item in re.findall(r"(?m)^-\s+(.+)$", description)]
         name = clean(card.get("nombre")).upper()
@@ -61,7 +73,7 @@ def discover_promos():
             "dia": day_match.group(1).title() if day_match else "Todos los días",
             "detalle": clean(description),
             "marcas": "; ".join(list_items),
-            "pdf": urljoin(BNF_BASE, pdf_match.group(1)),
+            "pdf": pdf_url,
         })
     if not promos:
         raise RuntimeError("BNF returned an empty promotion catalog")
@@ -110,7 +122,7 @@ def branch_records(path, promo):
         for page_number, page in enumerate(pdf.pages, 1):
             for table in page.find_tables():
                 above = clean(page.crop((0, 0, page.width, table.bbox[1])).extract_text())
-                headings = re.findall(r'Listado de (?:locales de|estaciones de servicio|salones y puntos de venta de)\s+(.+?)\s+adherid[oa]s', above, re.I)
+                headings = re.findall(r'(?:Listado de (?:locales de|estaciones de servicio|salones y puntos de venta de)|Punto de venta)\s+(.+?)\s+adherid[oa]s?\b', above, re.I)
                 if headings:
                     brand = headings[-1]
                 rows = table.extract()
@@ -136,7 +148,7 @@ def branch_records(path, promo):
 
 
 def tabular_benefit_rows(promo, text, branches):
-    """Parse the official November 2026 table, keeping each card tier separate."""
+    """Parse official tables, keeping each card tier and payment modality explicit."""
     validity = first_match(text, [r'Vigencia:\s*(.*?)\s*Beneficios y Porcentajes promocionales:'])
     day = re.search(r'\b(lunes|martes|mi[eé]rcoles|jueves|viernes|s[aá]bados?|domingos?)\b', validity, re.I)
     if not day:
@@ -167,7 +179,11 @@ def tabular_benefit_rows(promo, text, branches):
                 raise ValueError('BNF table: reversed date interval')
             validity = f'{original_validity} Desde {start.isoformat()} hasta {end.isoformat()}'
     table = first_match(text, [r'Beneficios y Porcentajes promocionales:\s*(.*?)\s*Obs\.:'])
-    pattern = r'(Visa\s+(?:Clásica(?:,\s*Oro\s+y\s+Platinum)?|Oro\s+y\s+Platinum)(?:\s+BNF)?)\s+(\d+)\s*%\s+Gs\.\s*([\d.]+)\s+Gs\.\s*([\d.]+)(?:\s+BNF)?'
+    qr_column = bool(re.search(r'%\s*Adicional\s*[-–]\s*QR\b', table, re.I))
+    # The QR column is an additional percentage, not a separate full benefit.
+    base_pattern = r'(Visa\s+(?:Clásica(?:,\s*Oro\s+y\s+Platinum)?|Oro\s+y\s+Platinum)(?:\s+BNF)?)\s+(\d+)\s*%\s+'
+    amount_pattern = r'Gs\.\s*([\d.]+)\s+Gs\.\s*([\d.]+)(?:\s+BNF)?'
+    pattern = base_pattern + (r'(\d+)\s*%\s+' if qr_column else '') + amount_pattern
     tiers = re.findall(pattern, table, re.I)
     if not tiers or len(tiers) != len(re.findall(r'Visa\s+', table, re.I)):
         raise ValueError('BNF table: unknown or incomplete card tiers')
@@ -177,13 +193,30 @@ def tabular_benefit_rows(promo, text, branches):
     if not scope or not conditions or not exclusions or not branches:
         raise ValueError('BNF table: incomplete conditions or merchant inventory')
     rows = []
-    for cards, rate, purchase, refund in tiers:
-        if round(int(purchase.replace('.','')) * int(rate) / 100) != int(refund.replace('.','')):
+    for tier in tiers:
+        if qr_column:
+            cards, rate, additional_qr, purchase, refund = tier
+        else:
+            cards, rate, purchase, refund = tier
+            additional_qr = '0'
+        qr_rate = int(rate) + int(additional_qr)
+        if qr_column and (not re.search(r'tarjeta f[ií]sica o pago QR', conditions, re.I)
+                          or not 0 < int(additional_qr) or qr_rate > 100):
+            raise ValueError('BNF table: unknown payment modality for QR additional rate')
+        if int(purchase.replace('.', '')) * qr_rate != int(refund.replace('.', '')) * 100:
             raise ValueError('BNF table: contradictory purchase/refund cap')
         cards = re.sub(r'\s+BNF$', '', cards)
-        scoped = f'Vigencia: {validity} Beneficio: {rate}% de reintegro con {cards} BNF. Condiciones: • Tope de compra mensual: Gs. {purchase}. {scope} • Tope de reintegro mensual: Gs. {refund}. {scope} • {conditions} Exclusiones: {exclusions}'
+        refund_label = 'Tope de reintegro mensual máximo con QR' if qr_column else 'Tope de reintegro mensual'
+        scoped = f'Vigencia: {validity} Beneficio: {rate}% de reintegro con {cards} BNF. Condiciones: • Tope de compra mensual: Gs. {purchase}. {scope} • {refund_label}: Gs. {refund}. {scope} • {conditions} Exclusiones: {exclusions}'
         current = benefit_rows({**promo, 'dia': day[1].title()}, scoped, branches)
         for row in current:
+            if qr_column:
+                summary = f'{rate}% de reintegro con tarjeta física; {qr_rate}% de reintegro con QR'
+                row['Cantidad de descuento / beneficio'] = summary
+                # Parse once using the base rate; then render both modalities on
+                # a single tier with their shared category/account purchase cap.
+                for col in ('Detalle', 'Texto bases'):
+                    row[col] = row[col].replace(f'{rate}% de reintegro. ', f'{summary}. ', 1)
             row['Texto original de la fuente'] = text.split('Listado de')[0]
         rows.extend(current)
     return rows

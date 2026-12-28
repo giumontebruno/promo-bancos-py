@@ -818,6 +818,7 @@ function getMainBenefit(promo, variant = null) {
 }
 
 function getBenefitLines(promo, variant = null) {
+  if (promo.bnfReviewedQr || (promo.bank === "BNF" && /^\d+% de reintegro con tarjeta física; \d+% de reintegro con QR$/i.test(promo.benefit_summary || ""))) return String(promo.benefit_summary).split("; ");
   const text = String(getMainBenefit(promo, variant) || promo.benefit_summary || "Ver detalle");
   if (promo.bank === 'Itaú' && promo.effective_percent && /Google Pay|Apple Pay/i.test(text)) return [text];
   if (promo.bank === "Itaú" && normalizeDayName(promo.merchant_name || "") === "punto farma" && /hasta\s+35%/i.test(text)) {

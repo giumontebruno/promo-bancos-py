@@ -833,7 +833,7 @@ function getMainBenefit(promo, variant = null) {
 }
 
 function getBenefitLines(promo, variant = null) {
-  if (promo.bnfReviewedQr) return String(promo.benefit_summary).split("; ");
+  if (promo.bnfReviewedQr || (promo.bank === "BNF" && /^\d+% de reintegro con tarjeta física; \d+% de reintegro con QR$/i.test(promo.benefit_summary || ""))) return String(promo.benefit_summary).split("; ");
   if (promo.bank === "Atlas" && promo.gnb702Merchants && /^Hasta \d+ cuotas sin intereses$/i.test(promo.benefit_summary || "")) return [promo.benefit_summary];
   if (promo.bank === "Continental" && promo.campaign_name === "Financiación" &&
       promo.benefit_type === "cuotas_sin_intereses" &&

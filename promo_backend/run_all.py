@@ -110,6 +110,42 @@ def read_source_metadata(prefix):
     return meta, migration
 
 
+def suspended_banks():
+    """Publication policy is authoritative; never resurrect a suspended bank."""
+    path = ROOT / 'public/promotion-suspensions.json'
+    return set(json.loads(path.read_text(encoding='utf-8')).get('banks', [])) if path.exists() else set()
+
+
+def refresh_locations():
+    """Keep an official branch rebuild even when optional geocoding fails."""
+    paths = [ROOT / 'outputs/locations.csv', ROOT / 'public/locations.json']
+    def snapshot():
+        return {path: path.read_bytes() for path in paths if path.exists()}
+    def restore(backups):
+        for path in paths:
+            if path in backups:
+                path.write_bytes(backups[path])
+            elif path.exists():
+                path.unlink()
+    prior = snapshot()
+    try:
+        run_step('scrapers/build_locations.py')
+    except (subprocess.SubprocessError, OSError):
+        restore(prior)
+        print('Location inventory rebuild failed; previous catalog preserved.', flush=True)
+        return ['location_inventory']
+    rebuilt = snapshot()
+    try:
+        run_step('scrapers/enrich_locations_google.py')
+    except (subprocess.SubprocessError, OSError):
+        # Google enrichment is optional and cannot invalidate a completed
+        # official inventory rebuild. Preserve its prior verified matches.
+        restore(rebuilt)
+        print('Google location enrichment failed; rebuilt official inventory preserved.', flush=True)
+        return ['location_enrichment']
+    return []
+
+
 def main():
     requested = {value.casefold() for value in sys.argv[1:]}
     groups = [group for group in GROUPS if not requested or group[0].casefold() in requested or group[1].casefold() in requested]
@@ -118,8 +154,19 @@ def main():
     status_path = ROOT / 'public/source_status.json'
     previous = json.loads(status_path.read_text(encoding='utf-8')) if status_path.exists() else {}
     status, failures = dict(previous), []
+    suspended = suspended_banks()
     for bank, prefix, scripts in groups:
         output = ROOT / 'outputs' / f'{prefix}_beneficios_por_categoria.csv'
+        if bank in suspended:
+            status[bank] = {**previous.get(bank, {}), 'status': 'suspended',
+                            'retrieval_status': 'suspended', 'coverage_complete': False,
+                            'suspension_checked_at': datetime.now(timezone.utc).isoformat(),
+                            'suspension_reason': 'Bank suspended by publication policy; historic records retained.'}
+            # Old failures are not new attempts and must not be reported as such.
+            for key in ('error_type', 'failed_step', 'exit_code'):
+                status[bank].pop(key, None)
+            print(f'{bank}: suspended by publication policy; historical export retained.', flush=True)
+            continue
         backups = {path: path.read_bytes() for path in source_backup_paths(prefix) if path.exists()}
         attempted_step = None
         try:
@@ -148,7 +195,9 @@ def main():
             for path in source_backup_paths(prefix):
                 if path.is_file() and path not in backups:
                     path.unlink()
-            status[bank] = {**previous.get(bank, {}), 'status': 'failed', 'retrieval_status': 'failed', 'attempted_at': datetime.now(timezone.utc).isoformat(), 'error_type': type(error).__name__}
+            status[bank] = {**previous.get(bank, {}), 'status': 'failed', 'retrieval_status': 'failed', 'coverage_complete': False, 'attempted_at': datetime.now(timezone.utc).isoformat(), 'error_type': type(error).__name__}
+            for key in ('suspension_checked_at', 'suspension_reason'):
+                status[bank].pop(key, None)
             status[bank]['failed_step'] = attempted_step
             if isinstance(error, subprocess.CalledProcessError):
                 status[bank]['exit_code'] = error.returncode
@@ -156,16 +205,7 @@ def main():
             print(f'{bank}: refresh failed; previous source preserved.', flush=True)
     status_path.write_text(json.dumps(status, ensure_ascii=False, indent=2), encoding='utf-8')
     if not requested:
-        location_paths = [ROOT / 'outputs/locations.csv', ROOT / 'public/locations.json']
-        location_backups = {path: path.read_bytes() for path in location_paths if path.exists()}
-        try:
-            run_step('scrapers/build_locations.py')
-            run_step('scrapers/enrich_locations_google.py')
-        except (subprocess.SubprocessError, OSError):
-            for path, content in location_backups.items():
-                path.write_bytes(content)
-            failures.append('location_enrichment')
-            print('Location refresh failed; previous geocoded catalog preserved.', flush=True)
+        failures.extend(refresh_locations())
     run_step('promo_backend/normalize.py')
     report = {'completed_at': datetime.now(timezone.utc).isoformat(), 'failed_sources': failures, 'sources': status}
     (ROOT / 'outputs/refresh_report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')

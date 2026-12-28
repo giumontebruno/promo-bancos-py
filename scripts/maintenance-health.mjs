@@ -7,7 +7,7 @@ export const EXPECTED_SOURCES = ['GNB', 'Familiar', 'Sudameris', 'Itaú', 'BNF',
 const NEW_SOURCES = new Set(['Basa', 'Interfisa', 'Bancop', 'Solar', 'Zeta']);
 
 // Operational thresholds, not confirmation that any financial benefit is valid.
-export function assessHealth({ manifest, promotions, sources, previous = [], now = new Date() }) {
+export function assessHealth({ manifest, promotions, sources, previous = [], suspendedBanks = [], now = new Date() }) {
   const errors = [], warnings = [];
   const ageHours = value => (now - Date.parse(value)) / 3600000;
   try { validateCatalog(manifest, promotions); } catch (error) { errors.push(error.message); }
@@ -23,6 +23,12 @@ export function assessHealth({ manifest, promotions, sources, previous = [], now
     const explicitEmpty = NEW_SOURCES.has(bank) && !priorCount && count === 0 && source?.records === 0 && ['blocked', 'partial'].includes(source?.status) && source?.coverage_complete === false;
     if (!source || (!explicitEmpty && (!count || !Number.isInteger(source.records) || source.records <= 0))) errors.push(`${bank}: missing source health or empty data.`);
     if (priorCount && count < priorCount * 0.5) errors.push(`${bank}: lost more than 50% of records; review before committing.`);
+    // An intentionally suspended bank is not an extraction failure. Still
+    // check its historical inventory above and flag a policy/status mismatch.
+    if (suspendedBanks.includes(bank)) {
+      if (source?.status !== 'suspended' || source?.coverage_complete !== false) warnings.push(`${bank}: suspended policy not yet reconciled with source status.`);
+      return { bank, status: 'suspended', records: count, previous_records: priorCount, checked_at: source?.checked_at || null, last_successful_fetch_at: source?.last_successful_fetch_at || null, retrieval_status: source?.retrieval_status || 'legacy', attempted_at: source?.attempted_at || null };
+    }
     const checkedAge = ageHours(source?.checked_at);
     const fetchAge = ageHours(source?.last_successful_fetch_at || source?.checked_at);
     if (!Number.isFinite(fetchAge) || fetchAge < -1 || fetchAge > 36) warnings.push(`${bank}: no complete successful retrieval within 36 hours.`);
@@ -49,7 +55,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       const refresh = await read('outputs/refresh_report.json');
       if (!(Date.parse(refresh.completed_at) >= Date.parse(process.env.REFRESH_STARTED_AT))) throw new Error('Refresh did not finish normalization in this run; previous report is not evidence.');
     }
-    report = assessHealth({ manifest: await read('public/manifest.json'), promotions: await read('public/promotions.json'), sources: await read('public/source_status.json'), previous: await read(process.argv[2]) });
+    report = assessHealth({ manifest: await read('public/manifest.json'), promotions: await read('public/promotions.json'), sources: await read('public/source_status.json'), previous: await read(process.argv[2]), suspendedBanks: (await read('public/promotion-suspensions.json')).banks || [] });
   } catch (error) {
     report = { checked_at: new Date().toISOString(), safe_to_commit: false, healthy: false, errors: [`Unable to validate snapshot: ${error.message}`], warnings: [] };
   }

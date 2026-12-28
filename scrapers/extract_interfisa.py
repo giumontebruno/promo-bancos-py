@@ -36,14 +36,16 @@ def parse(item, text, today):
         return [], 'review_required: ambiguous validity'
     if end < today:
         return [], 'expired'
-    strict_range = re.fullmatch(r'La Promoci[oó]n es v[áa]lida (todos los (?:d[ií]as|lunes|martes|mi[eé]rcoles|jueves|viernes|s[áa]bados|domingos)) desde el \d{1,2}/\d{1,2}/\d{4} (?:hasta el|al) \d{1,2}/\d{1,2}/\d{4}\.?', validity[1], re.I)
-    strict_day = re.fullmatch(r'La Promoci[oó]n es v[áa]lida para el (?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[áa]bado|domingo) \d{1,2}/\d{1,2}/\d{4}\.?', validity[1], re.I)
+    weekday = r"(?:lunes|martes|mi[eé]rcoles|jueves|viernes|s[áa]bado|domingo)"
+    # Explicit inclusive weekday ranges, e.g. the Subway document says "todos de
+    # viernes a domingo". Keep a full match so appended exclusions or conditions
+    # never slip through as a simple recurring schedule.
+    recurring = rf"(?P<day>todos los (?:d[ií]as|lunes|martes|mi[eé]rcoles|jueves|viernes|s[áa]bados|domingos)|(?:todos )?de {weekday} a {weekday})"
+    strict_range = re.fullmatch(rf"La Promoci[oó]n es v[áa]lida {recurring} desde el \d{{1,2}}/\d{{1,2}}/\d{{4}} (?:hasta el|al) \d{{1,2}}/\d{{1,2}}/\d{{4}}\.?", validity[1], re.I)
+    strict_day = re.fullmatch(rf"La Promoci[oó]n es v[áa]lida para el {weekday} \d{{1,2}}/\d{{1,2}}/\d{{4}}\.?", validity[1], re.I)
     if not strict_range and not strict_day:
         return [], 'review_required: additional or unsupported validity conditions'
-    day_match = re.search(r'(todos los (?:d[ií]as|lunes|martes|mi[eé]rcoles|jueves|viernes|s[áa]bados|domingos))', validity[1], re.I)
-    if not day_match and start != end:
-        return [], 'review_required: day scope absent'
-    day = day_match[1] if day_match else start.strftime('%d/%m/%Y')
+    day = strict_range['day'] if strict_range else start.strftime('%d/%m/%Y')
     block = benefits[1]
     # Only explicit prose variants are parsed. Tables, compound/additive discounts,
     # lottery/points and unqualified "hasta" percentages remain in the review queue.

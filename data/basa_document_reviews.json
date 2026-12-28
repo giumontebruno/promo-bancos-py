@@ -98,6 +98,58 @@
         }
       ],
       "caps": "Tope de compra mensual para el reintegro: Gs. 500.000 por cuenta de tarjeta. No es un tope de reintegro; no son cupos independientes por variante."
+    },
+    {
+      "name": "Energy Green",
+      "url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/Energy%20Green.pdf",
+      "sha256": "4a11ab0efbb65931e0081cd711056d1aa607ffc6f0392245f78c2d98ff45b169",
+      "reviewed_on": "2026-12-28",
+      "review_method": "Native PDF text and explicit benefit-table/card clauses from live HTTP 200 download; exact document byte hash",
+      "ends_on": "2027-06-30",
+      "conditions": "Se excluyen las tarjetas Empresariales, Gourmet Cards y Prepagas. Transacción por POS Infonet (Bancard). No acumulable con otras promociones. Solicitar la cantidad de cuotas sin intereses al comercio al momento del pago. Financiación a través de préstamos AFD Eficiencia Energética (condiciones no detalladas en estas bases).",
+      "category": "Sin categoría",
+      "day": "Todos los días",
+      "merchants": [
+        "Energy Green"
+      ],
+      "scopes": [
+        {
+          "key": "base",
+          "cards": "Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, MasterCard Black, Afinidad Farmacenter, Afinidad Club Libertad",
+          "benefit": "10% de descuento en caja + hasta 12 cuotas sin intereses",
+          "benefit_type": "descuento"
+        }
+      ],
+      "caps": "No especificado en las bases; no implica beneficio ilimitado."
+    },
+    {
+      "name": "Koncept",
+      "url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/REINTEGRO%20EXTENSION%202027/Koncept.pdf",
+      "sha256": "fdd8df3ed9fb8634f2538f01ace19dddf01559d28aede79308336c16ebd49a30",
+      "reviewed_on": "2026-12-28",
+      "review_method": "Native PDF text and explicit benefit-table/card clauses from live HTTP 200 download; exact document byte hash",
+      "ends_on": "2027-06-30",
+      "conditions": "Se excluyen las tarjetas Empresariales, Gourmet Cards y Prepagas. Transacción por POS Infonet (Bancard). No acumulable con otras promociones. Solicitar la cantidad de cuotas sin intereses al comercio al momento del pago.",
+      "category": "Sin categoría",
+      "day": "Todos los días",
+      "merchants": [
+        "Koncept"
+      ],
+      "scopes": [
+        {
+          "key": "base",
+          "cards": "Visa Clásica, Visa Oro, Visa Signature, MasterCard Clásica, Basa MasterCard Oro, Afinidad Farmacenter, Afinidad Club Libertad",
+          "benefit": "10% de descuento en caja + hasta 12 cuotas sin intereses",
+          "benefit_type": "descuento"
+        },
+        {
+          "key": "black",
+          "cards": "MasterCard Black",
+          "benefit": "15% de descuento en caja + hasta 18 cuotas sin intereses",
+          "benefit_type": "descuento"
+        }
+      ],
+      "caps": "No especificado en las bases; no implica beneficio ilimitado."
     }
   ]
 }

@@ -1214,6 +1214,28 @@
     "original_conditions": "\n• Tope de compra mensual por cuenta de tarjeta de crédito: Gs. 1.000.000.\n• Aplica a compras realizadas con tarjetas de crédito MasterCard y Visa de Sudameris Bank S.A.E.C.A.\n• Promoción válida única y exclusivamente para compras realizadas vía POS de Bancard (Red Infonet).\n• Las bases y condiciones están sujetas a modificaciones de acuerdo con las posibles variaciones del acuerdo con el\ncomercio, por lo que el Banco se reserva el derecho de aplicar dichas modificaciones, sin previo aviso, y el cliente\ndeberá verificar la versión actualizada de las Bases y condiciones antes de realizar la transacción.\n• Los reclamos se tomarán como válidos sobre el último documento actualizado y debe ser el documento vigente\ndurante el día de la compra reclamada.\nEXCLUSIONES\n• Se excluyen del beneficio las tarjetas prepagas, débito, Bancard Check, Gourmet Card, Móvil Card, Productivas y\nEmpresariales.\n• No aplica a compras a través de otras procesadoras (Dinelco, Cabal, etc).\nV1. – 26/05/2026\nhttps://www.sudameris.com.py/beneficios"
   },
   {
+    "pdf": "https://www.sudameris.com.py/descargas/documentos/6b23fbfe0963a104375746/B%26C-LUISITO-01.12.26V2.pdf",
+    "sha256": "52fd31819c6c9b2dc718734e604bfaf95323f5fa75ed30346a547fd58d2b3252",
+    "merchant": "LUISITO",
+    "category": "Supermercados",
+    "start": "2026-12-01",
+    "end": "2027-05-31",
+    "day": "Martes",
+    "cap": "Tope de compra por cuenta de tarjeta de crédito: Gs. 1.000.000.",
+    "offers": [
+      [
+        "base",
+        "20% de reintegro directo en extracto",
+        "Tarjetas de crédito Mastercard y Visa Sudameris"
+      ]
+    ],
+    "conditions": "• Tope de compra por cuenta de tarjeta de crédito: Gs. 1.000.000. • Aplica a compras realizadas con tarjetas de crédito MasterCard y Visa de Sudameris Bank S.A.E.C.A. • Promoción válida única y exclusivamente para compras realizadas vía POS/VPOS de Bancard (Red Infonet). • Las bases y condiciones están sujetas a modificaciones de acuerdo con las posibles variaciones del acuerdo con el comercio, por lo que el Banco se reserva el derecho de aplicar dichas modificaciones, sin previo aviso, y el cliente deberá verificar la versión actualizada de las Bases y condiciones antes de realizar la transacción. • Los reclamos se tomarán como válidos sobre el último documento actualizado y debe ser el documento vigente durante el día de la compra reclamada. EXCLUSIONES • Se excluyen del beneficio las tarjetas prepagas, Bancard Check, de débito, Gift Card, Gourmet Card, Móvil Card, Productivas y Corporativas/Empresariales. • No aplica a compras vía otras procesadoras y/o sub-redes, plataformas/pasarelas de pago (Bepsa, Pik, Pagopar, Paypal, Pay-py, etc). • No acumulable/combinable con otras promociones.",
+    "reviewed_at": "2026-12-28",
+    "review_method": "Official PDF retrieved and SHA-256 checked; complete native text reviewed with pdfplumber. No recurring cap period stated.",
+    "source_index": 42,
+    "original_conditions": "• Tope de compra por cuenta de tarjeta de crédito: Gs. 1.000.000.\n• Aplica a compras realizadas con tarjetas de crédito MasterCard y Visa de Sudameris Bank S.A.E.C.A.\n• Promoción válida única y exclusivamente para compras realizadas vía POS /VPOS de Bancard (Red Infonet).\n• Las bases y condiciones están sujetas a modificaciones de acuerdo con las posibles variaciones del acuerdo con el\ncomercio, por lo que el Banco se reserva el derecho de aplicar dichas modificaciones, sin previo aviso, y el cliente deberá\nverificar la versión actualizada de las Bases y condiciones antes de realizar la transacción.\n• Los reclamos se tomarán como válidos sobre el último documento actualizado y debe ser el documento vigente durante\nel día de la compra reclamada.\nEXCLUSIONES\n• Se excluyen del beneficio las tarjetas prepaga s, Bancard Check, de débito, Gift Card, Gourmet Card, Móvil Card,\nProductivas y Corporativas/Empresariales.\n• No aplica a compras vía otras procesadoras y/o sub -redes, plataformas/pasarelas de pago (Bepsa, Pik, Pagopar, Paypal,\nPay-py, etc).\n• No acumulable/combinable con otras promociones.\nV1. – 01/12/2026\nhttps://www.sudameris.com.py/personas/beneficios"
+  },
+  {
     "pdf": "https://www.sudameris.com.py/descargas/documentos/6ac7b54487772656136628/bc-copemarket-julio26v2.pdf",
     "sha256": "c159618fda931644ace7525ef648d2e02f029d80bba85bab7b924190fc8a1d09",
     "merchant": "Copemarket",

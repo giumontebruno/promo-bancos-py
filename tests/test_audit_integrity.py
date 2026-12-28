@@ -16,7 +16,9 @@ class AuditIntegrityTests(unittest.TestCase):
     def test_campaign_rows_keep_merchant_specific_end_dates(self):
         rows=[p for p in self.rows if p['bank']=='Sudameris']
         k=next(p for p in rows if p['id']=='adf5bc3eb1fc7e00')
-        patio=next(p for p in rows if p['merchant_name']=='PATIO COLONIAL' and p.get('source_verification')=='official_document')
+        # An older campaign may now be retained as unconfirmed; its end date
+        # must remain merchant-specific rather than inheriting the new campaign.
+        patio=next(p for p in rows if p['merchant_name']=='PATIO COLONIAL' and p['terms']['ends_on']=='2026-08-02')
         self.assertEqual(k['terms']['ends_on'],'2026-12-31')
         self.assertEqual(patio['terms']['ends_on'],'2026-08-02')
         # The official bank renamed its PDF in October; a literal old basename

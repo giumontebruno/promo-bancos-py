@@ -54,6 +54,27 @@ class BankTransportTest(unittest.TestCase):
             with self.assertRaises(IncompletePayload):
                 load_merchants()
 
+    def test_continental_recovers_null_name_only_with_agreeing_official_evidence(self):
+        item = {"id": 1950, "nombre": None,
+                "descripcion": "**Los miércoles, en Supermercado Fernheim.**\n- 20% de reintegro.",
+                "logo": {"name": "Supermercado Fernheim"},
+                "rubro": {"nombre": "Supermercados"}}
+        response = Mock()
+        response.json.return_value = [{"id": 1626, "nombre": "Innovando"}, item]
+        with patch("scrapers.extract_continental.requests.get", return_value=response):
+            rows = load_merchants()
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(rows[1]["nombre"], "Supermercado Fernheim")
+        self.assertEqual(rows[1]["descripcion"], item["descripcion"])
+        self.assertIsNone(item["nombre"])
+        for wrong in ({**item, "logo": {"name": "Otro comercio"}},
+                      {**item, "descripcion": "Otra campaña.\nLos miércoles, en Supermercado Fernheim."},
+                      {**item, "logo": None}):
+            response.json.return_value = [response.json.return_value[0], wrong]
+            with patch("scrapers.extract_continental.requests.get", return_value=response):
+                with self.assertRaises(IncompletePayload):
+                    load_merchants()
+
     def test_does_not_retry_access_denial_or_rate_limit(self):
         for code in (403, 429):
             response = requests.Response()

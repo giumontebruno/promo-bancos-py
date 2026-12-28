@@ -110,6 +110,22 @@ class BasaRetentionTests(unittest.TestCase):
         self.assertEqual(normalized['source_verification'], 'official_document')
         self.assertEqual(normalized['validity'], 'Hasta 2026-12-31')
 
+    def test_bounded_transport_retry_recovers_document(self):
+        with patch.object(docs, 'download', side_effect=[requests.exceptions.ReadTimeout(), b'%PDF recovered']) as get, patch.object(docs.time, 'sleep'):
+            self.assertEqual(docs.download_basa_document(self.url, self.page), b'%PDF recovered')
+            self.assertEqual(get.call_count, 2)
+        with patch.object(docs, 'download', side_effect=requests.exceptions.ReadTimeout()) as get, patch.object(docs.time, 'sleep'):
+            with self.assertRaises(requests.exceptions.ReadTimeout):
+                docs.download_basa_document(self.url, self.page)
+            self.assertEqual(get.call_count, 2)
+
+    def test_no_retry_for_http_validation_or_certificate_errors(self):
+        for error in [ValueError('invalid official URL'), requests.exceptions.SSLError('bad certificate'), requests.exceptions.ProxyError(), requests.HTTPError('403'), requests.HTTPError('429')]:
+            with patch.object(docs, 'download', side_effect=error) as get:
+                with self.assertRaises(type(error)):
+                    docs.download_basa_document(self.url, self.page)
+                self.assertEqual(get.call_count, 1)
+
     def test_error_classification(self):
         self.assertTrue(docs.transient_retrieval_error(requests.ConnectionError()))
         self.assertFalse(docs.transient_retrieval_error(ValueError('PDF invalid')))

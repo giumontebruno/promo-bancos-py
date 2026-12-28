@@ -370,6 +370,9 @@ def main():
         "total_locations": len(unique),
         "qa_held_locations": sum(bool(item.get("qa_hold")) for item in unique),
         "geocoded_locations": sum(1 for item in unique if item["lat"] is not None and item["lng"] is not None),
+        "google_enriched_locations": sum(1 for item in unique if str(item.get("geocode_source", "")).startswith("google_")),
+        "google_enrichment_focus": "Asunción y Gran Asunción",
+        "locations_updated_at": previous.get("locations_updated_at"),
         "locations": unique,
     }
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)

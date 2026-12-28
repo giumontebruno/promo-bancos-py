@@ -1,12 +1,58 @@
 {
-  "status": "blocked",
-  "coverage_complete": false,
   "source_page_url": "https://www.zbanco.com.py/site?page=tarjetas",
-  "brochure_url": "https://www.zbanco.com.py/uploads/55ba16aa-25d7-4192-9953-12a4c07d84c4.pdf",
-  "sha256": "0145925aa370477d84d16144fc60aca358593277063ac33253eb94f0fbb40f5f",
-  "extracted_text_length": 1909,
-  "reason": "Live JS catalog link needs rediscovery; linked brochure lacks explicit validity and merchant identities are logos. No current offers asserted.",
+  "brochure_url": "https://www.zbanco.com.py/uploads/3bb3b33f-d00a-40b2-bffa-4fe2b74e1c76.pdf",
+  "sha256": "f7d373435a0d25430802444c2a7dc76a9c2cdd59fd8d991391d2f47c98129c37",
+  "review_registry": "data/zeta_reviewed_catalog.json",
+  "coverage_complete": false,
+  "status": "partial",
+  "catalog_discovered": 23,
+  "catalog_review_complete": true,
+  "reviewed_at_utc": "2026-12-28T04:00:00+00:00",
+  "skipped": [
+    {
+      "merchant": "Piccolino",
+      "page": 4,
+      "reason": "10% descuento: tarjetas no especificadas; 6 cuotas sin interés: días no especificados."
+    },
+    {
+      "merchant": "Asismed",
+      "page": 6,
+      "reason": "5% caja + 5% reintegro: requiere representación de beneficio compuesto sin presentarlo como 10% reintegro."
+    },
+    {
+      "merchant": "Drugstore by Asismed",
+      "page": 8,
+      "reason": "Medicamentos nacionales/importados: descuentos de caja y reintegro compuestos; 3 cuotas sin interés no afirmado."
+    },
+    {
+      "merchant": "Farmacenter",
+      "page": 10,
+      "reason": "Hasta 15%/20% caja + 15% reintegro según productos; requiere representación compuesta y tope compartido no afirmado."
+    },
+    {
+      "merchant": "Odontogénesis - Dr. Gastón Trossero",
+      "page": 11,
+      "reason": "12 cuotas sin interés: días no especificados."
+    },
+    {
+      "merchant": "Super Box",
+      "page": 17,
+      "reason": "3 cuotas sin interés: días no especificados."
+    },
+    {
+      "merchant": "Universo",
+      "page": 20,
+      "reason": "12 cuotas: no consta sin interés ni vigencia."
+    },
+    {
+      "merchant": "Hotel Bourbon",
+      "page": 21,
+      "reason": "Ambos beneficios para membresía vencieron 01/11/2026."
+    }
+  ],
+  "verified_merchants": 18,
+  "reason": "Dated linked PDF reviewed; ambiguous benefits held and expired variants excluded.",
   "bank": "zeta",
-  "attempted_at": "2026-12-27T14:29:30.447729+00:00",
-  "rows": 0
+  "attempted_at": "2026-12-28T04:01:41.602120+00:00",
+  "rows": 37
 }

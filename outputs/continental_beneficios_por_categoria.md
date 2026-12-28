@@ -2,13 +2,13 @@
 
 Fuente: https://www.bancontinental.com.py/api/comercios?_limit=-1
 
-Total de beneficios/comercios: 820
+Total de beneficios/comercios: 804
 
 ## Agencias de Viaje y Compañías Aéreas (5)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
-| Agencias de Viaje y Compañías Aéreas | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 31 de diciembre de 2026 | Todo el país |
+| Agencias de Viaje y Compañías Aéreas | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 31 de diciembre de 2027 | Todo el país |
 | Asatur Paraguay | Hasta 18 cuotas sin intereses | Todos los días | Vigente hasta el 31 de diciembre de 2026 | Todo el país |
 | Exel Turismo | Hasta 24 cuotas sin intereses | Todos los días | Vigente hasta el 01 de mayo de 2027 | Asunción |
 | Lleva Viajes | Hasta 18 cuotas sin intereses | Todos los días | Vigente hasta el 10 de abril del 2027 | Ciudad del Este |
@@ -18,7 +18,7 @@ Total de beneficios/comercios: 820
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
-| Bodega Duff | 20%; 20% de reintegro | los viernes | Vigente hasta el 13 de noviembre del 2026 | No especificado |
+| Bodega Boutique | 20%; 20% de reintegro; 15% de reintegro | Los viernes | Vigente hasta el 01 de enero de 2027 | Asunción |
 | Chopp Center | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 06 de enero de 2027 | Asunción |
 | Moet Hennesy | 25%; 25% de reintegro; 20% de reintegro | Los sábados | Vigente hasta el 14 de agosto de 2027 | Asunción |
 
@@ -36,7 +36,7 @@ Total de beneficios/comercios: 820
 | Asunción Tenis Club | 50%; hasta 24 cuotas sin intereses; 50% de descuento | Todos los días | Vigente hasta el 25 de diciembre del 2026 | Asunción |
 | San Bernardino Country Club | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 16 de julio de 2027 | San Bernardino |
 
-## Construcción (22)
+## Construcción (21)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
@@ -46,7 +46,6 @@ Total de beneficios/comercios: 820
 | Casa de las Piscinas | hasta 12 cuotas sin intereses; 25% de reintegro; 20% de reintegro | todos los días | Vigente hasta el 09 de abril de 2027 | No especificado |
 | Delia Elisa | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 06 de agosto de 2027 | Caaguazú |
 | Electro Paraná | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 11 de febrero de 2027 | Ciudad del Este |
-| Emporio de la Construcción | Hasta 24 cuotas sin intereses; 25% de descuento | Todos los días | Vigente hasta el 06 de diciembre de 2026 | Asunción |
 | Fermaco | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 13 de mayo de 2027 | Santa Rita (Alto Paraná) |
 | Galvamax | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 19 de marzo de 2027 | Ypané |
 | H. Petersen | Hasta 36 cuotas sin intereses | Todos los días | Vigente hasta el 11 de agosto de 2027 | Limpio |
@@ -67,14 +66,13 @@ Total de beneficios/comercios: 820
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
-| Contimarket - 25% | 25% de reintegro | 2026-12-10 | 10 de diciembre de 2026 | Todo el país |
+| Contimarket - 25% | 25% de reintegro | 2026-12-10 | Vigente hasta el 31 de diciembre de 2026 | Todo el país |
 | Contimarket.com | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 31 de diciembre de 2026 | Todo el país |
 
-## Courier (2)
+## Courier (1)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
-| Global Box | 20%; Hasta 6 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 28 de noviembre de 2026 | Todo el país |
 | Parway Cargo | 15%; 15% de reintegro | Los jueves | Vigente hasta el 30 de septiembre de 2027 | No especificado |
 
 ## Deportes (10)
@@ -141,13 +139,12 @@ Total de beneficios/comercios: 820
 | Tienda Navarro | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 16 de abril de 2027 | Naranjal |
 | Visuar | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 30 de julio de 2027 | Asunción |
 
-## Estaciones de Servicios (15)
+## Estaciones de Servicios (14)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
 | Compasa | 20%; 20% de reintegro | Los viernes | Vigente hasta el 17 de septiembre de 2027 | Todo el país |
 | Copetrol | 25%; 25% de reintegro; 20% de reintegro | Los viernes | Vigente hasta el 31 de diciembre de 2026 | Todo el país |
-| ECOP | 15%; 15% de reintegro | los viernes | Vigente hasta el 06 de diciembre del 2026 | No especificado |
 | Enercon - Estaciones de Servicio | 20%; 20% de reintegro | los viernes | Vigente hasta el 19 de marzo de 2027 | No especificado |
 | Energy | 20%; 25% de reintegro; 20% de reintegro | Los viernes | Vigente hasta el 12 de marzo de 2027 | Todo el país |
 | Grupo Laso - Estaciones de Servicio | 10%; 10% de reintegro | Los viernes | Vigente hasta el 06 de agosto de 2027 | No especificado |
@@ -156,7 +153,7 @@ Total de beneficios/comercios: 820
 | Petrobras - Privilege | 25%; 25% de reintegro | los viernes | Vigente hasta el 10 de septiembre de 2027 | Todo el país |
 | Petrochaco | 20%; 20% de reintegro | Los viernes | Vigente hasta el 26 de noviembre de 2027 | Todo el país |
 | Petromax | 20%; 20% de reintegro | los viernes | Vigente hasta el 01 de octubre del 2027 | Todo el país |
-| Petropar - Curuguaty | 10%; 10% de reintegro | los viernes | Vigente hasta el 29 de enero de 2027 | Curuguaty |
+| Petropar - Curuguaty | 10%; 10% de reintegro | Los viernes | Vigente hasta el 28 de enero de 2027 | Curuguaty |
 | Petrosur | 20%; 20% de reintegro | Los viernes | Vigente hasta el 19 de noviembre de 2027 | Todo el país |
 | Puma Energy | 15%; 15% de reintegro | Los viernes | Vigente hasta el 30 de abril de 2027 | Todo el país |
 | Ultra Estaciones de Servicio | 10%; 10% de reintegro | Los viernes | Vigente hasta el 09 de abril de 2027 | No especificado |
@@ -173,7 +170,7 @@ Total de beneficios/comercios: 820
 |---|---|---|---|---|
 | Teko Park | 10%; Hasta 12 cuotas sin intereses | todos los días | Vigente hasta el 24 de julio de 2027 | Encarnación |
 
-## Farmacias y Perfumerías (36)
+## Farmacias y Perfumerías (34)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
@@ -194,11 +191,9 @@ Total de beneficios/comercios: 820
 | Farmacia Ultrapharma | 15%; 15% de reintegro | Los martes | Vigente hasta el 23 de marzo de 2027 | No especificado |
 | Farmacia Vida | 20%; 20% de reintegro | Los martes | Vigente hasta el 12 de agosto de 2027 | Concepción |
 | Farmacia Ypané | 30%; 30% de reintegro | Los martes | Vigente hasta el 21 de septiembre de 2027 | Concepción |
-| Farmacia y Perfumería Liz | 20%; 20% de reintegro | los martes | Vigente hasta el 24 de noviembre del 2026 | Coronel Oviedo |
 | Farmacia Ñeembucú | 20%; hasta 12 cuotas sin intereses; 20% de descuento | todos los días | Vigente hasta el 02 de marzo de 2027 | Pilar |
 | Farmacias Catedral | 30%; 10% de reintegro; 20% de descuento | los martes | Vigente hasta el 29 de diciembre del 2026 | No especificado |
-| Farmacias Energy | 10%; 10% de reintegro; 25% de descuento | los martes | Vigente hasta el 01 de diciembre de 2026 | No especificado |
-| Farmacity | 20% de reintegro | los martes | Vigente hasta el 03 de noviembre de 2026 (*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal | No especificado |
+| Farmacias Energy | 10%; 10% de reintegro | Los martes | Vigente hasta el 07 de diciembre de 2027 | Todo el país |
 | Farmacumbre | 20%; 20% de reintegro | Los martes | Vigente hasta el 08 de junio del 2027 | No especificado |
 | Farmaelgue | hasta 12 cuotas sin intereses; 25% de descuento | todos los días | Vigente hasta 27 de abril de 2027 (*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal | Salto del Guairá |
 | Farmalab | 15%; 15% de reintegro | los martes | Vigente hasta 13 de abril de 2027 (*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal | Naranjal |
@@ -214,7 +209,7 @@ Total de beneficios/comercios: 820
 | Vicente Scavone | 30%; hasta 6 cuotas sin intereses; 10 % de reintegro; 20% de descuento | todos los días | Vigente hasta el 06 de enero del 2027 | No especificado |
 | Vitalmed | 20%; 20% de reintegro | Los martes | Vigente hasta el 06 de julio de 2027 | No especificado |
 
-## Ferreterías (11)
+## Ferreterías (10)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
@@ -225,7 +220,6 @@ Total de beneficios/comercios: 820
 | Ferretería El Rey | 20%; Hasta 12 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 29 de abril de 2027 | Santa Rosa del Aguaray |
 | Ferretería La Familia | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 10 de agosto de 2027 | María Auxiliadora (Itapúa) |
 | Ferretería Oriental | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 18 de noviembre de 2027 | Lambaré |
-| Ferretería Tottal | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 27 de octubre del 2026 | No especificado |
 | Ferrex | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 06 de noviembre de 2027 | Todo el país |
 | Ferrizar | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 04 de septiembre de 2027 | Coronel Oviedo |
 | Lincoln | 20%; hasta 12 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 31 de diciembre del 2026 | No especificado |
@@ -242,16 +236,13 @@ Total de beneficios/comercios: 820
 |---|---|---|---|---|
 | Fiori Florería | 15%; Hasta 6 cuotas sin intereses; 15% de reintegro | todos los días | Vigente hasta el 21 de diciembre de 2026 | Asunción |
 
-## Gastronomía (99)
+## Gastronomía (97)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
 | 836 Cocina Internacional | 35% de reintegro | Los sábados y domingos, en 836 Cocina Internacional | Vigente hasta el 25 de octubre de 2027 | Asunción |
 | 836 Cocina Internacional | 25% de reintegro | Los sábados y domingos, en 836 Cocina Internacional | Vigente hasta el 25 de octubre de 2027 | Asunción |
 | 836 Cocina Internacional | 20% de reintegro | Los sábados y domingos, en 836 Cocina Internacional. Además: | Vigente hasta el 10 de julio de 2027 | Asunción |
-| Acuarela Churrasquería | 35% de reintegro | Los sábados y domingos, en Acuarela | Vigente hasta el 25 de octubre de 2027 | Todo el país |
-| Acuarela Churrasquería | 25% de reintegro | Los sábados y domingos, en Acuarela | Vigente hasta el 25 de octubre de 2027 | Todo el país |
-| Acuarela Churrasquería | 20% de reintegro | Los sábados y domingos, en Acuarela. Además: | Vigente hasta el 27 de noviembre de 2026 | Todo el país |
 | Agro Masa | 35% de reintegro | Los sábados y domingos, en Agro Masa - Restaurant | Vigente hasta el 25 de octubre de 2027 | Nueva Durango |
 | Agro Masa | 25% de reintegro | Los sábados y domingos, en Agro Masa - Restaurant | Vigente hasta el 25 de octubre de 2027 | Nueva Durango |
 | Agro Masa | 20% de reintegro | Los sábados y domingos, en Agro Masa - Restaurant. Además: | Vigente hasta el 24 de abril de 2027 | Nueva Durango |
@@ -292,10 +283,12 @@ Total de beneficios/comercios: 820
 | Hamburguesería Du Maykon | 35% de reintegro | Los sábados y domingos, en Hamburguesería Du Maykon | Vigente hasta el 25 de octubre de 2027 | Edelira |
 | Hamburguesería Du Maykon | 25% de reintegro | Los sábados y domingos, en Hamburguesería Du Maykon | Vigente hasta el 25 de octubre de 2027 | Edelira |
 | Hamburguesería Du Maykon | 20% de reintegro | Los sábados y domingos, en Hamburguesería Du Maykon. Además: | Vigente hasta el 21 de agosto de 2027 | Edelira |
+| KFC | 35% de reintegro | Los sábados y domingos, en KFC | Vigente hasta el 31 de diciembre de 2026 | Todo el país |
+| KFC | 25% de reintegro | Los sábados y domingos, en KFC | Vigente hasta el 31 de diciembre de 2026 | Todo el país |
+| KFC | 20% de reintegro | Los sábados y domingos, en KFC. Además: | Vigente hasta el 29 de noviembre de 2027 | Todo el país |
 | Kafea | 35% de reintegro | Los sábados y domingos, en Kafea | Vigente hasta el 25 de octubre de 2027 | Asunción |
 | Kafea | 25% de reintegro | Los sábados y domingos, en Kafea | Vigente hasta el 25 de octubre de 2027 | Asunción |
 | Kafea | 20% de reintegro | Los sábados y domingos, en Kafea. Además: | Vigente hasta el 09 de octubre de 2027 | Asunción |
-| Koggi | 20%; 35% de reintegro; 25% de reintegro; 20% de reintegro | los sábados | Vigente hasta el 24 de octubre de 2026 | Todo el país |
 | La Candelaria - Restaurant | 35% de reintegro | Los sábados y domingos, en La Candelaria - Restaurant | Vigente hasta el 25 de octubre de 2027 | Areguá |
 | La Candelaria - Restaurant | 25% de reintegro | Los sábados y domingos, en La Candelaria - Restaurant | Vigente hasta el 25 de octubre de 2027 | Areguá |
 | La Candelaria - Restaurant | 20% de reintegro | Los sábados y domingos, en La Candelaria - Restaurant. Además: | Vigente hasta el 06 de junio de 2027 | Areguá |
@@ -313,12 +306,12 @@ Total de beneficios/comercios: 820
 | Parador Campo 9 | 35% de reintegro | Los sábados y domingos, en Parador Campo 9 | Vigente hasta el 25 de octubre de 2027 | Campo 9 |
 | Parador Campo 9 | 25% de reintegro | Los sábados y domingos, en Parador Campo 9 | Vigente hasta el 25 de octubre de 2027 | Campo 9 |
 | Parador Campo 9 | 20% de reintegro | Los sábados y domingos, en Parador Campo 9. Además: | Vigente hasta el 11 de abril de 2027 | Campo 9 |
-| Paulista Grill Churrasquería | 35% de reintegro | Los sábados y domingos, en Paulista Grill | Vigente hasta el 25 de octubre de 2027 | Todo el país |
-| Paulista Grill Churrasquería | 25% de reintegro | Los sábados y domingos, en Paulista Grill | Vigente hasta el 25 de octubre de 2027 | Todo el país |
-| Paulista Grill Churrasquería | 20% de reintegro | Los sábados y domingos, en Paulista Grill. Además: | Vigente hasta el 27 de noviembre de 2026 | Todo el país |
 | Pederzani | 35% de reintegro | Los sábados y domingos, en Pederzani | Vigente hasta el 25 de octubre de 2027 | Asunción |
 | Pederzani | 25% de reintegro | Los sábados y domingos, en Pederzani | Vigente hasta el 25 de octubre de 2027 | Asunción |
 | Pederzani | 20% de reintegro | Los sábados y domingos, en Pederzani. Además: | Vigente hasta el 06 de agosto de 2027 | Asunción |
+| Pizza Hut | 35% de reintegro | Los sábados y domingos, en Pizza Hut | Vigente hasta el 31 de diciembre de 2026 | Todo el país |
+| Pizza Hut | 25% de reintegro | Los sábados y domingos, en Pizza Hut | Vigente hasta el 31 de diciembre de 2026 | Todo el país |
+| Pizza Hut | 20% de reintegro | Los sábados y domingos, en Pizza Hut. Además: | Vigente hasta el 29 de noviembre de 2027 | Todo el país |
 | Plaza Tamarindo | 35% de reintegro | Los sábados y domingos, en locales adheridos de Plaza Tamarindo | Vigente hasta el 25 de octubre de 2027 | Asunción |
 | Plaza Tamarindo | 25% de reintegro | Los sábados y domingos, en locales adheridos de Plaza Tamarindo | Vigente hasta el 25 de octubre de 2027 | Asunción |
 | Plaza Tamarindo | 20% de reintegro | los viernes, sábados y domingos: | Vigente hasta el 27 de agosto de 2027 | Asunción |
@@ -326,8 +319,9 @@ Total de beneficios/comercios: 820
 | Real Costanera Restaurante - Encarnación | 25% de reintegro | Los sábados y domingos, en Real Costanera - Encarnación | Vigente hasta el 25 de octubre de 2027 | Encarnación |
 | Real Costanera Restaurante - Encarnación | 20% de reintegro | Los sábados y domingos, en Real Costanera - Encarnación. Además: | Vigente hasta el 07 de agosto de 2027 | Encarnación |
 | Real Restaurante - Luque | 35% de reintegro | Los sábados y domingos, en Real Restaurante - Luque | Vigente hasta el 25 de octubre de 2027 | Luque |
+| Real Restaurante - Luque | 25% de reintegro | Los sábados y domingos, en Real Restaurante - Luque | Vigente hasta el 25 de octubre de 2027 | Luque |
 
-_Se omitieron 19 filas en este resumen; están en el CSV._
+_Se omitieron 17 filas en este resumen; están en el CSV._
 
 ## Heladerías (1)
 
@@ -335,12 +329,11 @@ _Se omitieron 19 filas en este resumen; están en el CSV._
 |---|---|---|---|---|
 | Kekala | 20%; 20% de reintegro | Los sábados | Vigente hasta el 12 de junio de 2027 | San Lorenzo |
 
-## Hogar (59)
+## Hogar (54)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
 | ARC Electrodomésticos | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 10 de diciembre de 2026 | Encarnación |
-| Arte & Company | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 27 de noviembre del 2026 | No especificado |
 | Bazar Emanuel | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 19 de abril de 2027 | Katueté (Canindeyú) |
 | Bella Casa | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 26 de agosto de 2027 | Encarnación |
 | Bristol | Hasta 18 cuotas sin intereses | Todos los días | Vigente hasta el 28 de enero del 2027 (*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal | No especificado |
@@ -362,13 +355,10 @@ _Se omitieron 19 filas en este resumen; están en el CSV._
 | Glan Living | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 03 de julio de 2027 | Encarnación |
 | Grupo Sauce - electrodomésticos | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 17 de septiembre de 2027 | Asunción |
 | Hoc Cell | 10%; Hasta 12 cuotas sin intereses; 10% de descuento | Todos los días | Vigente hasta el 11 de junio de 2027 | Concepción |
-| Hogar Feliz | Hasta 18 cuotas sin intereses | Todos los días | Vigente hasta el 04 de noviembre de 2026 | No especificado |
-| Impacto | 15%; Hasta 18 cuotas sin intereses; 10% de reintegro; 5% de reintegro; 15% de descuento | todos los días | Vigente hasta el 26 de diciembre de 2026 | Todo el país |
 | Inoga - Inmapol | Hasta 18 cuotas sin intereses; 25% de descuento | Todos los días | Vigente hasta 31 de julio de 2027 | Asunción |
 | Inverfin | Hasta 18 cuotas sin intereses | Todos los días | Vigente hasta el 08 de agosto de 2027 | Todo el país |
 | Jegua Deco Home | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 16 de noviembre de 2027 | Asunción |
-| Luminotecnia | 25%; 25% de reintegro; 20% de reintegro | Los jueves | Vigente hasta el 19 de octubre de 2027 | Todo el país |
-| Meyer Gini | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 05 de noviembre de 2026 | Asunción |
+| Luminotecnia | 25%; Hasta 12 cuotas sin intereses; 25% de reintegro; 20% de reintegro | todos los días | Vigente hasta el 19 de octubre de 2027 | Todo el país |
 | Mirno | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 22 de diciembre de 2026 | Luque |
 | Morare Electrodomésticos | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 07 de septiembre de 2027 | San Lorenzo |
 | Muebles Schmitz | Hasta 18 cuotas sin intereses | Todos los días | Vigente hasta el 08 de diciembre de 2026 | Nueva Esperanza (Canindeyú) |
@@ -380,9 +370,9 @@ _Se omitieron 19 filas en este resumen; están en el CSV._
 | Premium Colchones (Ortega Vigilancia) | 30%; Hasta 12 cuotas sin intereses; 30% de descuento | Todos los días | Vigente hasta el 26 de julio de 2027 | No especificado |
 | Produtel | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 09 de julio de 2027 | Ciudad del Este |
 | Progresar Electrodomésticos | 20%; hasta 12 cuotas sin intereses; 20% de reintegro | los jueves | Vigente hasta el 25 de febrero del 2027 (*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal | Encarnación |
-| Refrinar | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 26 de octubre del 2026 | Santa Rita (Alto Paraná) |
 | San Isidro - Showroom | Hasta 12 cuotas sin intereses; 25% de descuento | todos los días | Vigente hasta el 20 de febrero de 2027 | Encarnación |
 | San Rafael Hogar | 20%; hasta 18 cuotas sin intereses; 20% de descuento | Todos los días | Vigente hasta el 13 de febrero del 2027 | No especificado |
+| Sara Comercial | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 09 de diciembre de 2027 | Luque |
 | Servimar | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 22 de abril de 2027 | San Cristóbal (Alto Paraná) |
 | Show S.A. | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 03 de marzo de 2027 | No especificado |
 | Spinelli S.A | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 23 de agosto de 2027 | San Alberto (Alto Paraná) |
@@ -394,16 +384,14 @@ _Se omitieron 19 filas en este resumen; están en el CSV._
 | Vera e Hijos | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 24 de mayo de 2027 | Caaguazú |
 | Villa Morra Garden House | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 22 de enero de 2027 | Asunción |
 | Vivion - Materiales Eléctricos | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 23 de marzo de 2027 | Fernando de la Mora |
-| Xpar Autorrepuestos | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 22 de noviembre de 2026 | Todo el país |
 | ZR Distribuidora | 20%; hasta 12 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 11 de febrero de 2027 | Fernando de la Mora |
 | Ánima | Hasta 18 cuotas sin intereses | Todos los días | Vigente hasta el 21 de septiembre de 2027 | Asunción |
 | Ñe'ẽ Porã Tecnologia y confort | 20%; Hasta 12 cuotas sin intereses; 20% de reintegro | Todos los días | Vigente hasta el 17 de octubre de 2027 | San Ignacio, Misiones |
 
-## Hoteles (9)
+## Hoteles (8)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
-| Hotel Casa Blanca | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 29 de octubre de 2026 | Hernandarias |
 | Hotel Ibis | 15%; hasta 6 cuotas sin intereses; 15% de reintegro | todos los días | Vigente hasta el 11 de marzo de 2027 | Asunción |
 | Hotel Los Olivos | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 02 de abril de 2027 (*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal | San Estanislao |
 | Hotel Luxsur | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 25 de septiembre de 2027 | Encarnación |
@@ -439,22 +427,22 @@ _Se omitieron 19 filas en este resumen; están en el CSV._
 | Itacuá Bienes Raíces | hasta 24 cuotas sin intereses; 10% de descuento | Todos los días | Vigente hasta el 15 de marzo de 2027 | Asunción |
 | Rectora SAE | Hasta 18 cuotas sin intereses | Todos los días | Vigente hasta el 14 de agosto de 2027 | Mariano Roque Alonso |
 
-## Joyerías (5)
+## Joyerías (6)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
+| Esplendor Joyería | 20%; Hasta 12 cuotas sin intereses; 20% de descuento | todos los días | Vigente hasta el 18 de diciembre de 2027 | Asunción |
 | Franz Di Cor | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 07 de agosto de 2027 | Hernandarias |
 | PDPAOLA | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 14 de agosto de 2027 | Asunción |
 | Pandora | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 14 de agosto de 2027 | Asunción |
 | Relojeria Diamante | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 03 de agosto de 2027 | Nueva Esperanza (Canindeyú) |
 | Swarovski | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 14 de agosto de 2027 | Asunción |
 
-## Jugueterías (5)
+## Jugueterías (4)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
 | Beluga | 25% de reintegro; 20% de reintegro | los jueves | Vigente hasta el 21 de enero de 2027 | Asunción |
-| Espacio PLP | Hasta 18 cuotas sin intereses | Todos los días | Vigente hasta el 29 de octubre de 2026 | Curuguaty |
 | Juguetería Me Encanta | 15%; Hasta 12 cuotas sin intereses; 15% de descuento | Todos los días | Vigente hasta el 22 de julio de 2027 | No especificado |
 | Lili Kids | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 2 de febrero del 2027 | No especificado |
 | Teko Baby Shop & Juguetería | 20%; 20% de reintegro | Los jueves | Vigente hasta el 05 de febrero de 2027 | No especificado |
@@ -486,16 +474,15 @@ _Se omitieron 19 filas en este resumen; están en el CSV._
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
-| Municipalidades | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 13 de junio de 2027 | No especificado |
+| Municipalidades | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 13 de junio de 2027 | Todo el país |
 
-## Peluquerías y Spas (29)
+## Peluquerías y Spas (28)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
 | 1811 Salon | 35% de reintegro | Los sábados, en 1811 Salón | Vigente hasta el 16 de enero de 2027 | Fernando de la Mora |
 | 1811 Salon | 25% de reintegro | Los sábados, en 1811 Salón | Vigente hasta el 16 de enero de 2027 | Fernando de la Mora |
 | 1811 Salon | Hasta 6 cuotas sin intereses | todos los días: | Vigente hasta el 10 de abril de 2027 | Fernando de la Mora |
-| AS Alta Performance | 10%; hasta 12 cuotas sin intereses; 10% de descuento | Todos los días | Vigente hasta el 28 de noviembre de 2026 | Asunción |
 | Bomo | 35% de reintegro | Los sábados, en Bomo | Vigente hasta el 16 de enero de 2027 | Asunción |
 | Bomo | 25% de reintegro | Los sábados, en Bomo | Vigente hasta el 16 de enero de 2027 | Asunción |
 | Bomo | 20% de reintegro | Los sábados, en Bomo. Además: | Vigente hasta el 20 de noviembre de 2027 | Asunción |
@@ -545,32 +532,29 @@ _Se omitieron 19 filas en este resumen; están en el CSV._
 | Vans - Privilege | 25%; Hasta 12 cuotas sin intereses; 25% de reintegro | todos los días | Vigente hasta el 03 de junio de 2027 | Asunción |
 | Women'Secret - Privilege | 25%; Hasta 12 cuotas sin intereses; 25% de reintegro | todos los días | Vigente hasta el 07 de octubre de 2027 | Asunción |
 
-## Promociones especiales (23)
+## Promociones especiales (20)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
 | Adelanto en efectivo | hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 24 de junio de 2027 | Todo el país |
-| Bigg - Promo especial | 25%; 25% de reintegro | No especificado | Vigente hasta el 20 de enero de 2027 | Asunción |
-| Black Shopping Weekend | Hasta 12 cuotas sin intereses | No especificado | Vigente hasta el 29 de noviembre de 2026 | Todo el país |
-| Consorcio Travel | 35%; 35% de reintegro | No especificado | No especificado | Asunción |
-| DG Market - Distribuidora Gloria | 25%; 25% de reintegro; 20% de reintegro | No especificado | Vigente hasta el 21 de noviembre de 2026 | Asunción |
-| Farmacias Energy - Promo especial | Hasta 6 cuotas sin intereses | No especificado | No especificado | Todo el país |
-| Go Park | 20%; Hasta 6 cuotas sin intereses; 20% de reintegro | No especificado | No especificado | Asunción |
-| Jessica Torres Studio | 20%; 20% de reintegro | No especificado | Vigente hasta el 20 de noviembre de 2026 | Asunción |
-| Koala | Hasta 45% de descuento | Del 27 al 30 de noviembre, en Koala | Desde el 27 de noviembre de 2026 hasta el 30 de noviembre de 2026 | Todo el país |
-| Koala | 10% de reintegro | Del 27 al 30 de noviembre, en Koala | Desde el 27 de noviembre de 2026 hasta el 30 de noviembre de 2026 | Todo el país |
+| Bigg - Promo especial | 25%; 25% de reintegro | todos los días | Vigente hasta el 20 de enero de 2027 | Asunción |
+| Campaña Llamatón Teletón 2026 | Hasta 12 cuotas sin intereses | No especificado | Vigente hasta el 12 de diciembre de 2026 | Todo el país |
+| Celexx - Promo especial | 30%; 30% de reintegro | No especificado | Vigente hasta el 18 de diciembre de 2026 | Mariano Roque Alonso |
+| DG Market - Distribuidora Gloria | 25%; 25% de reintegro; 20% de reintegro | No especificado | Vigente hasta el 19 de noviembre de 2026 | Asunción |
+| Go Park | 20%; Hasta 6 cuotas sin intereses; 20% de reintegro | No especificado | Vigente hasta el 23 de diciembre de 2026 | Asunción |
+| Koala | Hasta 45% de descuento | Del 17 al 20 de diciembre, en Koala | Desde el 17 de diciembre de 2026 hasta el 20 de diciembre de 2026 | Todo el país |
+| Koala | 10% de reintegro | Del 17 al 20 de diciembre, en Koala | Desde el 17 de diciembre de 2026 hasta el 20 de diciembre de 2026 | Todo el país |
 | Koala | Hasta 12 cuotas sin intereses | todos los días: | Vigente hasta el 31 de agosto de 2027 | Todo el país |
 | La Almenas - Las Almenitas - Las Colinas - Campoalto - Torrefuerte | 10% de reintegro | Todos los días | Desde el 15 de octubre de 2026 hasta el 31 de octubre de 2026 | Todo el país |
 | La Almenas - Las Almenitas - Las Colinas - Campoalto - Torrefuerte | 8% de reintegro | Todos los días | Desde el 1 de noviembre de 2026 hasta el 30 de noviembre de 2026 | Todo el país |
 | La Almenas - Las Almenitas - Las Colinas - Campoalto - Torrefuerte | 6% de reintegro | Todos los días | Desde el 1 de diciembre de 2026 hasta el 31 de diciembre de 2026 | Todo el país |
 | La Almenas - Las Almenitas - Las Colinas - Campoalto - Torrefuerte | Hasta 12 cuotas sin intereses | Todos los días | Desde el 15 de octubre de 2026 hasta el 31 de diciembre de 2026 | Todo el país |
 | Las Hortensias - Cine | 50%; 50% de reintegro | Todos los días | Vigente hasta el 10 de junio del 2027 | Pilar |
-| Mango /Cortefiel / Pedro de Hierro | 25%; 25% de reintegro; 20% de reintegro | No especificado | Vigente hasta el 13 de noviembre de 2026 | Asunción |
-| Nissei - Cyber Day | Hasta 18 cuotas sin intereses | No especificado | Vigente hasta el 04 de noviembre de 2026 | Todo el país |
+| Mango /Cortefiel / Pedro de Hierro | 25%; 25% de reintegro; 20% de reintegro | No especificado | Vigente hasta el 23 de diciembre de 2026 | Asunción |
+| Nissei - Fin de año | 25%; 25% de reintegro; 20% de reintegro | No especificado | Vigente hasta el 23 de diciembre de 2026 | Asunción |
+| Promo Verano - Encarnación | 35%; 35% de reintegro; 25% de reintegro; 15% de reintegro; 20% de reintegro | Los sábados | Vigente hasta el 31 de diciembre de 2026 | Encarnación |
+| Promo Verano - San Bernardino | 35%; 35% de reintegro; 25% de reintegro; 15% de reintegro; 20% de reintegro; 10% de reintegro | Los sábados | Vigente hasta el 31 de diciembre de 2026 | San Bernardino |
 | Puerto Liebig | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 12 de marzo de 2027 | Asunción |
-| Spinelli S.A - Promo especial | 20%; 20% de reintegro | No especificado | Vigente hasta el 29 de noviembre de 2026 | San Alberto (Alto Paraná) |
-| Superspuma - Promo especial | 20%; 20% de reintegro | No especificado | No especificado | Todo el país |
-| The Vitamin Shoppe | 25%; 25% de reintegro | No especificado | Vigente hasta el 10 de noviembre de 2026 | Todo el país |
 | UNISAL Universidad San Lorenzo | 20%; Hasta 12 cuotas sin intereses; 20% de reintegro | todos los días | No especificado | Todo el país |
 
 ## Puma Flota (1)
@@ -579,7 +563,7 @@ _Se omitieron 19 filas en este resumen; están en el CSV._
 |---|---|---|---|---|
 | Puma Flota | Ver descripción | No especificado | No especificado | No especificado |
 
-## Salud (29)
+## Salud (26)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
@@ -587,7 +571,6 @@ _Se omitieron 19 filas en este resumen; están en el CSV._
 | CREA espacio para la familia | 15% en caja | Todos los días, en CREA espacio para la familia | Vigente hasta el 30 de abril del 2026 | Asunción |
 | CREA espacio para la familia | Hasta 12 cuotas sin intereses | Todos los días, en todos los laboratorios, clínicas y sanatorios del país | Vigente hasta el 31 de diciembre del 2026 | Asunción |
 | Caofa | 20%; 20% de reintegro | los jueves | Vigente hasta el 03 de diciembre de 2026 | Ciudad del Este |
-| Centro Auditivo | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 28 de octubre del 2026 | Asunción |
 | Clinica Clio clínica | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 7 de enero de 2027 | Asunción |
 | Clínica Blessed | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 23 de febrero del 2027 | No especificado |
 | Clínica Victoria | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 18 de febrero del 2027 | No especificado |
@@ -600,13 +583,11 @@ _Se omitieron 19 filas en este resumen; están en el CSV._
 | Interlab - Grupo Guide | 10%; Hasta 12 cuotas sin intereses; 5% de reintegro; 5% de descuento | Todos los días | Vigente hasta el 01 de junio del 2027 | Luque |
 | Laboratorio San Juan | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 12 de octubre de 2027 | San Juan Nepomuceno |
 | Laboratorios, clínicas y sanatorios del país | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 31 de diciembre del 2026 (*) No participan las tarjetas Pre-Pagas, Gourmet Card ni Cabal | No especificado |
-| Margraf Dental Center | Hasta 18 cuotas sin intereses | Todos los días | Vigente hasta el 21 de diciembre del 2026 | Asunción |
-| Microsonic | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 11 de noviembre de 2026 | Asunción |
+| Margraf Dental Center | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 22 de marzo de 2027 | Asunción |
 | Neolife | Hasta 18 cuotas sin intereses | Todos los días | Vigente hasta el 18 de abril de 2027 | Asunción |
 | Odontos | Hasta 18 cuotas sin intereses | Todos los días | Vigente hasta el 06 de agosto de 2027 | Todo el país |
 | Ortobionic | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 03 de diciembre de 2026 | Ciudad del Este |
 | Promedical | Hasta 18 cuotas sin intereses | Todos los días | Vigente hasta el 15 de octubre de 2027 | Asunción |
-| Sanatorio Le Blanc | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 22 de noviembre de 2026 | Ciudad del Este |
 | Smile Clínica Integral | 20%; Hasta 12 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 08 de julio de 2027 | Encarnación |
 | Óptica Luce | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 21 de agosto de 2027 | Asunción |
 | Óptica Mylan - WR Import | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 25 de mayo de 2027 | No especificado |
@@ -633,17 +614,17 @@ _Se omitieron 19 filas en este resumen; están en el CSV._
 | Progresar Corporation S.A. | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 18 de febrero de 2027 | No especificado |
 | Todo huerta | 10% de reintegro | los jueves | Vigente hasta el 28 de enero del 2027 | No especificado |
 
-## Supermercados (116)
+## Supermercados (119)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
 | A Punto Market - Tienda del Asadero | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 07 de abril de 2027 (*) No aplica para compras en patios de comida | Caaguazú |
-| Ahorramás "Miércoles de supermercados" | 25%; 25% de reintegro | Los miércoles | Vigente hasta el 02 de diciembre de 2026 | San Estanislao |
+| Ahorramás "Miércoles de supermercados" | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 08 de diciembre de 2027 | San Estanislao |
 | Alimentos Capri - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 03 de febrero de 2027 | Curuguaty |
 | Archi - Miércoles de Supermercados | 25%; 25% de reintegro | Los miércoles | Vigente hasta el 14 de abril de 2027 | No especificado |
 | Asuncena - Grupo Maciel - Miércoles de supermercados | 10%; 10% de reintegro | Los miércoles | Vigente hasta el 01 de septiembre de 2027 | San Juan Bautista |
 | Autoservice Santa Clara | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 30 de junio de 2027 | Coronel Bogado |
-| Autoservicio Guille - Miércoles de Supermercados | 20% | Los miércoles | Vigente hasta el 16 de diciembre de 2026 | Fram (Itapúa) |
+| Autoservicio Guille - Miércoles de Supermercados | 20% | Los miércoles | Vigente hasta el 22 de diciembre de 2027 | Fram (Itapúa) |
 | B2 Casa de Carnes | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 18 de febrero de 2027 | San Cristóbal (Alto Paraná) |
 | Beef Shop - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 10 de marzo de 2027 | Asunción |
 | Biggie Express - Miércoles de supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 08 de septiembre de 2027 | Todo el país |
@@ -653,7 +634,6 @@ _Se omitieron 19 filas en este resumen; están en el CSV._
 | Casa Grutter- Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 17 de marzo de 2027 | Asunción |
 | Casa Yasy - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 11 de mayo de 2027 | Concepción |
 | Comercial Armin | 10%; 10% de reintegro | Los miércoles | Vigente hasta el 18 de agosto de 2027 | No especificado |
-| Comercial Baratodo - Miércoles de supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 02 de diciembre de 2026 | Capiatá |
 | Comercial Elena - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 29 de septiembre de 2027 | Coronel Oviedo |
 | Comercial Insaurralde - Miércoles de supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 03 de marzo de 2027 | Caaguazú |
 | Comercial Liz - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 21 de octubre de 2027 | San Ignacio, Misiones |
@@ -675,15 +655,16 @@ _Se omitieron 19 filas en este resumen; están en el CSV._
 | Hipermercado El Pueblo - Miércoles de supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 07 de abril de 2027 | No especificado |
 | Hipermercado Luisito - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 15 de septiembre de 2027 | No especificado |
 | Kelita Supermarket - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 30 de junio de 2027 | Trinidad (Itapúa) |
-| Kingo Supermercados - Miércoles de Supermercados | 25%; 25% de reintegro | Los miércoles | Vigente hasta el 10 de diciembre de 2026 | Todo el país |
+| Kingo Supermercados - Miércoles de Supermercados | 25%; 25% de reintegro | Los miércoles | Vigente hasta el 10 de noviembre de 2027 | Todo el país |
 | LT Supermercado - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 01 de septiembre de 2027 | No especificado |
 | La Bomba Supermercados - Miércoles de Supermercados | 20%; Hasta 6 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 30 de diciembre de 2026 | No especificado |
 | La Canasta - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 25 de agosto de 2027 | Concepción |
 | La Criolla - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 10 de febrero de 2027 | No especificado |
 | La Economía - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 04 de noviembre de 2027 | Capiatá |
-| La Familia Villalba - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 02 de diciembre de 2026 | Encarnación |
+| La Familia Villalba - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 15 de junio de 2027 | Encarnación |
 | La Preferida - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 08 de septiembre de 2027 | Asunción |
-| La Sirenita - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 25 de noviembre de 2026 | Encarnación |
+| La Sirenita - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 19 de mayo de 2027 | Encarnación |
+| Lider Supermercado | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 13 de abril de 2027 | Todo el país |
 | Linalu Supermercado - "Miércoles de supermercados" | 10%; 10% de reintegro | Los miércoles | Vigente hasta el 13 de enero de 2027 | Pilar |
 | Los Hermanitos - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 21 de julio de 2027 | Encarnación |
 | Maxi Hipermercado - Miércoles de Supermercado | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 02 de septiembre de 2027 | Pedro Juan Caballero |
@@ -701,7 +682,7 @@ _Se omitieron 19 filas en este resumen; están en el CSV._
 | Real - Miércoles de Supermercados | 25%; 25% de reintegro | Los miércoles | Vigente hasta el 13 de abril de 2027 | No especificado |
 | Real Online - Miércoles de Supermercados | 30%; 30% de reintegro | Los miércoles | Vigente hasta el 13 de abril de 2027 | No especificado |
 | Rubencito - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 19 de mayo de 2027 | No especificado |
-| San Cayetano Comercial - Miércoles de Supermercados | 20%; Hasta 6 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 27 de noviembre de 2026 | Luque |
+| San Cayetano Comercial - Miércoles de Supermercados | 20%; Hasta 6 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 27 de septiembre de 2027 | Luque |
 | Stock Supermercados - Miércoles de Supermercados | 20%; Hasta 18 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 31 de diciembre de 2026 | Todo el país |
 | Super Favesa - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 03 de noviembre de 2027 | Coronel Oviedo |
 | Super Santa Rosa - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 03 de mayo de 2027 | Santa Rosa del Aguaray |
@@ -709,23 +690,22 @@ _Se omitieron 19 filas en este resumen; están en el CSV._
 | Supermercado 7 de Agosto - Miércoles de supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 29 de septiembre de 2027 | Tomás R. Pereira |
 | Supermercado Area 6 - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 08 de septiembre de 2027 | Hernandarias |
 | Supermercado Beto | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 13 de abril de 2027 | María Auxiliadora (Itapúa) |
+| Supermercado Boquerón - Miércoles de Supermercados | 20%; Hasta 12 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 17 de noviembre de 2027 | Filadelfia |
 | Supermercado Campo 9 - Miércoles de Supermercados | 10%; 10% de reintegro | Los miércoles | Vigente hasta el 17 de noviembre de 2027 | Campo 9 |
 | Supermercado Cardoso - Miércoles de supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 21 de abril de 2027 | Santa Rita (Alto Paraná) |
 | Supermercado Cavian - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 16 de junio de 2027 | San Estanislao |
 | Supermercado Colonias Unidas - Miércoles de Supermercados | 15%; 15% de reintegro | Los miércoles | Vigente hasta el 05 de mayo de 2027 | Obligado, Itapúa |
 | Supermercado Colón - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 25 de enero de 2027 | Guarambaré |
 | Supermercado Coop . Yguazu - Miércoles de supermercados | 10%; 10% de reintegro | Los miércoles | Vigente hasta el 20 de octubre de 2027 | Yguazú |
-| Supermercado D y S - Miércoles de Supermercados | 20%; Hasta 12 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 02 de diciembre de 2026 | Filadelfia |
 | Supermercado El Cacique S.R.L - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 20 de enero de 2027 | No especificado |
 
-_Se omitieron 36 filas en este resumen; están en el CSV._
+_Se omitieron 39 filas en este resumen; están en el CSV._
 
 ## Tiendas (198)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
 | 360 Sneaker Store | 25%; Hasta 12 cuotas sin intereses; 25% de reintegro; 20% de reintegro | todos los días | Vigente hasta el 03 de junio de 2027 | Asunción |
-| A Y L Tienda | 20%; 20% de reintegro | los jueves | Vigente hasta el 23 de noviembre del 2026 | No especificado |
 | AB Alejandro Benítez Calzados - Encarnación | 20%; 20% de reintegro | Los jueves | Vigente hasta el 27 de mayo de 2027 | Encarnación |
 | AL Store | 20%; 20% de reintegro | Los jueves | Vigente hasta el 17 de junio de 2027 | No especificado |
 | Active | 20%; 20% de reintegro | Los jueves | Vigente hasta el 19 de febrero de 2027 | Naranjal |
@@ -746,6 +726,7 @@ _Se omitieron 36 filas en este resumen; están en el CSV._
 | Balboa | Hasta 12 cuotas sin intereses; 25% de reintegro; 20% de reintegro | todos los días | Vigente hasta el 03 de junio de 2027 | Asunción |
 | Barista Róga | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 31 de diciembre del 2026 | Asunción |
 | Belvi Studio | 20%; 20% de reintegro | Los jueves | Vigente hasta el 19 de febrero de 2027 | Naranjal |
+| Bendecida Boutique | 20%; 20% de reintegro | Los jueves | Vigente hasta el 25 de noviembre de 2027 | Todo el país |
 | Benditta Collection | 25%; Hasta 12 cuotas sin intereses; 10% de reintegro; 15% de descuento | todos los días | Vigente hasta el 09 de marzo de 2027 | Encarnación |
 | Bertoni | 25%; Hasta 12 cuotas sin intereses; 25% de reintegro; 20% de reintegro | todos los días | Vigente hasta el 15 de enero de 2027 | Todo el país |
 | Birkenstock | 20%; 20% de reintegro | Los jueves | Vigente hasta el 18 de mayo de 2027 | Asunción |
@@ -753,7 +734,7 @@ _Se omitieron 36 filas en este resumen; están en el CSV._
 | Body Sculpt | hasta 12 cuotas sin intereses; 20% en caja | todos los días | Vigente hasta el 04 de febrero del 2027 | No especificado |
 | Buscapies | 20%; hasta 6 cuotas sin intereses; 20% de reintegro | todos los días | Vigente desde el 15 de enero de 2026 hasta el 7 de enero de 2027 | Encarnación |
 | CEI Calzados | 20%; hasta 12 cuotas sin intereses; 20% de reintegro | todos los días | Vigente desde el 15 de enero de 2026 hasta el 27 de enero de 2027 | Todo el país |
-| Casa Bakunovich | 20%; hasta 12 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 22 de diciembre del 2026 | Encarnación |
+| Casa Bakunovich | 20%; Hasta 12 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 23 de diciembre de 2027 | Encarnación |
 | Casa China | 15%; 15% de reintegro | Los jueves | Vigente hasta el 08 de junio de 2027 | Katueté (Canindeyú) |
 | Casa Heri Calzados | 20%; 20% de reintegro | Los jueves | Vigente hasta el 21 de enero de 2027 | Encarnación |
 | Casa Miró | 20%; Hasta 12 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 30 de septiembre de 2027 | Encarnación |
@@ -777,6 +758,7 @@ _Se omitieron 36 filas en este resumen; están en el CSV._
 | Dilara Boutique | 20%; hasta 6 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 15 de abril de 2027 | Encarnación |
 | Discovery Foot Wear | 30%; Hasta 12 cuotas sin intereses; 30% de descuento | todos los días | Vigente hasta el 30 de mayo de 2027 | Asunción |
 | Dudalina | 25%; Hasta 12 cuotas sin intereses; 10% de reintegro; 15% de descuento | todos los días | Vigente hasta el 09 de marzo de 2027 | Encarnación |
+| Dynasty Calzados | 20%; 20% de reintegro | Los jueves | Vigente hasta el 20 de octubre de 2027 | Todo el país |
 | El Juguetero | 20%; hasta 12 cuotas sin intereses; 20% de descuento | todos los días | Vigente hasta el 19 de mayo de 2027 | San Ignacio, Misiones |
 | El Mundo del Cotillón | 20%; Hasta 12 cuotas sin intereses; 20% de reintegro | todos los días | Vigente hasta el 20 de agosto de 2027 | Encarnación |
 | El Negro Suplementos | 35%; Hasta 12 cuotas sin intereses; 15% de reintegro; 10% de reintegro; 35% de descuento | todos los días | Vigente hasta el 17 de junio de 2027 | Asunción |
@@ -798,16 +780,15 @@ _Se omitieron 36 filas en este resumen; están en el CSV._
 | Giorgio Redaelli | 20%; 20% de reintegro | los jueves | Vigente hasta el 27 de mayo de 2027 | Asunción |
 | Glamore Shoes | 20%; 25% de reintegro; 20% de reintegro | Los jueves | Vigente hasta el 05 de febrero de 2027 | Asunción |
 | Guess | 25%; Hasta 12 cuotas sin intereses; 25% de reintegro; 20% de reintegro | todos los días | Vigente hasta el 01 de julio de 2027 | San Lorenzo |
+| Guns Urban Wear. | 15%; Hasta 6 cuotas sin intereses; 20% de descuento | todos los días | Vigente hasta el 23 de diciembre de 2027 | Asunción |
 | HeartWood | 20%; 20% de reintegro | los jueves | Vigente hasta el 12 de agosto de 2027 | Santa Rita (Alto Paraná) |
 | Hey Dude | 25%; Hasta 12 cuotas sin intereses; 25% de reintegro; 20% de reintegro | todos los días | Vigente hasta el 01 de julio de 2027 | Asunción |
 | Hope | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 14 de agosto de 2027 | Asunción |
 | Huggle | 20%; 20% de reintegro | Los jueves | Vigente hasta el 11 de noviembre de 2027 | Asunción |
-| ISDIN | 25%; Hasta 12 cuotas sin intereses; 25% de reintegro; 20% de reintegro | todos los días | Vigente hasta el 07 de octubre de 2027 | No especificado |
-| Intershop | Hasta 18 cuotas sin intereses | Todos los días | Vigente hasta el 10 de abril del 2027 | Ciudad del Este |
 
 _Se omitieron 118 filas en este resumen; están en el CSV._
 
-## Vehículos (39)
+## Vehículos (41)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
@@ -821,6 +802,7 @@ _Se omitieron 118 filas en este resumen; están en el CSV._
 | Chacomer Automotores | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 03 de noviembre de 2027 | Todo el país |
 | Chacomer S.A.E | 20%; Hasta 18 cuotas sin intereses; 10% de reintegro; 10% de descuento | todos los días | Vigente hasta el 21 de octubre de 2027 | Todo el país |
 | Classic Motos | Hasta 12 cuotas sin intereses | Todos los días | Vigente desde el 27 de mayo de 2025 hasta el 26 de mayo de 2027 | No especificado |
+| Cycles Shop | Hasta 12 cuotas sin intereses; 15% de descuento | todos los días | Vigente hasta el 15 de diciembre de 2027 | Asunción |
 | DIM Sport | Hasta 18 cuotas sin intereses | Todos los días | Vigente hasta el 31 de diciembre de 2026 | Asunción |
 | Damper Repuestos | 10%; hasta 12 cuotas sin intereses; 10% de descuento | Todos los días | Vigente hasta el 11 de febrero de 2027 | Curuguaty |
 | Dido Bike | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 09 de marzo de 2027 | Naranjal |
@@ -841,6 +823,7 @@ _Se omitieron 118 filas en este resumen; están en el CSV._
 | Motorplaza | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 27 de marzo de 2027 | Asunción |
 | Motorrepuestos Carlos | 20%; hasta 12 cuotas sin intereses; 15% de reintegro | todos los días | Vigente hasta el 15 de abril de 2027 | Col. Independencia |
 | Nasser Cubiertas | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 22 de agosto de 2027 | No especificado |
+| Neumar | Hasta 24 cuotas sin intereses | Todos los días | Vigente hasta el 14 de junio de 2027 | Luque |
 | Neumáticos | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 21 de enero de 2027 | Encarnación |
 | Perfecta Automotores | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 27 de marzo de 2027 | No especificado |
 | Premium Repuestos | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 15 de enero del 2027 | No especificado |

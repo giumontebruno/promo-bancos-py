@@ -62,6 +62,28 @@ def card_summary(card):
     return name, discount
 
 
+def benefit_identity(card, category_url):
+    """Read provider IDs; the last argument is only a display name.
+
+    Itaú escapes apostrophes as HTML entities in merchant names, but
+    BeautifulSoup decodes them before this function sees the attribute.
+    Require a complete buscar(...) call and numeric IDs; allow punctuation
+    in the final display argument rather than interpreting it as JS.
+    """
+    onclick = card.get("onclick", "")
+    match = re.fullmatch(
+        r"""\s*buscar\(\s*(['"])([0-9]+)\1\s*,\s*(['"])([0-9]+)\3\s*,\s*(['"])(.*?)\5\s*\)\s*;?\s*""",
+        onclick,
+        flags=re.S,
+    )
+    if not match:
+        raise ValueError(
+            f"Itaú: unrecognized benefit card in {category_url}; preserving previous export"
+        )
+    # Only the numeric IDs enter the official detail URL.
+    return match.group(2), match.group(4), match.group(6)
+
+
 def discover_categories(soup):
     categories = []
     seen_categories = set()
@@ -132,11 +154,7 @@ def main(use_cache=False):
         if not category_cards:
             raise ValueError(f"Itaú: empty or inaccessible category {cat['url']}; preserving previous export")
         for card in category_cards:
-            onclick = card.get("onclick", "")
-            m = re.search(r"buscar\('([^']+)','([^']+)','([^']*)'\)", onclick)
-            if not m:
-                raise ValueError(f"Itaú: unrecognized benefit card in {cat['url']}; preserving previous export")
-            b, c, onclick_name = m.groups()
+            b, c, onclick_name = benefit_identity(card, cat["url"])
             key = (b, c)
             if key in seen_details:
                 continue
