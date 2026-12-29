@@ -132625,6 +132625,62 @@
   {
     "bank": "Itaú",
     "category": "Punta Del Este (UY)",
+    "merchant_name": "EL VIRREY",
+    "merchant_locations_or_group": "",
+    "benefit_summary": "15%; Beneficios Exclusivos",
+    "benefit_type": "descuento",
+    "percentages": [
+      "15%"
+    ],
+    "promotion_days": [
+      "lunes",
+      "martes",
+      "miércoles",
+      "jueves",
+      "viernes",
+      "sábado",
+      "domingo"
+    ],
+    "month_days": [],
+    "last_days_of_month": 0,
+    "ordinal_weekdays": [],
+    "day_text": "Todos los días",
+    "validity": "2021-12-15 hasta 2027-02-28",
+    "source_period_end": "",
+    "caps_and_minimums": "",
+    "level_rules": "",
+    "level_benefits": [],
+    "special_flags": [],
+    "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32179",
+    "source_page_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32179",
+    "raw_detail": "15% de ahorro Todos los días pagando con tus tarjetas de crédito Itaú. Del 1 de diciembre 2026 al 28 de febrero de 2027. No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales.",
+    "source_warning": "",
+    "verified_cards": "",
+    "original_source_text": "",
+    "source_purchase_validity": "Desde 2026-12-01 hasta 2027-02-28",
+    "id": "fe2005760f177723",
+    "source_checked_at": "2026-12-29T22:02:53.845736+00:00",
+    "source_file_updated_at": "2026-12-29T15:58:01Z",
+    "terms": {
+      "version": 1,
+      "starts_on": "2026-12-01",
+      "ends_on": "2027-02-28",
+      "conflicting_dates": false,
+      "limits": [],
+      "cards": [
+        "Tarjetas de crédito Itaú"
+      ],
+      "exclusions": [
+        "No aplica a tarjetas de crédito AMERICAN EXPRESS, BE, empresariales"
+      ],
+      "additional": [],
+      "issues": [],
+      "status": "parsed"
+    }
+  },
+  {
+    "bank": "Itaú",
+    "category": "Punta Del Este (UY)",
     "merchant_name": "ELMO",
     "merchant_locations_or_group": "",
     "benefit_summary": "15%; Beneficios Exclusivos",

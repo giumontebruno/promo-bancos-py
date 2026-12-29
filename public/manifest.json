@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T15:57:57.100294+00:00",
-  "promotion_count": 4803,
+  "generated_at": "2026-12-29T22:03:25.104339+00:00",
+  "promotion_count": 4804,
   "banks": [
     "Atlas",
     "BNF",
@@ -5930,13 +5930,6 @@
       "bank": "Itaú",
       "merchant_name": "DOS HERMANAS",
       "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32191",
-      "last_known_ends_on": "2027-02-28"
-    },
-    "fe2005760f177723": {
-      "reason": "not_in_current_sources",
-      "bank": "Itaú",
-      "merchant_name": "EL VIRREY",
-      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32179",
       "last_known_ends_on": "2027-02-28"
     },
     "ffefd37b4ffb06e2": {
