@@ -66,8 +66,8 @@ Total de beneficios/comercios: 798
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
-| Contimarket - 25% | 25% de reintegro | 2026-12-10 | Vigente hasta el 31 de diciembre de 2026 | Todo el país |
-| Contimarket.com | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 31 de diciembre de 2026 | Todo el país |
+| Contimarket - 25% | 25% de reintegro | 2027-01-04 | Vigente hasta el 31 de diciembre de 2027 | Todo el país |
+| Contimarket.com | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 31 de diciembre de 2027 | Todo el país |
 
 ## Courier (1)
 
@@ -532,7 +532,7 @@ _Se omitieron 14 filas en este resumen; están en el CSV._
 | Vans - Privilege | 25%; Hasta 12 cuotas sin intereses; 25% de reintegro | todos los días | Vigente hasta el 03 de junio de 2027 | Asunción |
 | Women'Secret - Privilege | 25%; Hasta 12 cuotas sin intereses; 25% de reintegro | todos los días | Vigente hasta el 07 de octubre de 2027 | Asunción |
 
-## Promociones especiales (20)
+## Promociones especiales (19)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
@@ -552,10 +552,9 @@ _Se omitieron 14 filas en este resumen; están en el CSV._
 | Las Hortensias - Cine | 50%; 50% de reintegro | Todos los días | Vigente hasta el 10 de junio del 2027 | Pilar |
 | Mango /Cortefiel / Pedro de Hierro | 25%; 25% de reintegro; 20% de reintegro | No especificado | Vigente hasta el 23 de diciembre de 2026 | Asunción |
 | Nissei - Fin de año | 25%; 25% de reintegro; 20% de reintegro | No especificado | Vigente hasta el 23 de diciembre de 2026 | Asunción |
-| Promo Verano - Encarnación | 35%; 35% de reintegro; 25% de reintegro; 15% de reintegro; 20% de reintegro | Los sábados | Vigente hasta el 31 de diciembre de 2026 | Encarnación |
-| Promo Verano - San Bernardino | 35%; 35% de reintegro; 25% de reintegro; 15% de reintegro; 20% de reintegro; 10% de reintegro | Los sábados | Vigente hasta el 31 de diciembre de 2026 | San Bernardino |
+| Promo Verano - Encarnación | 35%; 25% de reintegro; 20% de reintegro; 15% de reintegro | Los sábados | Vigente hasta el 28 de febrero de 2027 | Encarnación |
+| Promo Verano - San Bernardino | 35%; 25% de reintegro; 20% de reintegro; 15% de reintegro; 10% de reintegro | Los sábados | Vigente hasta el 28 de febrero de 2027 | San Bernardino |
 | Puerto Liebig | Hasta 12 cuotas sin intereses | Todos los días | Vigente hasta el 12 de marzo de 2027 | Asunción |
-| UNISAL Universidad San Lorenzo | 20%; Hasta 12 cuotas sin intereses; 20% de reintegro | todos los días | No especificado | Todo el país |
 
 ## Puma Flota (1)
 
@@ -633,7 +632,7 @@ _Se omitieron 14 filas en este resumen; están en el CSV._
 | Carniceria Vera - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 14 de abril de 2027 | Encarnación |
 | Casa Grutter- Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 17 de marzo de 2027 | Asunción |
 | Casa Yasy - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 11 de mayo de 2027 | Concepción |
-| Comercial Armin | 10%; 10% de reintegro | Los miércoles | Vigente hasta el 18 de agosto de 2027 | No especificado |
+| Comercial Armin | 10%; 10% de reintegro | Los miércoles | Vigente hasta el 18 de agosto de 2027 | Todo el país |
 | Comercial Elena - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 29 de septiembre de 2027 | Coronel Oviedo |
 | Comercial Insaurralde - Miércoles de supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 03 de marzo de 2027 | Caaguazú |
 | Comercial Liz - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 21 de octubre de 2027 | San Ignacio, Misiones |
@@ -643,8 +642,8 @@ _Se omitieron 14 filas en este resumen; están en el CSV._
 | Delimarket - Miércoles de Supermercados | 20%; Hasta 18 cuotas sin intereses; 25% de reintegro; 20% de reintegro | todos los días | Vigente hasta el 31 de diciembre de 2026 | Asunción |
 | Despensa Artu - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 28 de mayo de 2027 | Coronel Bogado |
 | Don Pedro - Tienda de Alimentos | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 03 de marzo de 2027 | Ma. Auxiliadora (Itapúa) |
-| El Ahorrazo Supermayorista | 20% de reintegro | Los miércoles, en El Ahorrazo Supermayorista | Vigente hasta el 07 de abril de 2027 | No especificado |
-| El Ahorrazo Supermayorista | 20% de reintegro | el segundo sábado de cada mes: | Vigente hasta el 10 de julio de 2027 | No especificado |
+| El Ahorrazo Supermayorista | 20% de reintegro | Los miércoles, en El Ahorrazo Supermayorista | Vigente hasta el 07 de abril de 2027 | Todo el país |
+| El Ahorrazo Supermayorista | 20% de reintegro | el segundo sábado de cada mes: | Vigente hasta el 10 de julio de 2027 | Todo el país |
 | El Amanecer - Miércoles de Supermercados | 10%; 10% de reintegro | Los miércoles | Vigente hasta el 25 de agosto de 2027 | San Juan Bautista |
 | Emanuel Supermercado - Miércoles de Supermercados | 20%; 20% de reintegro | Los miércoles | Vigente hasta el 30 de diciembre de 2026 | Bella Vista |
 | Fortis Mayorista | 10%; 10% de reintegro | Primer sábado y domingo de cada mes, en Fortis Mayorista - 10% de reintegro en el extracto, pagando exclusivamente con las tarjetas de crédito Dinelco Continental | Vigente hasta el 31 de diciembre de 2026 | No especificado |
@@ -702,7 +701,7 @@ _Se omitieron 14 filas en este resumen; están en el CSV._
 
 _Se omitieron 37 filas en este resumen; están en el CSV._
 
-## Tiendas (197)
+## Tiendas (198)
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia | Ciudad |
 |---|---|---|---|---|
@@ -787,7 +786,7 @@ _Se omitieron 37 filas en este resumen; están en el CSV._
 | Huggle | 20%; 20% de reintegro | Los jueves | Vigente hasta el 11 de noviembre de 2027 | Asunción |
 | ISDIN | 25%; Hasta 12 cuotas sin intereses; 25% de reintegro; 20% de reintegro | todos los días | Vigente hasta el 07 de octubre de 2027 | No especificado |
 
-_Se omitieron 117 filas en este resumen; están en el CSV._
+_Se omitieron 118 filas en este resumen; están en el CSV._
 
 ## Vehículos (41)
 

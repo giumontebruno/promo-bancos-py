@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28T17:50:51.291613+00:00",
-  "promotion_count": 4805,
+  "generated_at": "2026-12-29T15:57:57.100294+00:00",
+  "promotion_count": 4803,
   "banks": [
     "Atlas",
     "BNF",
@@ -59,7 +59,6 @@
     "Estudios Jurídicos",
     "Estética",
     "Eventos",
-    "FERIA ASUNCION",
     "Farmacias",
     "Farmacias y Perfumerías",
     "Fast Food",
@@ -93,6 +92,7 @@
     "Laboratorios",
     "Librería y Papelería",
     "Librerías",
+    "META, 360, VANS, ADIDAS Y BALBOA",
     "MasterCard Debit",
     "Mayoristas",
     "Mecánica",
@@ -101,6 +101,7 @@
     "Muebles",
     "Multitiendas",
     "Municipalidades",
+    "NIKE, ROOKIE Y ACADEMY",
     "Niños",
     "Otros",
     "PROMOS ESPECIALES",
@@ -2103,7 +2104,7 @@
     "749b4a199af462b7": "7962b0a6825ffb25",
     "36aba6bc35670f21": "b153e1cd0494d534",
     "492690ff0f68bb90": "798d6244d74f1073",
-    "2c139621d5eca701": "d482354c19639f98",
+    "2c139621d5eca701": "bc21b54f00b37c3b",
     "e40a8e0a968ff8e0": "e7ca90295302206f",
     "560f3834ff9095b4": "e27ebc48003a55ba",
     "e388e4f22aea84e1": "983cf3d6a94bd22e",
@@ -2156,7 +2157,13 @@
     "59763a7398592a56": "7169755bedef5f56",
     "334a4c57e0b45eaf": "c7ca98d4ce3e02e5",
     "5147e83072002785": "f013429681793001",
-    "8f681222885b27df": "45d06f494a88bd07"
+    "8f681222885b27df": "45d06f494a88bd07",
+    "882e4a2851e246a3": "75d131fc760abce3",
+    "f781ac3004b9b700": "7f21761de0add6a2",
+    "b165c6ecb4887e05": "b44fda2919d1fb76",
+    "cc0559d148451212": "fd57035c451f9341",
+    "d482354c19639f98": "bc21b54f00b37c3b",
+    "68a2bcba5499b82c": "6a9d084498a7a816"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {
@@ -5861,6 +5868,125 @@
       "merchant_name": "Guns Urban Wear.",
       "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1",
       "last_known_ends_on": "2027-12-23"
+    },
+    "7c3f05fd71ebb681": {
+      "reason": "not_in_current_sources",
+      "bank": "Continental",
+      "merchant_name": "UNISAL Universidad San Lorenzo",
+      "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1",
+      "last_known_ends_on": null
+    },
+    "cc6738a6ad85c430": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "ARENAS",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32208",
+      "last_known_ends_on": "2027-02-28"
+    },
+    "c1d8b19b4ab06e0f": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "BETTYS",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32205",
+      "last_known_ends_on": "2027-02-28"
+    },
+    "6474c53151d77ae3": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "BIGOTE",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32204",
+      "last_known_ends_on": "2027-02-28"
+    },
+    "d234493b04ff303d": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "BLEND",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32202",
+      "last_known_ends_on": "2027-02-28"
+    },
+    "d8d9d75ee8f4d2b3": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "BUNGALOW SUIZO",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32121",
+      "last_known_ends_on": "2027-02-28"
+    },
+    "9f6fb07491e1a3e8": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "CASA ITAU",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32199",
+      "last_known_ends_on": "2027-02-28"
+    },
+    "a5f20e661b4bc394": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "CRUDO",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32194",
+      "last_known_ends_on": "2027-02-28"
+    },
+    "4b148c54052d44ee": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "DOS HERMANAS",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32191",
+      "last_known_ends_on": "2027-02-28"
+    },
+    "fe2005760f177723": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "EL VIRREY",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32179",
+      "last_known_ends_on": "2027-02-28"
+    },
+    "ffefd37b4ffb06e2": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "HOLA QUE TAL",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32188",
+      "last_known_ends_on": "2027-02-28"
+    },
+    "88b4226abb3d9b82": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "KOFFEE SKATES",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32186",
+      "last_known_ends_on": "2027-02-28"
+    },
+    "d9541b42e9ccab30": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "MERCADO VERDE",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32173",
+      "last_known_ends_on": "2027-02-28"
+    },
+    "9a2994951b62abe4": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "NARBONA",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32184",
+      "last_known_ends_on": "2027-02-28"
+    },
+    "71577589953c5113": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "OVO",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32183",
+      "last_known_ends_on": "2027-02-28"
+    },
+    "a0b170ed9a881c02": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "PARADOR BIKINI",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=32181",
+      "last_known_ends_on": "2027-02-28"
+    },
+    "a0d2dd4a9439b083": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "Starbucks",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=31415",
+      "last_known_ends_on": "2027-02-28"
     }
   },
   "schema_version": 2

@@ -1,5 +1,5 @@
 {
-  "source_cards": 60,
+  "source_cards": 64,
   "published_variants": 70,
   "withheld": [
     {
@@ -9,7 +9,7 @@
     },
     {
       "merchant": "PUNTOFARMA",
-      "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1793193311.pdf",
+      "source": "https://www.universitaria.coop/assets_front/img/promos/1798549855.pdf",
       "reason": "El título no identifica una tasa o cantidad de cuotas verificable"
     },
     {
@@ -41,6 +41,26 @@
       "merchant": "SANTA CLARA",
       "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1793298079.pdf",
       "reason": "No se encontró el 10% revisado en el PDF"
+    },
+    {
+      "merchant": "EL AHORRAZO",
+      "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1798551378.pdf",
+      "reason": "La tabla del PDF ya no coincide con las tasas revisadas"
+    },
+    {
+      "merchant": "HIPERMERCADO LUISITO",
+      "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1798551729.pdf",
+      "reason": "El título no identifica una tasa o cantidad de cuotas verificable"
+    },
+    {
+      "merchant": "KINGO",
+      "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1798551106.pdf",
+      "reason": "El título no identifica una tasa o cantidad de cuotas verificable"
+    },
+    {
+      "merchant": "SUPERMERCADO REAL",
+      "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1798551963.pdf",
+      "reason": "El título no identifica una tasa o cantidad de cuotas verificable"
     },
     {
       "merchant": "CHACOMER",

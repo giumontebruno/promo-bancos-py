@@ -2,7 +2,7 @@
 
 Fuente: https://www.itau.com.py/beneficios
 
-Total de beneficios: 554
+Total de beneficios: 538
 
 ## Alemania Cell
 
@@ -50,24 +50,12 @@ Total de beneficios: 554
 |---|---|---|---|
 | Monalisa | 10 Cuotas sin intereses 5 %; Tenés 5% adicional pagando con Gpay o Apple Pay + hasta 10 cuotas sin intereses | No especificado | 2025-02-12 hasta 2027-01-03 |
 
-## FERIA ASUNCION
-
-| Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
-|---|---|---|---|
-| Feria Asunción | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses. | No especificado | 2025-03-14 hasta 2026-12-31 |
-
 ## Gastronomía
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
 |---|---|---|---|
 | El Mundo del Asado | 10 Cuotas sin intereses 20 % Hasta; Tenes 15% de ahorro con todas las tarjetas de crédito + 5% con las tarjetas de crédito Personal Bank y hasta 10 cuotas sin intereses | No especificado | 2026-06-05 hasta 2027-01-31 |
 | Festa | 20 %; Tenes 20% de ahorro. | No especificado | 2026-01-01 hasta 2027-01-31 |
-
-## H&M
-
-| Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
-|---|---|---|---|
-| H&M | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses. | No especificado | 2026-08-13 hasta 2026-12-31 |
 
 ## Itaú Personal Bank
 
@@ -76,6 +64,15 @@ Total de beneficios: 554
 | Biggie | 20 %; 20% de ahorro. | No especificado | 2025-08-01 hasta 2027-03-05 |
 | Loccitane | 5 % 10 Cuotas sin intereses; Tenes 5% adicional pagando con GPAY y APPLE PAY y hasta 10 cuotas sin intereses. | No especificado | 2025-01-01 hasta 2027-01-03 |
 | Yute | 15 % 6 Cuotas sin intereses; Tenes 15% de ahorro y hasta 6 cuotas sin intereses. | No especificado | 2025-11-08 hasta 2027-03-16 |
+
+## META, 360, VANS, ADIDAS Y BALBOA
+
+| Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
+|---|---|---|---|
+| 360 | 30 % 6 Cuotas sin intereses; 30% de ahorro + hasta 6 cuotas sin intereses | No especificado | 2026-12-29 hasta 2026-12-30 |
+| Adidas | 30 % 6 Cuotas sin intereses; 30% de ahorro + hasta 6 cuotas sin intereses | No especificado | 2026-12-29 hasta 2026-12-30 |
+| Meta Sports | 30 % 6 Cuotas sin intereses; 30% de ahorro + hasta 6 cuotas sin intereses | No especificado | 2026-12-29 hasta 2026-12-30 |
+| Vans | 30 % 6 Cuotas sin intereses; 30% de ahorro + hasta 6 cuotas sin intereses | No especificado | 2026-12-29 hasta 2026-12-30 |
 
 ## MasterCard Debit
 
@@ -98,6 +95,13 @@ Total de beneficios: 554
 | Starbucks | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
 | Sushi Pop | 20 %; 20% de reintegro. | Lunes a Viernes | 2025-01-01 hasta 2027-03-31 |
 
+## NIKE, ROOKIE Y ACADEMY
+
+| Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
+|---|---|---|---|
+| Nike | 30 % 6 Cuotas sin intereses; 30% de ahorro + hasta 6 cuotas sin intereses | No especificado | 2026-12-29 hasta 2026-12-30 |
+| Rookie | 30 % 6 Cuotas sin intereses; 30% de ahorro + hasta 6 cuotas sin intereses | No especificado | 2026-12-29 hasta 2026-12-30 |
+
 ## Niños
 
 | Comercio/Promoción | Descuento / beneficio | Día | Vigencia |
@@ -114,29 +118,28 @@ Total de beneficios: 554
 | ALGO DE MI | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | ALISON CAFE | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | ALISON PIZZA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
+| ALMACEN DE CAMPO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | ANIMA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | ANTONINO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| ARENAS | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | ATREVIDA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | Almacen De Pizzas | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | BALLENEROS | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | BE TRUE | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| BETTYS | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| BIGOTE | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| BLEND | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
+| BOTERO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | BOULEVARD DE LAS PALMERAS | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | BROTE | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| BUNGALOW SUIZO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
+| Bikini Bistro | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | CAFE DE LA MANSA ZUNINO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
+| CAFE DE PLAYA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | CAFE EL TESORO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | CANTINA DEL MAR | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | CANTINA DEL VIGIA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | CAPRICCIOSA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| CASA ITAU | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | CASA VILARO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | CERRO DEL TORO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | CHIVIPIZZA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| CRUDO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
+| CLUB SANDWICH | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
+| COFRE | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | CRUZ SUR | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | CURADO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | Casa Astigarraga | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
@@ -144,28 +147,23 @@ Total de beneficios: 554
 | Crepas | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | DEGUARDA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | DELISS | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| DOS HERMANAS | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | EL ABRAZO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | EL SECRETO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| EL VIRREY | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | ELMO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | FLAMA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | FRANCES.CO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | FREDDO | 2x1; 2x1 | Todos los días | 2018-12-15 hasta 2027-02-28 |
 | HARVEST | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | HASAMI | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| HOLA QUE TAL | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | HOY | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | IL BARETTO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | IL BELVEDERE | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| KOFFEE SKATES | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | LA CAVA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | LA COLMENA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | LA SUSANA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | LA TABERNA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | LIBROS LIBROS | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | LIGHTHOUSE | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| MERCADO VERDE | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | MI PIACE | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | MIABISTRO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | MIRO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
@@ -174,12 +172,9 @@ Total de beneficios: 554
 | MUELLE 3 | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | NAMM | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | NARAKAN | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| NARBONA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | OLA POKE | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | OLIVIA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| OVO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | PARADA BARRA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| PARADOR BIKINI | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | PARADOR LA HUELLA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | PEZ GLOBO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | PICNIQUERIA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
@@ -189,7 +184,6 @@ Total de beneficios: 554
 | SANTA LEONCINA | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | SUKI | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | SUSHIMI | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
-| Starbucks | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | Sushi Club | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | TEODORO PUERTO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
 | UNIDO | 15 %; Beneficios Exclusivos | Todos los días | 2021-12-15 hasta 2027-02-28 |
@@ -395,7 +389,6 @@ Total de beneficios: 554
 | Coquetas legacy | 6 Cuotas sin intereses 20 %; 20% de reintegro y hasta 6 cuotas sin intereses. | Aplica los MIERCOLES, JUEVES Y VIERNES | 2025-08-14 hasta 2026-12-31 |
 | Coral Turismo | 12 Cuotas sin intereses; hasta 12 cuotas sin intereses | No especificado | 2025-02-01 hasta 2026-12-31 |
 | Corporacion Mercantil | 25 % 10 Cuotas sin intereses; 25% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2026-08-03 hasta 2026-12-31 |
-| Cortefiel | 6 Cuotas sin intereses 15 % Hasta; Tenes un adicional de 10% de ahorro + 5% adicional con PERSONAL BANK y hasta 6 cuotas sin intereses. | No especificado | 2026-10-09 hasta 2026-12-28 |
 | Creser Jugando | 25 % Hasta 6 Cuotas sin intereses; Tenes hasta 20% de reintegro + 5% PERSONAL BANK y hasta 6 cuotas sin intereses. | Aplica MIERCOLES, JUEVES Y VIERNES; Aplica LUNES A MIERCOLES; LUNES A MIERCOLES | 2023-02-16 hasta 2026-12-31 |
 | Cumple Amex | 50 % Hasta; Hasta 50% de descuento podes tener contando cuantos años cumplis! | No especificado | 2024-12-30 hasta 2026-12-31 |
 | DISTRIBUIDORA EL RANCHO | 20 %; Tenes 20% de reintegro | Aplica los martes | 2026-07-08 hasta 2026-12-31 |
@@ -422,9 +415,6 @@ Total de beneficios: 554
 | Estudio Barcelona | 10 Cuotas sin intereses 10 %; Tenes 10% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2024-07-01 hasta 2026-12-31 |
 | Euphoria Kids | 20 % 6 Cuotas sin intereses; 20% de ahorro y hasta 6 cuotas sin intereses. | APLICA JUEVES, VIERNES Y SABADOS; APLICA JUEVES | 2025-01-01 hasta 2026-12-31 |
 | Euphoria VCA | 20 % 6 Cuotas sin intereses; 20% de ahorro y hasta 6 cuotas sin intereses. | APLICA JUEVES, VIERNES Y SABADOS; APLICA JUEVES | 2025-01-01 hasta 2026-12-31 |
-| FERNHEIM | 15 % 10 Cuotas sin intereses; Tenes hasta 15% de reintegro y hasta 10 cuotas sin intereses | Aplica los MARTES A VIERNES; MARTES A VIERNES | 2026-06-02 hasta 2026-12-28 |
-| FERNHEIM | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses | Aplica los LUNES | 2026-06-02 hasta 2026-12-28 |
-| FERNHEIM | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses. | Aplica los LUNES | 2026-06-03 hasta 2026-12-28 |
 | FERRETERIA NEULAND | 20 % 10 Cuotas sin intereses; Tenes 20% de reintegro y hasta 10 cuotas sin intereses. | Aplica los Lunes | 2026-06-02 hasta 2026-12-29 |
 | FUSION ALTITUD | 20% de reintegro en el extracto. | martes a sábados | Desde 2026-03-28 hasta 2026-12-31 |
 | FUSION ALTITUD | 25% de reintegro en el extracto. | martes a sábados | Desde 2026-03-28 hasta 2026-12-31 |
@@ -432,10 +422,10 @@ Total de beneficios: 554
 | FUSION PIZZA & TERRAZA | 25% de reintegro en el extracto. | martes a sábados | Desde 2026-03-28 hasta 2026-12-31 |
 | Fabric Sushi | 25 %; Tenes 25% de ahorro | No especificado | 2026-01-06 hasta 2026-12-31 |
 | Fashion Calzados | 25 % Hasta 6 Cuotas sin intereses; Tenes 20% de reintegro + 5% pagando con VISA INFINITE y AMEX PLATINUM y hasta 6 cuotas sin intereses. | Aplica MIERCOLES, JUEVES Y VIERNES | 2026-05-19 hasta 2026-12-31 |
+| Feria Asunción | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses. | No especificado | 2025-03-14 hasta 2026-12-31 |
 | Ferrex | 10 Cuotas sin intereses; Hasta 10 cuotas sin intereses. | No especificado | 2026-02-27 hasta 2026-12-31 |
 | Fio y Gio | 20 % 6 Cuotas sin intereses; Tenés 20% de reintegro y hasta 6 cuotas sin intereses | Aplica JUEVES y VIERNES | 2024-01-25 hasta 2026-12-31 |
 | Flor y Flor | 20 % 6 Cuotas sin intereses; 20% de reintegro y hasta 6 cuotas sin intereses. | APLICA JUEVES Y VIERNES; APLICA MARTES Y SABADO; Aplica los jueves | 2025-06-23 hasta 2026-12-31 |
-| Forever 21 | 6 Cuotas sin intereses 15 % Hasta; Tenes un adicional de 10% de ahorro + 5% adicional vía GPAY y APPLE PAY y hasta 6 cuotas sin intereses. | No especificado | 2018-12-04 hasta 2026-12-28 |
 | Fox Regalos | 20 % 6 Cuotas sin intereses; Tenes 20% de reintegro y hasta 6 cuotas sin intereses | lunes a miércoles | 2018-03-01 hasta 2026-12-31 |
 | Frontur | 12 Cuotas sin intereses; hasta 12 cuotas sin intereses | No especificado | 2025-02-01 hasta 2026-12-31 |
 | Galaxia Pizzeria | 20% de reintegro en el extracto. | martes a sábados | Desde 2026-03-28 hasta 2026-12-31 |
@@ -450,13 +440,13 @@ Total de beneficios: 554
 | Golden Closet | 20 % 6 Cuotas sin intereses; Tenes 20% de reintegro en el extracto y hasta 6 cuotas sin intereses | Aplica MIERCOLES, JUEVES Y VIERNES | 2025-01-03 hasta 2026-12-31 |
 | Gond Wana | 20 % 10 Cuotas sin intereses; 20% de ahorro y hasta 6 cuotas sin intereses | No especificado | 2026-01-12 hasta 2026-12-31 |
 | Gonzalez Gimenez | 18 Cuotas sin intereses; hasta 18 cuotas sin intereses. | No especificado | 2025-11-10 hasta 2026-12-31 |
+| H&M | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses. | No especificado | 2026-08-13 hasta 2026-12-31 |
 | HELPERS | 20 % 6 Cuotas sin intereses; Tenes 20% de ahorro y hasta 6 cuotas sin intereses. | No especificado | 2026-07-01 hasta 2026-12-31 |
 | Haagen Dazs | 20 %; 20% de reintegro | Aplica sábado y domingo | 2025-05-28 hasta 2026-12-31 |
 | Heladería Paris | 2x1; 2x1 | Aplica martes y miércoles | 2026-02-14 hasta 2026-12-31 |
 | Heladería Paris | 20 %; 20% de reintegro | Aplica sábado y domingo | 2025-05-28 hasta 2026-12-31 |
 | Henley | 20 Pago con Amex 6 Cuotas sin intereses; 20% de ahorro y hasta 6 cuotas sin intereses. | Aplica los viernes | 2026-01-08 hasta 2026-12-31 |
 | Henley | 30 % Hasta; Tenés 25% de ahorro + 5% pagando con GPAY y APPLE PAY + hasta 10 cuotas sin intereses | No especificado | 2023-10-19 hasta 2026-12-30 |
-| Herimarc | 15 % 10 Cuotas sin intereses; 15% de ahorro y hasta 10 cuotas sin intereses. | Aplica los lunes | 2025-09-15 hasta 2026-12-28 |
 | Hoka | 20 Pago con Amex 6 Cuotas sin intereses; 20% de ahorro y hasta 6 cuotas sin intereses. | Aplica los viernes | 2026-01-08 hasta 2026-12-31 |
 | Hoka | 30 % Hasta; Tenés 25% de ahorro + 5% pagando con GPAY y APPLE PAY + hasta 10 cuotas sin intereses | No especificado | 2023-10-19 hasta 2026-12-30 |
 | Hotel Boquerón | 20 % 10 Cuotas sin intereses; 20% de reintegro y hasta 10 cuotas sin intereses. | Aplica los lunes | 2025-07-07 hasta 2026-12-29 |
@@ -467,7 +457,6 @@ Total de beneficios: 554
 | Innovalar | 15 % 10 Cuotas sin intereses; Tenes 15% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2026-07-21 hasta 2026-12-31 |
 | Interviajes | 12 Cuotas sin intereses; hasta 12 cuotas sin intereses | No especificado | 2025-02-01 hasta 2026-12-31 |
 | JD ELECTRODOMESTICOS | 10 % 10 Cuotas sin intereses; 10% de ahorro y hasta 10 cuotas sin intereses | No especificado | 2025-08-08 hasta 2026-12-31 |
-| Jack & Jones | 6 Cuotas sin intereses 15 % Hasta; Tenes un adicional de 10% de ahorro + 5% adicional vía GPAY y APPLE PAY y hasta 6 cuotas sin intereses. | No especificado | 2018-12-04 hasta 2026-12-28 |
 | Jack Sport | 20 % 6 Cuotas sin intereses; 20% de reintegro y hasta 6 cuotas sin intereses. | Aplica los jueves a sábado; jueves a sábado | 2025-01-01 hasta 2026-12-31 |
 | Jakare la Tienda | 30 % 6 Cuotas sin intereses; Tenes 30% de reintegro y hasta 6 cuotas sin intereses | Aplica JUEVES, VIERNES Y SABADOS | 2026-06-26 hasta 2026-12-31 |
 | Jakare la Tienda | 30 % 6 Cuotas sin intereses; 10% de ahorro y hasta 10 cuotas sin intereses. | Aplica JUEVES, VIERNES Y SABADOS | 2024-02-02 hasta 2026-12-31 |
@@ -500,7 +489,6 @@ Total de beneficios: 554
 | Luminotecnia | 6 Cuotas sin intereses; hasta 6 cuotas sin intereses. | No especificado | 2026-01-06 hasta 2026-12-31 |
 | MANSION DESIGN | 10 % 10 Cuotas sin intereses; Tenes 10% de ahorro y hasta 10 cuotas sin intereses. | Aplica LUNES A VIERNES; LUNES A VIERNES | 2025-12-18 hasta 2026-12-31 |
 | MOM & BABY SHOP | 20 % 6 Cuotas sin intereses; Tenes 20% de reintegro y hasta 6 cuotas sin intereses | lunes a miércoles | 2018-03-01 hasta 2026-12-31 |
-| Mango | 6 Cuotas sin intereses 15 % Hasta; Tenes un adicional de 10% de ahorro + 5% adicional con PERSONAL BANK y hasta 6 cuotas sin intereses. | No especificado | 2026-10-09 hasta 2026-12-28 |
 | Maquicenter | 10 Cuotas sin intereses; hasta 10 cuotas sin intereses. | No especificado | 2022-12-05 hasta 2026-12-31 |
 | Maral Turismo | 12 Cuotas sin intereses; hasta 12 cuotas sin intereses | No especificado | 2025-02-01 hasta 2026-12-31 |
 | Marketplace | 20 % 12 Cuotas sin intereses; 20% de ahorro y hasta 12 cuotas sin intereses. | No especificado | 2026-01-13 hasta 2026-12-31 |
@@ -536,7 +524,6 @@ Total de beneficios: 554
 | Paradise - Colchones & Muebles | 20 % 10 Cuotas sin intereses; Tenes 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2026-07-21 hasta 2026-12-31 |
 | Patriduar Moda Infantil | 20 % 6 Cuotas sin intereses; Tenes hasta 20% de reintegro y hasta 6 cuotas sin intereses. | Aplica MIERCOLES, JUEVES Y VIERNES; Aplica JUEVES, VIERNES Y SABADOS; Aplica LUNES A MIERCOLES; LUNES A MIERCOLES | 2022-08-12 hasta 2026-12-31 |
 | PedidosYa | 25 %; Tenes 25% de ahorro. | No especificado | 2026-01-01 hasta 2026-12-31 |
-| Pedro del Hierro | 6 Cuotas sin intereses 15 % Hasta; Tenes un adicional de 10% de ahorro + 5% adicional con PERSONAL BANK y hasta 6 cuotas sin intereses. | No especificado | 2026-10-09 hasta 2026-12-28 |
 | Personal | 12 Cuotas sin intereses; hasta 12 cuotas sin intereses. | No especificado | 2024-04-05 hasta 2026-12-31 |
 | Petersen | 10 Cuotas sin intereses; Tenes hasta 10 cuotas sin intereses. | No especificado | 2026-03-09 hasta 2026-12-31 |
 | Pigmento cosmeticos | 20 % 6 Cuotas sin intereses; 20% de ahorro y hasta 6 cuotas sin intereses. | APLICA JUEVES, VIERNES Y SABADOS; APLICA JUEVES | 2025-01-01 hasta 2026-12-31 |
@@ -588,7 +575,6 @@ Total de beneficios: 554
 | Simmons | 40 % Hasta 10 Cuotas sin intereses; Hasta 40% de ahorro y hasta 10 cuotas sin intereses | No especificado | 2025-05-02 hasta 2026-12-31 |
 | Skechers | 6 Cuotas sin intereses 20 %; 20% de ahorro y hasta 6 cuotas sin intereses. | Aplica los viernes | 2026-01-01 hasta 2026-12-31 |
 | Smart Travel | 12 Cuotas sin intereses; hasta 12 cuotas sin intereses | No especificado | 2025-02-01 hasta 2026-12-31 |
-| Springfield | 6 Cuotas sin intereses 15 % Hasta; Tenes un adicional de 10% de ahorro + 5% adicional vía GPAY y APPLE PAY y hasta 6 cuotas sin intereses. | No especificado | 2018-12-04 hasta 2026-12-28 |
 | Star Kids | 20 % 6 Cuotas sin intereses; Tenes hasta 20% de reintegro y hasta 6 cuotas sin intereses. | Aplica MIERCOLES, JUEVES Y VIERNES; Aplica JUEVES, VIERNES Y SABADOS; Aplica LUNES A MIERCOLES; LUNES A MIERCOLES | 2022-08-12 hasta 2026-12-31 |
 | Stay Fresh | 20 % 6 Cuotas sin intereses; 20% de ahorro y hasta 6 cuotas sin intereses. | APLICA JUEVES, VIERNES Y SABADOS; APLICA JUEVES | 2025-01-01 hasta 2026-12-31 |
 | Stock | 20 %; 20% de ahorro | Aplica los sábados | 2025-09-06 hasta 2026-12-31 |
@@ -601,7 +587,6 @@ Total de beneficios: 554
 | SuperSeis | 20 %; 20% de ahorro | Aplica los sábados | 2025-09-06 hasta 2026-12-31 |
 | SuperSeis | 15 %; 15% de ahorro. | todos los sábados | 2025-09-06 hasta 2026-12-31 |
 | Supermercado Chortitzer | 20 % 10 Cuotas sin intereses; Tenes 20% de reintegro y hasta 10 cuotas sin intereses. | No especificado | 2026-01-20 hasta 2026-12-29 |
-| Supermercado Fernheim | 10 Cuotas sin intereses 15 %; 15% de reintegro y hasta 10 cuotas sin intereses | Aplica los LUNES | 2026-01-19 hasta 2026-12-28 |
 | Supermercado Pluma | 20 %; 20% de reintegro. | No especificado | 2026-01-03 hasta 2026-12-31 |
 | Supermercado Primavera | 6 Cuotas sin intereses 20 % Hasta; Tenes 15% de reintegro + 5% pagando con PERSONAL BANK y hasta 6 cuotas sin intereses | Aplica los jueves | 2026-01-15 hasta 2026-12-31 |
 | Sur Optica | 20 % 6 Cuotas sin intereses; Tenes hasta 20% de reintegro y hasta 6 cuotas sin intereses. | Aplica MIERCOLES, JUEVES Y VIERNES; Aplica JUEVES, VIERNES Y SABADOS; Aplica LUNES A MIERCOLES; LUNES A MIERCOLES | 2022-08-12 hasta 2026-12-31 |
@@ -644,7 +629,6 @@ Total de beneficios: 554
 | Villandry | 6 Cuotas sin intereses; hasta 6 cuotas sin intereses. | No especificado | 2024-09-01 hasta 2026-12-31 |
 | Vivare Decor | 20 % 10 Cuotas sin intereses; Tenes 20% de ahorro y hasta 10 cuotas sin intereses. | No especificado | 2026-07-21 hasta 2026-12-31 |
 | Volemos.com | 12 Cuotas sin intereses; hasta 12 cuotas sin intereses | No especificado | 2025-02-01 hasta 2026-12-31 |
-| Women'secret | 6 Cuotas sin intereses 15 % Hasta; Tenes un adicional de 10% de ahorro + 5% adicional vía GPAY y APPLE PAY y hasta 6 cuotas sin intereses. | No especificado | 2018-12-04 hasta 2026-12-28 |
 | Xumaq | 20 %; 20% de reintegro. | miércoles a domingo | 2025-10-13 hasta 2026-12-31 |
 | Yasy | 20 % Hasta; Tenes 15% de reintegro + 5% pagando con PERSONAL BANK. | Aplica los martes | 2026-10-01 hasta 2026-12-31 |
 | ZIMMER | 20 % 6 Cuotas sin intereses; Tenes 20% de reintegro y hasta 6 cuotas sin intereses | lunes a miércoles | 2018-03-01 hasta 2026-12-31 |

@@ -25,7 +25,7 @@ Total de beneficios: 30
 | Delicias de Juju | 25% de reintegro | Todos los días | Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Visa Signature y Mastercard Black. Las transacciones deben ser realizadas a través del POS de la Red Infonet. Beneficio |
 | Gastro Mariscal | 20% de reintegro | Lunes a Viernes | Mínimo de compra Gs. 50.000. Tope de compra acumulado por cuenta de tarjeta Gs. 1.000.000 para tarjetas de crédito Visa Infinite, Gs. 800.000 para tarjetas de crédito Mastercard Black, Gs. 500.000 para tarjetas de crédit |
 | Restaurantes Brasil y Uruguay | 20% de reintegro | Del 15 de diciembre del 2026 al 15 de febrero del 2027 | Tope de compra acumulado por cuenta de tarjeta Gs. 5.000.000 para tarjetas Visa Infinite, Gs. 4.000.000 para tarjetas MasterCard Black y Visa Signature y Gs. 3.000.000 para tarjetas Visa Oro y Visa Clásicas en el conjunt |
-| Restaurantes Europa & EEUU | 20% de reintegro | Del 15 de diciembre 2026 al 15 de febrero 2027 | Tope de compra acumulado por cuenta de tarjeta Gs. 6.000.000 para tarjetas Visa Infinite y Gs. 5.000.000 para tarjetas Visa Signature y MasterCard Black en el conjunto de locales en ciudades adheridos: Miami, Nueva York, |
+| Restaurantes Europa & EEUU | 20% de reintegro | Del 15 de diciembre 2026 al 15 de febrero 2027 | Tope de compra acumulado por cuenta de tarjeta Gs. 6.000.000 para tarjetas Visa Infinite y Gs. 5.000.000 para tarjetas Visa Signature y MasterCard Black en el conjunto de locales en paises adheridos: Italia, EEUU, España |
 
 ## Generales
 

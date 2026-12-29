@@ -2,7 +2,7 @@
 
 Extraidas desde https://www.sudameris.com.py/personas/beneficios
 
-Total: 59
+Total: 63
 
 | Banco | Comercio/Promocion | Vigencia | Beneficios | URL |
 |---|---|---|---|---|
@@ -10,6 +10,10 @@ Total: 59
 | Sudameris | Restaurantes Paru de La Cuadrita | • Desde el 17 de diciembre hasta el 31 de enero 2027. | • Todos los días. • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. • 25% de reintegro directo en extracto pagando con tarjetas de crédito Black, Infinite y World Legend. | https://www.sudameris.com.py/personas/beneficios/restaurantes-paru-de-la-cuadrita |
 | Sudameris | TROVARI – NAVIDAD Y AÑO NUEVO | Desde el 17 al 31 de diciembre 2026 | • 20% de descuento en caja pagando con tarjetas de crédito de Sudameris. • 25% de descuento en caja pagando con tarjetas de crédito MasterCard Black y Visa Infinite de Sudameris. • Hasta 12 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/trovari-navidad-y-ano-nuevo |
 | Sudameris | Reintegro – DTP Travel Group | Martes 29 de Diciembre del 2026 o hasta agotar cupos disponibles, lo que ocurra primero. | • Reintegro único de Gs. 2.000.000 por compra desde Gs. 10.000.000 en adelante. • Hasta 18 cuotas sin intereses. | https://www.sudameris.com.py/personas/beneficios/red-week-sudameris-go |
+| Sudameris | Rapsodia | • Desde el martes 29 al miércoles 30 de diciembre 2026. | • 40% de descuento en caja pagando con tarjetas de crédito de Sudameris. • Hasta 10 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/rapsodia |
+| Sudameris | Caro Cuore | • Desde el martes 29 al miércoles 30 de diciembre 2026. | • 40% de descuento en caja pagando con tarjetas de crédito de Sudameris. • Hasta 10 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/caro-cuore |
+| Sudameris | Baby Cottons | • Desde el martes 29 al miércoles 30 de diciembre 2026. | • 40% de descuento en caja pagando con tarjetas de crédito de Sudameris. • Hasta 10 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/baby-cottons |
+| Sudameris | Adolfo Dominguez | • Desde el martes 29 al miércoles 30 de diciembre 2026. | • 40% de descuento en caja pagando con tarjetas de crédito de Sudameris. • Hasta 10 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/adolfo-dominguez |
 | Sudameris | Amano | • Desde el 01 hasta el 31 de diciembre 2026. | • Todos los miércoles. • 20% de reintegro directo pagando con tarjetas de crédito de Sudameris. • 25% de reintegro directo pagando con tarjetas de crédito MasterCard Black y Visa Infinite de Sudameris. • Hasta 12 cuotas  | https://www.sudameris.com.py/personas/beneficios/amano |
 | Sudameris | LUISITO | • Desde el 01 de diciembre 2026 hasta el 31 de mayo 2027. | • Todos los martes. • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. | https://www.sudameris.com.py/beneficios/destacado/875/detalle |
 | Sudameris | Lincoln | • Desde el 01 de diciembre hasta el 31 de diciembre de 2026. | Todos los días • 20% de reintegro directo en extracto pagando con tarjetas de crédito de Sudameris. • Hasta 12 cuotas sin interés. | https://www.sudameris.com.py/personas/beneficios/lincoln |
@@ -40,7 +44,7 @@ Total: 59
 | Sudameris | COLEGIO SAN ANDRÉS | • Desde el 07 de setiembre hasta el 31 de diciembre 2026. | • Hasta 15 cuotas sin interés. | https://www.sudameris.com.py/beneficios/destacado/916/detalle |
 | Sudameris | KESSEL | • Desde el 4 de noviembre 2026 hasta el 31 de diciembre 2027. | • Miércoles a sábado. • Desde el 4 de noviembre 2026 hasta el 31 de diciembre 2027. BENEFICIOS • 20% de reintegro directo con tarjetas de crédito de Sudameris. • 25% de reintegro directo con tarjetas de crédito MasterCar | https://www.sudameris.com.py/personas/beneficios/kessel |
 | Sudameris | Club Sajonia | • Desde el 01 de octubre 2026 hasta el 31 de julio de 2028. | • Todos los días. • 20% de reintegro en el extracto de tarjeta de crédito en los restaurantes del Club Deportivo de Puerto Sajonia (CDPS): | https://www.sudameris.com.py/personas/beneficios/club-sajonia |
-| Sudameris | CIT - Club Internacional de tenis | • Desde el 17 de diciembre 2026 hasta el 30 de noviembre 2029. | • 10% de reintegro para pagos de las cuotas sociales vía débito automático. • 5% de reintegro y hasta 12 cuotas sin intereses para pagos de las cuotas sociales en caja. • 20% de reintegro y hasta 12 cuotas sin intereses  | https://www.sudameris.com.py/personas/beneficios/cit-club-internacional-de-tenis |
+| Sudameris | CIT - Club Internacional de tenis | • Desde el 17 de diciembre 2026 hasta el 30 de noviembre 2029. | • 10% de reintegro para pagos de las cuotas sociales vía débito automático. • 5% de reintegro y hasta 12 cuotas sin intereses para pagos de las cuotas sociales en caja. • 20% de reintegro en restaurantes y La Peluquería  | https://www.sudameris.com.py/personas/beneficios/cit-club-internacional-de-tenis |
 | Sudameris | FRIGOMAS | • Desde el 07 de agosto al 25 de diciembre 2026. | • Viernes. • 25% de reintegro directo pagando con tarjetas de crédito de Sudameris. | https://www.sudameris.com.py/beneficios/destacado/846/detalle |
 | Sudameris | CLUB SOCIAL ÁREA 4 - CIUDAD DEL ESTE | • Desde el 11 de febrero hasta el 31 de diciembre 2026.. | • 10% de reintegro en el extracto y exclusivamente a compras realizadas con Tarjetas de Crédito MasterCard y Visa, para pagos vía débito automático de las cuotas sociales del club. Tope de compra mensual: Gs. 300.000 por | https://www.sudameris.com.py/beneficios/destacado/826/detalle |
 | Sudameris | SUDAMERIS GO- CUOTAS | • Del 12 de febrero del 2026 al 31 de diciembre del 2026. | • Hasta 18 cuotas sin intereses. | https://www.sudameris.com.py/beneficios/destacado/820/detalle |

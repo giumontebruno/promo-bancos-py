@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-28T17:50:51.291613+00:00",
-  "input_count": 3380,
-  "promotion_count": 4805,
-  "duplicates_removed": -1425,
+  "generated_at": "2026-12-29T15:57:57.100294+00:00",
+  "input_count": 3365,
+  "promotion_count": 4803,
+  "duplicates_removed": -1438,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -1944,7 +1944,7 @@
     "749b4a199af462b7": "7962b0a6825ffb25",
     "36aba6bc35670f21": "b153e1cd0494d534",
     "492690ff0f68bb90": "798d6244d74f1073",
-    "2c139621d5eca701": "d482354c19639f98",
+    "2c139621d5eca701": "bc21b54f00b37c3b",
     "e40a8e0a968ff8e0": "e7ca90295302206f",
     "560f3834ff9095b4": "e27ebc48003a55ba",
     "e388e4f22aea84e1": "983cf3d6a94bd22e",
@@ -1997,29 +1997,35 @@
     "59763a7398592a56": "7169755bedef5f56",
     "334a4c57e0b45eaf": "c7ca98d4ce3e02e5",
     "5147e83072002785": "f013429681793001",
-    "8f681222885b27df": "45d06f494a88bd07"
+    "8f681222885b27df": "45d06f494a88bd07",
+    "882e4a2851e246a3": "75d131fc760abce3",
+    "f781ac3004b9b700": "7f21761de0add6a2",
+    "b165c6ecb4887e05": "b44fda2919d1fb76",
+    "cc0559d148451212": "fd57035c451f9341",
+    "d482354c19639f98": "bc21b54f00b37c3b",
+    "68a2bcba5499b82c": "6a9d084498a7a816"
   },
   "by_bank": {
     "Atlas": 63,
     "BNF": 209,
     "Bancop": 49,
-    "Basa": 69,
-    "Continental": 1008,
+    "Basa": 70,
+    "Continental": 1009,
     "Coop. Universitaria": 83,
     "Familiar": 420,
     "GNB": 579,
     "Interfisa": 239,
-    "Itaú": 905,
+    "Itaú": 901,
     "Solar": 51,
     "Sudameris": 397,
     "Zeta": 37,
     "ueno bank": 696
   },
   "issue_counts": {
-    "limits_unconfirmed": 491,
-    "validity_unconfirmed": 47,
+    "limits_unconfirmed": 492,
+    "validity_unconfirmed": 46,
     "source_verification_pending": 396,
-    "multiple_purchase_limits": 352,
+    "multiple_purchase_limits": 351,
     "source_amount_conflict": 21,
     "multiple_refund_limits": 195,
     "conflicting_dates": 1
@@ -2054,7 +2060,7 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
-      "id": "882e4a2851e246a3",
+      "id": "75d131fc760abce3",
       "bank": "Atlas",
       "merchant": "Restaurantes Europa & EEUU",
       "issues": [
@@ -2460,6 +2466,15 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/CUOTAS%20EXTENDIDAS%202027/genz.pdf"
+    },
+    {
+      "id": "916e20211bc7449c",
+      "bank": "Basa",
+      "merchant": "HOGAR FELIZ",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancobasa.com.py/storage/app/media/pdf/bases-condiciones/tarjetas-institucionales/CUOTAS%20EXTENDIDAS%202027/Hogar%20feliz.pdf"
     },
     {
       "id": "2ca5fb031bbf415b",
@@ -3281,7 +3296,7 @@
       "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1"
     },
     {
-      "id": "b165c6ecb4887e05",
+      "id": "b44fda2919d1fb76",
       "bank": "Continental",
       "merchant": "Promo Verano - Encarnación",
       "issues": [
@@ -3290,20 +3305,10 @@
       "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1"
     },
     {
-      "id": "cc0559d148451212",
+      "id": "fd57035c451f9341",
       "bank": "Continental",
       "merchant": "Promo Verano - San Bernardino",
       "issues": [
-        "multiple_purchase_limits"
-      ],
-      "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1"
-    },
-    {
-      "id": "7c3f05fd71ebb681",
-      "bank": "Continental",
-      "merchant": "UNISAL Universidad San Lorenzo",
-      "issues": [
-        "validity_unconfirmed",
         "multiple_purchase_limits"
       ],
       "source_url": "https://www.bancontinental.com.py/api/comercios?_limit=-1"
