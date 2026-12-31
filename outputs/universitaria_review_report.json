@@ -1,6 +1,6 @@
 {
-  "source_cards": 64,
-  "published_variants": 70,
+  "source_cards": 65,
+  "published_variants": 59,
   "withheld": [
     {
       "merchant": "FARMAOLIVA",
@@ -8,9 +8,39 @@
       "reason": "El título no identifica una tasa o cantidad de cuotas verificable"
     },
     {
+      "merchant": "Farmacia Catedral",
+      "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1798561664.pdf",
+      "reason": "Cambió el PDF oficial; requiere nueva lectura de la tabla"
+    },
+    {
       "merchant": "PUNTOFARMA",
       "source": "https://www.universitaria.coop/assets_front/img/promos/1798549855.pdf",
       "reason": "El título no identifica una tasa o cantidad de cuotas verificable"
+    },
+    {
+      "merchant": "BURGER KING",
+      "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1798637608.pdf",
+      "reason": "La tabla del PDF ya no coincide con las tasas revisadas"
+    },
+    {
+      "merchant": "KFC",
+      "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1798643001.pdf",
+      "reason": "El título no identifica una tasa o cantidad de cuotas verificable"
+    },
+    {
+      "merchant": "PIZZA HUT",
+      "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1798634707.pdf",
+      "reason": "El título no identifica una tasa o cantidad de cuotas verificable"
+    },
+    {
+      "merchant": "POPEYES",
+      "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1798637434.pdf",
+      "reason": "La tabla del PDF ya no coincide con las tasas revisadas"
+    },
+    {
+      "merchant": "SUBWAY",
+      "source": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-subway1798635399.pdf",
+      "reason": "La tabla del PDF ya no coincide con las tasas revisadas"
     },
     {
       "merchant": "La Ponde S.A.",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T22:03:25.104339+00:00",
-  "promotion_count": 4804,
+  "generated_at": "2026-12-31T15:26:11.800043+00:00",
+  "promotion_count": 4903,
   "banks": [
     "Atlas",
     "BNF",
@@ -20,6 +20,7 @@
   "categories": [
     "Agencias de Viaje y Compañías Aéreas",
     "Alemania Cell",
+    "American Express",
     "Autoaccesorios",
     "Automotor (Mantenimiento y Repuestos)",
     "Automotrices",
@@ -28,7 +29,6 @@
     "Bienestar",
     "Bodegas",
     "Caza y Pesca",
-    "Ciudad del Este",
     "Clubes",
     "Clubes sociales",
     "Combustible",
@@ -61,7 +61,6 @@
     "Eventos",
     "Farmacias",
     "Farmacias y Perfumerías",
-    "Fast Food",
     "Ferreterías",
     "Ferreterías y Talleres del País",
     "Financiación",
@@ -108,11 +107,13 @@
     "Paseo Via Allegra",
     "Peluquerías y Spas",
     "Privilege",
+    "Promo Reyes",
     "Promociones especiales",
     "Promos Especiales",
     "Puma Flota",
     "Punta Del Este (UY)",
     "Restaurantes",
+    "Reyes",
     "Sallustro Sport San Martin",
     "Salud",
     "Salud y Bienestar",
@@ -381,9 +382,8 @@
     "87239587f76198bd": "342e4e67313a8a06",
     "fa76b8fac635832c": "0c37f223ec4ad41c",
     "40035a2ec93a9b41": "e9e1b02111926def",
-    "36c333abaf98351d": "42347f00017d7c44",
-    "98035059a53c1862": "ba59dd93b13bc4f2",
-    "bd9293b83306ecfd": "0de21e2bfe6ce8f8",
+    "36c333abaf98351d": "cb437e0e1f5ed137",
+    "98035059a53c1862": "ebd2ffb401744b44",
     "166c699d252eba8b": "29923e0089039516",
     "69eaa92ed490ecb0": "4ef4e179e31d5ef0",
     "cc726311fd0f9673": "2aced28c7a17465f",
@@ -1409,12 +1409,8 @@
     "696de894ea530ba2": "6b15bb44df1c81cc",
     "ceddc53c71bf54bb": "0f0305cebd995af2",
     "b19229a29a2399b7": "1383ed2fa4444cf3",
-    "89d2cd11f6dcc2d3": "e787aa36e6634ff8",
-    "8c2e24d06d067fdf": "f23a1942932b7eec",
-    "0b6e13ebc0452b51": "68f51f70060dce29",
-    "eede06fe86fec2d0": "7923e1cd5e2edf49",
     "2e81f3e7ac6e3081": "7c5c8c323e467dc8",
-    "90da7ea08c36b699": "d09b9fd2fa5986f2",
+    "90da7ea08c36b699": "2dcd7234de064e47",
     "94d87a39d8bb9dcf": "fe62d38e8083ec3f",
     "18eef7746e7cec70": "c3ffad6f0559f597",
     "fdba7dc5c6d07d44": "48f76988d6482bcb",
@@ -1445,25 +1441,15 @@
     "20669b4442f3767f": "c70e2a53a2a5aaf3",
     "0d630c973ad3a629": "aea8ba015904cc56",
     "48961bdd9060f838": "77808f64014d4dd5",
-    "a9ea0590c0bdc69c": "804f51662924c48e",
-    "cb097047cfb0f149": "4aaa3f70a3dc4c95",
-    "23652ec4de8e5304": "6243ac3ce0d62c04",
     "be2706cf0fe27199": "7ef22867ce1c552b",
     "9c9e2d8d91ff63bb": "e865ea9c46635b0a",
     "bc1ef72a8ba5340d": "7bb1d1497d450bc5",
     "04875ad4e81957b7": "cbf9545416de243e",
     "9e56993f0a65086e": "4be75429e12ff3e3",
-    "909bfdeaf09202f0": "e12f05c4d9319d30",
-    "7e5df24aaa60cd6d": "7d5ec58351cfbe75",
     "f3bc16bea1205f36": "5f00f2160396ac9c",
     "c24e68300598af41": "9c1d3f69bed4dec4",
-    "c93b588bfefd2dab": "d3ff8adb0547da53",
-    "01235c7ab32ff66e": "4cb3325019d742c7",
     "294224500454c0b9": "e9ac741a07c4e1a8",
     "79797285f15fff73": "1a7ca208afc89171",
-    "857eff18be08dba9": "80e80084f1398325",
-    "eab375a8b57bca84": "e6e0db31512d72de",
-    "117b000cae3ba3ad": "baf2f699f055f4c8",
     "1a3bb062e78281ed": "586f4cd0c0f567a8",
     "b5da1c275683eba8": "1b3c3ef529edd9b5",
     "0c9218ccbe8d93a5": "6285f3435443e0f9",
@@ -1472,17 +1458,12 @@
     "d9a9ae674b8cde27": "53d31197f010e447",
     "7340c60befd0acac": "4df918eb5e42a466",
     "ae28375ec2606696": "e17acdf5e35c6f06",
-    "dcdeb92267ef2bb7": "23362e8c10e6f7f4",
-    "de5c67495a8a6484": "4486a08df74c819f",
-    "15b137578a9036a0": "0f48ca96c3563b13",
     "1342a70be1141f5a": "edc588b98c39c760",
     "63b081e60aa30b9e": "15ff7c729fa872b5",
     "d16a4469e59959c0": "385f26d9287d53dc",
     "6c51aba18fe43c19": "d1d65970443e74c8",
     "f33ac2d0f3c7e21c": "fe5e45eb914a3a50",
     "15059de9661a487b": "323d0b0e9cab8c3c",
-    "b9091cd515aaff86": "b5ac90fca6bbf6d5",
-    "5e06c4419edfcce8": "963010fb57f0456d",
     "6b4b1388a86292c2": "800fcb84c92f51fc",
     "06c6beb5ff5fd158": "14230f8ae1531b90",
     "d69e05c0ddadfe64": "98101da206a5b819",
@@ -1510,9 +1491,6 @@
     "8227f091255dcbf3": "16b473c85abd511c",
     "78930ab10cbc6cf0": "e0e7830ca5d235e4",
     "332c07d1ebd4aa41": "6a96987a4d33e366",
-    "e7b027ddfc7e76fa": "43729411409893b4",
-    "5d327089354546db": "045c35b28a2818f2",
-    "482a9053db1ac0e0": "2a4c5a7d886fc05f",
     "71d67a02b481202a": "0f3b1308527b4de3",
     "095cb994d139057f": "bb963a74ce9be30c",
     "1602b35ccb8e6006": "97f80c033fd12ecb",
@@ -1751,8 +1729,6 @@
     "469b1f37739f73d6": "a1c46f42481f1f7d",
     "ab5816cc2c83d701": "17edcb6c3b4f84ce",
     "3523a34dfd4b4a7c": "b94a9436e8f12299",
-    "8d89ae969eb7721b": "35f381b9ed76b841",
-    "b89d12700f21e3ff": "9674e4eb103a1673",
     "4bb81430244d2318": "0b5e740d8fe8350d",
     "c0c20d2749b946ea": "f33ae1339564bcaf",
     "795362e2b469a39a": "8d361d640884c0e9",
@@ -1994,7 +1970,7 @@
     "246d70b44af76154": "5516f29492bfefbf",
     "03fa8d49fabed50b": "b700cc6f25045438",
     "cd4bf75bcfe70739": "e867290dcdcd4fe6",
-    "02370cba8430c0ed": "d99bd02a7ea5058e",
+    "02370cba8430c0ed": "cb437e0e1f5ed137",
     "31f25dc164bfe248": "50e0017ab4e74ecc",
     "b15ab8c4549b20f5": "31c60da0d43293f9",
     "0cc4f845274b524c": "46a2065b605226aa",
@@ -2043,9 +2019,6 @@
     "3e44b94a4f283268": "1af593d63952b216",
     "3ff9eb09954d9059": "24f25655a8634600",
     "2315907174f77839": "72ebdb0773d115fe",
-    "4d494b15590cb411": "9e834881e913d361",
-    "7f4af2991ff6692d": "0281d62f76a3ef21",
-    "77b1bd2e392fa999": "86a9c57d3c29376c",
     "82d9e89fdecff9e4": "18951e980cc899c8",
     "bc21c8424f262b4c": "568a6a37dad7fafc",
     "ceabafbf2bf6a20a": "8b5ec8589dd89da4",
@@ -2085,14 +2058,11 @@
     "152bcb75e3a3aacf": "edce6678ed7d0f95",
     "94e67053e78baf38": "8b49e643482dceef",
     "a022b550cf61dd10": "e218997960081b4d",
-    "eac52f9f02c72590": "42347f00017d7c44",
-    "ce86dbbb0f29121c": "ba59dd93b13bc4f2",
-    "618be38a53ac6366": "ba59dd93b13bc4f2",
-    "b029455f7cbb8d80": "ba59dd93b13bc4f2",
+    "eac52f9f02c72590": "cb437e0e1f5ed137",
+    "ce86dbbb0f29121c": "ebd2ffb401744b44",
+    "618be38a53ac6366": "ebd2ffb401744b44",
+    "b029455f7cbb8d80": "ebd2ffb401744b44",
     "eccd28c24f399082": "3529ce3e5f9abf05",
-    "6b361360013e9390": "35f381b9ed76b841",
-    "7b6ded774bf43b25": "0de21e2bfe6ce8f8",
-    "b5d5c2bf0deba0dd": "9674e4eb103a1673",
     "e124e4ab10359893": "eadd222ea6462d73",
     "e0c24fad744b97b2": "384add454b64626c",
     "d3a881e826ac100e": "867b0854bea52df2",
@@ -2163,7 +2133,18 @@
     "b165c6ecb4887e05": "b44fda2919d1fb76",
     "cc0559d148451212": "fd57035c451f9341",
     "d482354c19639f98": "bc21b54f00b37c3b",
-    "68a2bcba5499b82c": "6a9d084498a7a816"
+    "d09b9fd2fa5986f2": "2dcd7234de064e47",
+    "b81dbdf11f0ad7ea": "8c686cd447a31562",
+    "7fdcfb6170bccd7c": "22915e460cf49ba7",
+    "b964897398b6b7aa": "91ff2e50e1da02e2",
+    "1689d27a63042189": "9e4448a3d4f9f2fa",
+    "d99bd02a7ea5058e": "cb437e0e1f5ed137",
+    "42347f00017d7c44": "cb437e0e1f5ed137",
+    "ba59dd93b13bc4f2": "ebd2ffb401744b44",
+    "3e4badbdab5a19a0": "ebd2ffb401744b44",
+    "f69fe891773468d3": "ebd2ffb401744b44",
+    "6a9d084498a7a816": "68a2bcba5499b82c",
+    "451c9913e2558be2": "9b1f12e59bcac93f"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {
@@ -5980,6 +5961,398 @@
       "merchant_name": "Starbucks",
       "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=13103&c=31415",
       "last_known_ends_on": "2027-02-28"
+    },
+    "8d89ae969eb7721b": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "Stock",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16585&c=1457",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "b89d12700f21e3ff": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "SuperSeis",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16585&c=1464",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "7cba95e03bdc2337": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Supermercados",
+      "source_url": "https://www.bancoatlas.com.py/web//Supermercados%20Noviembre.jpg",
+      "last_known_ends_on": null
+    },
+    "e6d757945ddcfcec": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Supermercados",
+      "source_url": "https://www.bancoatlas.com.py/web//Supermercados%20Noviembre.jpg",
+      "last_known_ends_on": null
+    },
+    "88130e0351a92776": {
+      "reason": "not_in_current_sources",
+      "bank": "Coop. Universitaria",
+      "merchant_name": "FARMACENTER",
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/1790877906.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "9638afeaf1d59249": {
+      "reason": "not_in_current_sources",
+      "bank": "Coop. Universitaria",
+      "merchant_name": "Farmacia Catedral",
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1790702549.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "d31a5e1dfaf2ff4d": {
+      "reason": "not_in_current_sources",
+      "bank": "Coop. Universitaria",
+      "merchant_name": "Farmacia Catedral",
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1790702549.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "1be4c9058cf05104": {
+      "reason": "not_in_current_sources",
+      "bank": "Coop. Universitaria",
+      "merchant_name": "Farmacia Catedral",
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1790702549.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "531c6f6450f27b46": {
+      "reason": "not_in_current_sources",
+      "bank": "Coop. Universitaria",
+      "merchant_name": "Farmacia Catedral",
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1790702549.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "4dcb28960c618c9b": {
+      "reason": "not_in_current_sources",
+      "bank": "Coop. Universitaria",
+      "merchant_name": "BURGER KING",
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-burger-king1790789255.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "323031a4ae0cb4d2": {
+      "reason": "not_in_current_sources",
+      "bank": "Coop. Universitaria",
+      "merchant_name": "BURGER KING",
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-burger-king1790789255.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "50a70a51fa2a3086": {
+      "reason": "not_in_current_sources",
+      "bank": "Coop. Universitaria",
+      "merchant_name": "POPEYES",
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-popeyes1790788824.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "377b120a6af33b24": {
+      "reason": "not_in_current_sources",
+      "bank": "Coop. Universitaria",
+      "merchant_name": "POPEYES",
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-popeyes1790788824.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "81b0654d3089df83": {
+      "reason": "not_in_current_sources",
+      "bank": "Coop. Universitaria",
+      "merchant_name": "SUBWAY",
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-subway1790788594.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "caa5ec6c6deaa031": {
+      "reason": "not_in_current_sources",
+      "bank": "Coop. Universitaria",
+      "merchant_name": "SUBWAY",
+      "source_url": "https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-subway1790788594.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "e787aa36e6634ff8": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "HIROSHIMA",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20HIROSHIMA.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "f23a1942932b7eec": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "HIROSHIMA",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20HIROSHIMA.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "68f51f70060dce29": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "HONORIO BAR",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20HORORIO%20BAR.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "7923e1cd5e2edf49": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "HONORIO BAR",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20HORORIO%20BAR.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "f7d0618f413b0827": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "LA FABRIL PIZZA LOUNGE",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/BYC%20LA%20FABRIL%20PIZZA%20LOUNGE1.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "5006019eda63c028": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "LA FABRIL PIZZA LOUNGE",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/BYC%20LA%20FABRIL%20PIZZA%20LOUNGE1.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "36a41fddd02b02ab": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "SAN TELMO",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20SAN%20TELMO3.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "2ddba8d6fdb49aab": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "SAN TELMO",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20SAN%20TELMO3.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "c25bb96dde4b557b": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "GISELE STEPHANIE",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20GISELE%20STEPHANIE_v2.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "2ea139c377c31044": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "GISELE STEPHANIE",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20GISELE%20STEPHANIE_v2.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "804f51662924c48e": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "VITALMED",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-vitalmed4.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "4aaa3f70a3dc4c95": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "VITALMED",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-vitalmed4.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "6243ac3ce0d62c04": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "VITALMED",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-vitalmed4.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "e12f05c4d9319d30": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "ALMACEN KAAVO",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PROMOCIONES/BYC%20ALMACEN%20KAAVO1.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "7d5ec58351cfbe75": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "ALMACEN KAAVO",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PROMOCIONES/BYC%20ALMACEN%20KAAVO1.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "d3ff8adb0547da53": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "JOYERIA DOMINGUEZ",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-joyeria-dominguez-1.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "4cb3325019d742c7": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "JOYERIA DOMINGUEZ",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-joyeria-dominguez-1.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "80e80084f1398325": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "PONTO COM",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20Ponto%20com.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "e6e0db31512d72de": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "PONTO COM",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20Ponto%20com.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "baf2f699f055f4c8": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "PONTO COM",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20Ponto%20com.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "b241faa0fd8dea2c": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "BELEZE",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20BELEZE.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "efe66c75988cfd26": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "BELEZE",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20BELEZE.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "dd3128d8cbd1b829": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "BELEZE",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20BELEZE.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "23362e8c10e6f7f4": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "DIANA APODACA",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-diana-apodaca-1.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "4486a08df74c819f": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "DIANA APODACA",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-diana-apodaca-1.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "0f48ca96c3563b13": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "DIANA APODACA",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-diana-apodaca-1.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "b5ac90fca6bbf6d5": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "M STYLE",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20M%20STYLE1.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "963010fb57f0456d": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "M STYLE",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20M%20STYLE1.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "43729411409893b4": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "JEANS OUTLET",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20JEANS%20OUTLET.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "045c35b28a2818f2": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "JEANS OUTLET",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20JEANS%20OUTLET.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "2a4c5a7d886fc05f": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "JEANS OUTLET",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20JEANS%20OUTLET.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "e85317ed258a6d85": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "QUIEROPY",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20QUIEROPY1.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "558cbeb5466c0d03": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "QUIEROPY",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20QUIEROPY1.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "85f9e5a58aea54b4": {
+      "reason": "not_in_current_sources",
+      "bank": "Interfisa",
+      "merchant_name": "QUIEROPY",
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20QUIEROPY1.pdf",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "18124be847ac7f6c": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "Alemania Cell",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=15845&c=30922",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "9e834881e913d361": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "Stock",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16586&c=1457",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "35f381b9ed76b841": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "Stock",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16585&c=1457",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "0281d62f76a3ef21": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "Super Real",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16429&c=31460",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "0de21e2bfe6ce8f8": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "Super Real",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=15535&c=31460",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "86a9c57d3c29376c": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "SuperSeis",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16586&c=1464",
+      "last_known_ends_on": "2026-12-31"
+    },
+    "9674e4eb103a1673": {
+      "reason": "not_in_current_sources",
+      "bank": "Itaú",
+      "merchant_name": "SuperSeis",
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16585&c=1464",
+      "last_known_ends_on": "2026-12-31"
     }
   },
   "schema_version": 2

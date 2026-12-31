@@ -5,11 +5,11 @@
   "fetch_errors": 11,
   "skipped": [
     {
-      "id": "papa-noel",
-      "detail_url": "https://www.bancop.com.py/promociones/papa-noel",
-      "title": "PAPÁ NOEL",
-      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b2c2f74add6f6c7b687278a_Bases%20y%20condiciones%20-%20Promo%20Pap%C3%A1%20Noel%20(1).pdf",
-      "pdf_sha256": "86d7bb81e4a1508381d4472d2c32ecfeb6184be989dfe04ab0a01bd2f3e820aa",
+      "id": "colegios-y-universidades",
+      "detail_url": "https://www.bancop.com.py/promociones/colegios-y-universidades",
+      "title": "COLEGIOS Y UNIVERSIDADES",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b34fe81d1103b3ddfb1bf2f_Bases%20y%20condiciones%20-%20Promo%20Colegios%20y%20Universidades%20(2).pdf",
+      "pdf_sha256": "e42fea82f1f6d657f76ff9e328a89fc1ec2532a5db50ccc65f490fc572b72bf5",
       "reason": "new_campaign_requires_review"
     },
     {
@@ -64,6 +64,14 @@
       "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b199f547bb32129dc608125_90537af3afde008d4e2a179c05a1f0f9.pdf",
       "pdf_sha256": "f9d7a098d03545b2a466381d23485937300994ddf1f3dc2ac75689735aa819d0",
       "reason": "PDF omite el año de vigencia (1 septiembre a 31 diciembre)."
+    },
+    {
+      "id": "supermercado-chortitzer-2",
+      "detail_url": "https://www.bancop.com.py/promociones/supermercado-chortitzer-2",
+      "title": "SUPERMERCADO CHORTITZER CHACO",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0ef4b246fb2617f4be8d4a_89ab4682f4bdc3a939bc94b6bcd922a7.pdf",
+      "pdf_sha256": "86b45a2c9e865485d72446a83454366786f59f03110878c0ebe150fc195fd16f",
+      "reason": "new_campaign_requires_review"
     },
     {
       "id": "ferreteria-chortitzer",
@@ -122,6 +130,6 @@
   "coverage_complete": false,
   "reason": "Webflow migration: only exact reviewed merchant and PDF hash may publish; unresolved previous rows retained but inactive.",
   "bank": "bancop",
-  "attempted_at": "2026-12-29T15:57:27.313263+00:00",
+  "attempted_at": "2026-12-31T15:25:30.981848+00:00",
   "rows": 47
 }

@@ -2,7 +2,7 @@
 
 Fuente: https://www.universitaria.coop/promociones
 
-Total de beneficios verificados: 70
+Total de beneficios verificados: 59
 
 ## Electrodomésticos
 
@@ -33,23 +33,7 @@ Total de beneficios verificados: 70
 
 | Comercio/Promoción | Beneficio | Día | Vigencia | Bases |
 |---|---|---|---|---|
-| FARMACENTER | MASTERCARD QR 25% | TODOS LOS MARTES | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/1790877906.pdf) |
-| Farmacia Catedral | Hasta 50% de descuento con QR en productos seleccionados | Todos los viernes | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1790702549.pdf) |
-| Farmacia Catedral | 35% de descuento con QR en medicamentos seleccionados | Todos los viernes | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1790702549.pdf) |
-| Farmacia Catedral | 30% de descuento con QR en medicamentos y productos varios | Todos los viernes | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1790702549.pdf) |
-| Farmacia Catedral | 25% de descuento con tarjeta física en medicamentos y productos varios | Todos los viernes | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1790702549.pdf) |
 | Farmacumbre \| Caacupé | 15% de descuento | Todos los Domingos | Vigencia Desde el 09 de junio de 2026 hasta el 09 de junio de 2027 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones1783599737.pdf) |
-
-## Fast Food
-
-| Comercio/Promoción | Beneficio | Día | Vigencia | Bases |
-|---|---|---|---|---|
-| BURGER KING | 30% de reintegro con QR | Todos los miércoles | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-burger-king1790789255.pdf) |
-| BURGER KING | 10% de reintegro con tarjeta física | Todos los miércoles | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-burger-king1790789255.pdf) |
-| POPEYES | 30% de reintegro con QR | todos los miércoles | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-popeyes1790788824.pdf) |
-| POPEYES | 10% de reintegro con tarjeta física | todos los miércoles | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-popeyes1790788824.pdf) |
-| SUBWAY | 30% de reintegro con QR | todos los miércoles | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-subway1790788594.pdf) |
-| SUBWAY | 10% de reintegro con tarjeta física | todos los miércoles | Vigencia Desde el 01 de octubre de 2026 hasta el 31 de diciembre de 2026 | [PDF](https://www.universitaria.coop/assets_front/img/promos/bases-y-condiciones-subway1790788594.pdf) |
 
 ## Gimnasios
 
