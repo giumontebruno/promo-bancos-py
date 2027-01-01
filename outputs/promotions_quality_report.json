@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T15:26:11.800043+00:00",
-  "input_count": 3439,
-  "promotion_count": 4903,
-  "duplicates_removed": -1464,
+  "generated_at": "2027-01-01T15:50:01.636719+00:00",
+  "input_count": 3068,
+  "promotion_count": 4898,
+  "duplicates_removed": -1830,
   "favorite_aliases": {
     "9aa7480300887091": "3d0750c855e68124",
     "458726a1d0c21190": "cde2865dba869485",
@@ -1983,10 +1983,16 @@
     "3e4badbdab5a19a0": "ebd2ffb401744b44",
     "f69fe891773468d3": "ebd2ffb401744b44",
     "6a9d084498a7a816": "68a2bcba5499b82c",
-    "451c9913e2558be2": "9b1f12e59bcac93f"
+    "451c9913e2558be2": "9b1f12e59bcac93f",
+    "8cafa931e5dc1965": "c238fa87b6b9a43c",
+    "382880d5369f4fda": "9120142a8f7d5b92",
+    "af06c704b94e4410": "74290c0c40510406",
+    "b6f68760bbba26e1": "a7b949f13e49e5b0",
+    "2a12b5aaa265821a": "5e3fbd5923b349d5",
+    "adda73b6e9b84929": "ae9a3adc116e96fd"
   },
   "by_bank": {
-    "Atlas": 70,
+    "Atlas": 65,
     "BNF": 209,
     "Bancop": 49,
     "Basa": 70,
@@ -2002,24 +2008,15 @@
     "ueno bank": 696
   },
   "issue_counts": {
-    "limits_unconfirmed": 502,
-    "validity_unconfirmed": 47,
-    "source_verification_pending": 407,
+    "validity_unconfirmed": 42,
+    "limits_unconfirmed": 500,
+    "source_verification_pending": 465,
     "multiple_purchase_limits": 352,
     "source_amount_conflict": 21,
     "multiple_refund_limits": 195,
     "conflicting_dates": 1
   },
   "review_queue": [
-    {
-      "id": "c70cf43bdf8155cb",
-      "bank": "Atlas",
-      "merchant": "Universidades",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
     {
       "id": "bbca9c1b1ccde9ac",
       "bank": "Atlas",
@@ -2068,16 +2065,6 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
-      "id": "ae34df3ac1953550",
-      "bank": "Atlas",
-      "merchant": "Bodega Boutique",
-      "issues": [
-        "validity_unconfirmed",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
       "id": "662e07d4f2a604cc",
       "bank": "Atlas",
       "merchant": "Conectoy",
@@ -2091,25 +2078,6 @@
       "bank": "Atlas",
       "merchant": "Corazón de melón",
       "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "c518393e58fbd72c",
-      "bank": "Atlas",
-      "merchant": "Impuestos al día",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "15736bbf13c749f6",
-      "bank": "Atlas",
-      "merchant": "Johnnie Walker",
-      "issues": [
-        "validity_unconfirmed",
         "limits_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
@@ -2129,42 +2097,6 @@
       "merchant": "TiquiLand",
       "issues": [
         "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "5f25d91d35d7793d",
-      "bank": "Atlas",
-      "merchant": "delSol",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "f15cf9854b37b0c4",
-      "bank": "Atlas",
-      "merchant": "Renová tu Hogar",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "e55296617ce9ac58",
-      "bank": "Atlas",
-      "merchant": "SUEÑOLAR",
-      "issues": [
-        "validity_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "dd57615188aaaac1",
-      "bank": "Atlas",
-      "merchant": "Sfera",
-      "issues": [
-        "validity_unconfirmed"
       ],
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
@@ -2205,31 +2137,230 @@
       "source_url": "https://www.bancoatlas.com.py/web/beneficios"
     },
     {
-      "id": "e77fe8d93e9865f3",
-      "bank": "Atlas",
-      "merchant": "Tecnología a tu alcance",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
-      "id": "3d01eed9be736446",
-      "bank": "Atlas",
-      "merchant": "Prepará tu vehículo",
-      "issues": [
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
-    },
-    {
       "id": "b69336fc4c6f87b4",
       "bank": "Bancop",
       "merchant": "Neuland — financiación en locales adheridos",
       "issues": [
+        "source_verification_pending",
         "limits_unconfirmed"
       ],
       "source_url": "https://www.bancop.com.py:443/public/f77351e3015fa5a475ae927a0ff0db9c.pdf"
+    },
+    {
+      "id": "d2666eaad423522d",
+      "bank": "Bancop",
+      "merchant": "BEEF SHOP",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/b95d2bb56be1d4b4bd47383a3ccaeb91.pdf"
+    },
+    {
+      "id": "a9071aff0a276de9",
+      "bank": "Bancop",
+      "merchant": "BEEF SHOP",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/b95d2bb56be1d4b4bd47383a3ccaeb91.pdf"
+    },
+    {
+      "id": "f9174616b82f8619",
+      "bank": "Bancop",
+      "merchant": "CENTRO MAYORISTA",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/1ef9460d983c7fb52bc06df71108e4ae.pdf"
+    },
+    {
+      "id": "c979fb6993f3ba9e",
+      "bank": "Bancop",
+      "merchant": "CENTRO MAYORISTA",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/1ef9460d983c7fb52bc06df71108e4ae.pdf"
+    },
+    {
+      "id": "f2ac6bdb6e1113bc",
+      "bank": "Bancop",
+      "merchant": "CHURRASQUERIA FLORIDA",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/c2c89b73b4f8f569b62df33a20d59f03.pdf"
+    },
+    {
+      "id": "49f5ed48f86f9f1c",
+      "bank": "Bancop",
+      "merchant": "CINES & TEATROS",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/e060374ea5e92fd6b566abf0c6099d37.pdf"
+    },
+    {
+      "id": "da8a980e9aa8210c",
+      "bank": "Bancop",
+      "merchant": "ECOP CHORTITZER",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/b8c6d8d7c5ec4a159f32d27d465046a0.pdf"
+    },
+    {
+      "id": "2a88e931c789215d",
+      "bank": "Bancop",
+      "merchant": "ECOP COLONIAS UNIDAS",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/4789100de7c8e17858def5c8bd646869.pdf"
+    },
+    {
+      "id": "4c03afdcc5039273",
+      "bank": "Bancop",
+      "merchant": "ECOP RESTAURANTE",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/49977cfdbeeff4c30feb279a88f8f38b.pdf"
+    },
+    {
+      "id": "b14f206fed6c6fd9",
+      "bank": "Bancop",
+      "merchant": "ECOP VILLA HAYES/YPANE",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/315d9885c63275e2e0e2af86fda83b63.pdf"
+    },
+    {
+      "id": "a885fbb6f83852af",
+      "bank": "Bancop",
+      "merchant": "FARMACIA CHORTITZER",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/01d3b77ce20948434edc35f49c5ae21c.pdf"
+    },
+    {
+      "id": "163506112a8693d7",
+      "bank": "Bancop",
+      "merchant": "FARMACIA CONCORDIA",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/ef045f514a80db6bee0fa4cba5f445c1.pdf"
+    },
+    {
+      "id": "e11605dbdcaa77eb",
+      "bank": "Bancop",
+      "merchant": "FARMACIA FERNHEIM",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/5c84259bc15dea566dda11d43633ca14.pdf"
+    },
+    {
+      "id": "3d2397cf6142a46d",
+      "bank": "Bancop",
+      "merchant": "FARMALAB",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/a0862f143de317919130ea1785ffe90d.pdf"
+    },
+    {
+      "id": "f40b3662c71352cd",
+      "bank": "Bancop",
+      "merchant": "FERRETERIA FERNHEIM",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/932b40ae2be7b75440f33d4f657afeb3.pdf"
+    },
+    {
+      "id": "b947bbe36ceec1a5",
+      "bank": "Bancop",
+      "merchant": "FERRETERIA FERNHEIM",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/932b40ae2be7b75440f33d4f657afeb3.pdf"
+    },
+    {
+      "id": "ee2fe16a3482b3c2",
+      "bank": "Bancop",
+      "merchant": "GAETE",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/7fd83575b3c852d3c5353d89c0443f64.pdf"
+    },
+    {
+      "id": "6020d90ff98bfcf6",
+      "bank": "Bancop",
+      "merchant": "GRUPO LASO SHOP",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/62c0cc83e3cf90c30cb298ff50106ebd.pdf"
+    },
+    {
+      "id": "f6bb1cb265887b14",
+      "bank": "Bancop",
+      "merchant": "HOTEL FLORIDA",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/3359f3c7d2d96ae78f539fee285abb22.pdf"
+    },
+    {
+      "id": "ee9acbc1fd586312",
+      "bank": "Bancop",
+      "merchant": "LIBRERIA NEULAND",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/f77351e3015fa5a475ae927a0ff0db9c.pdf"
+    },
+    {
+      "id": "e9e29ba861b87377",
+      "bank": "Bancop",
+      "merchant": "Minishop Neuland",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/f77351e3015fa5a475ae927a0ff0db9c.pdf"
+    },
+    {
+      "id": "4907a7e9c7549147",
+      "bank": "Bancop",
+      "merchant": "PEDIDOS YA",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/00b841c9a4827e92efa82b13eebb7b21.pdf"
+    },
+    {
+      "id": "449a1fe7aed01f29",
+      "bank": "Bancop",
+      "merchant": "PETROBRAS COLONIAS UNIDAS",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/e826ff85149480084755e731c25195c3.pdf"
+    },
+    {
+      "id": "19fee9688f3590d9",
+      "bank": "Bancop",
+      "merchant": "PUMA ENERGY",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/7093a4c25173ad50f871f30f1be3360d.pdf"
     },
     {
       "id": "fd974b984062d1e2",
@@ -2239,6 +2370,159 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.bancop.com.py:443/public/62c0cc83e3cf90c30cb298ff50106ebd.pdf"
+    },
+    {
+      "id": "4de1d670abb504fb",
+      "bank": "Bancop",
+      "merchant": "SUPERMERCADO CHORTITZER",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/89ab4682f4bdc3a939bc94b6bcd922a7.pdf"
+    },
+    {
+      "id": "8e2bc658de2d4f94",
+      "bank": "Bancop",
+      "merchant": "SUPERMERCADO CHORTITZER",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/89ab4682f4bdc3a939bc94b6bcd922a7.pdf"
+    },
+    {
+      "id": "857c52ce6309fb91",
+      "bank": "Bancop",
+      "merchant": "SUPERMERCADO COLONIAS UNIDAS",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/61b7a91aa7d95a72a8c411f460e674d2.pdf"
+    },
+    {
+      "id": "76cc089148cb7982",
+      "bank": "Bancop",
+      "merchant": "SUPERMERCADO COLONIAS UNIDAS",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/61b7a91aa7d95a72a8c411f460e674d2.pdf"
+    },
+    {
+      "id": "cd4330240011b7be",
+      "bank": "Bancop",
+      "merchant": "SUPERMERCADO COPRONAR",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/1f1ca4544408024742fd0a1fd2e5534a.pdf"
+    },
+    {
+      "id": "f98c8c3a112b4123",
+      "bank": "Bancop",
+      "merchant": "SUPERMERCADO COPRONAR",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/1f1ca4544408024742fd0a1fd2e5534a.pdf"
+    },
+    {
+      "id": "7c8fd521fe7a82db",
+      "bank": "Bancop",
+      "merchant": "SUPERMERCADO FERNHEIM",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/8a28e30a15415466c8ab400bcacf6650.pdf"
+    },
+    {
+      "id": "b45058a4e4f40c05",
+      "bank": "Bancop",
+      "merchant": "SUPERMERCADO FERNHEIM",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/8a28e30a15415466c8ab400bcacf6650.pdf"
+    },
+    {
+      "id": "03862e52925fdbd7",
+      "bank": "Bancop",
+      "merchant": "SUPERMERCADO KAIZA",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/ca4660fc500e9ee666a58f18ce2700ed.pdf"
+    },
+    {
+      "id": "e2c1e3a93c6e7960",
+      "bank": "Bancop",
+      "merchant": "SUPERMERCADO NEULAND",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/f77351e3015fa5a475ae927a0ff0db9c.pdf"
+    },
+    {
+      "id": "b6c6426e685f6c69",
+      "bank": "Bancop",
+      "merchant": "SUPERMERCADO NEULAND",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/f77351e3015fa5a475ae927a0ff0db9c.pdf"
+    },
+    {
+      "id": "addd942cb3297dad",
+      "bank": "Bancop",
+      "merchant": "SUPERMERCADO PINDO",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/e366b0048ee7e9baa848b5acf6d8f217.pdf"
+    },
+    {
+      "id": "97445d82e2a357dd",
+      "bank": "Bancop",
+      "merchant": "SUPERMERCADO PINDO",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/e366b0048ee7e9baa848b5acf6d8f217.pdf"
+    },
+    {
+      "id": "dedd1bf164e9b205",
+      "bank": "Bancop",
+      "merchant": "SUPERMERCADO PRONTO",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/cff0b710430c22a4e9801bb30a9bd8e5.pdf"
+    },
+    {
+      "id": "4b2327ad90e36071",
+      "bank": "Bancop",
+      "merchant": "SUPERMERCADO PRONTO",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/cff0b710430c22a4e9801bb30a9bd8e5.pdf"
+    },
+    {
+      "id": "715a108d3242cd5b",
+      "bank": "Bancop",
+      "merchant": "ULTRAPHARMA",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/8d58ad344efa76f5e5a81686feecbaff.pdf"
+    },
+    {
+      "id": "69800db87536bdd1",
+      "bank": "Bancop",
+      "merchant": "VETS PRONTODOG",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.bancop.com.py:443/public/c699b4f7eb3dbe53c290d50727261281.pdf"
     },
     {
       "id": "2e7bb42d848d27af",
@@ -4815,16 +5099,6 @@
       "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-breeze-1.pdf"
     },
     {
-      "id": "3569b2e1377011d0",
-      "bank": "Interfisa",
-      "merchant": "COPETROL SANTANI",
-      "issues": [
-        "source_verification_pending",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20COPETROL%20SANTANI2.pdf"
-    },
-    {
       "id": "3884e6f2c8cef48f",
       "bank": "Interfisa",
       "merchant": "CASA JAPON",
@@ -4935,26 +5209,6 @@
       "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20AVANZA%20DENTAL1.pdf"
     },
     {
-      "id": "dc43c2034b0a1fb3",
-      "bank": "Interfisa",
-      "merchant": "DOCTOR HAIR",
-      "issues": [
-        "source_verification_pending",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-doctor-hair1-1.pdf"
-    },
-    {
-      "id": "5a251b87c5dcc45d",
-      "bank": "Interfisa",
-      "merchant": "DOCTOR HAIR",
-      "issues": [
-        "source_verification_pending",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-doctor-hair1-1.pdf"
-    },
-    {
       "id": "2ac1d01c10c82a92",
       "bank": "Interfisa",
       "merchant": "ECO COSMETICOS",
@@ -5025,16 +5279,6 @@
       "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-vittamed-1.pdf"
     },
     {
-      "id": "4be75429e12ff3e3",
-      "bank": "Interfisa",
-      "merchant": "ALL YOU NEED",
-      "issues": [
-        "source_verification_pending",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20ALL%20YOU%20NEED.pdf"
-    },
-    {
       "id": "846ec2ff6deb1e67",
       "bank": "Interfisa",
       "merchant": "ALMACEN KAAVO",
@@ -5045,16 +5289,6 @@
       "source_url": "https://www.interfisa.com.py/storage/app/media/promociones%202027/BYC%20ALMACEN%20KAAVO1.pdf"
     },
     {
-      "id": "9c1d3f69bed4dec4",
-      "bank": "Interfisa",
-      "merchant": "ESSEN",
-      "issues": [
-        "source_verification_pending",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20ESSEN2.pdf"
-    },
-    {
       "id": "aad2e665a5b01b6b",
       "bank": "Interfisa",
       "merchant": "JOYERIA DOMINGUEZ",
@@ -5063,16 +5297,6 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.interfisa.com.py/storage/app/media/promociones%202027/byc-joyeria-dominguez-2.pdf"
-    },
-    {
-      "id": "6285f3435443e0f9",
-      "bank": "Interfisa",
-      "merchant": "TENDENCIAS CHIC",
-      "issues": [
-        "source_verification_pending",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20TENDENCIAS%20CHIC1.pdf"
     },
     {
       "id": "b18ef1275eec07dc",
@@ -5205,16 +5429,6 @@
       "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20DASCOOL%20-%20KAVARA%201.pdf"
     },
     {
-      "id": "b962fa5c858fd14d",
-      "bank": "Interfisa",
-      "merchant": "EMPORIO STORE",
-      "issues": [
-        "source_verification_pending",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20EMPORIO%20STORE2.pdf"
-    },
-    {
       "id": "3512b324f127f577",
       "bank": "Interfisa",
       "merchant": "ESTILO SPORT SHOP",
@@ -5315,26 +5529,6 @@
       "source_url": "https://www.interfisa.com.py/storage/app/media/promociones%202027/BYC%20RULO%20SPORTS.pdf"
     },
     {
-      "id": "45c95e88319260f4",
-      "bank": "Interfisa",
-      "merchant": "SANTA RITA NOVEDADES",
-      "issues": [
-        "source_verification_pending",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-santa-rita-novedades-1.pdf"
-    },
-    {
-      "id": "d8461c1e3e22391a",
-      "bank": "Interfisa",
-      "merchant": "SANTIN BABY",
-      "issues": [
-        "source_verification_pending",
-        "limits_unconfirmed"
-      ],
-      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20SANTIN%20BABY.pdf"
-    },
-    {
       "id": "d680ddb2843c7ae2",
       "bank": "Interfisa",
       "merchant": "SWEET STORE",
@@ -5403,45 +5597,6 @@
         "multiple_purchase_limits"
       ],
       "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16584&c=30064"
-    },
-    {
-      "id": "b14ac1ccac8a7d6d",
-      "bank": "Itaú",
-      "merchant": "Benditta Collection",
-      "issues": [
-        "source_verification_pending",
-        "multiple_purchase_limits"
-      ],
-      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16359&c=30226"
-    },
-    {
-      "id": "86793dc14f32f49f",
-      "bank": "Itaú",
-      "merchant": "Benditta Style For Men",
-      "issues": [
-        "source_verification_pending",
-        "multiple_purchase_limits"
-      ],
-      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16359&c=30369"
-    },
-    {
-      "id": "df53805ab3933af0",
-      "bank": "Itaú",
-      "merchant": "Dudalina",
-      "issues": [
-        "source_verification_pending",
-        "multiple_purchase_limits"
-      ],
-      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16359&c=1040"
-    },
-    {
-      "id": "798d6244d74f1073",
-      "bank": "Itaú",
-      "merchant": "El Deposito",
-      "issues": [
-        "source_verification_pending"
-      ],
-      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16790&c=31515"
     },
     {
       "id": "910b03e7aa96db46",
@@ -5590,6 +5745,24 @@
       "source_url": "https://www.sudameris.com.py/beneficios/destacado/522/detalle"
     },
     {
+      "id": "b8eadd4403dbf5e8",
+      "bank": "Sudameris",
+      "merchant": "Club Deportivo Alemán (DTA) - Cuotas sociales",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/beneficios/destacado/403/detalle"
+    },
+    {
+      "id": "d9a05efd0a1703f4",
+      "bank": "Sudameris",
+      "merchant": "Club Deportivo Alemán (DTA) - Cuotas sociales",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/beneficios/destacado/403/detalle"
+    },
+    {
       "id": "e8f7a36685c6de74",
       "bank": "Sudameris",
       "merchant": "Club Náutico San Bernardino - Cuotas sociales",
@@ -5607,6 +5780,24 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.sudameris.com.py/beneficios/destacado/142/detalle"
+    },
+    {
+      "id": "69df985c35cef209",
+      "bank": "Sudameris",
+      "merchant": "Club Social Área 4 - Ciudad del Este",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/beneficios/destacado/826/detalle"
+    },
+    {
+      "id": "5e3fbd5923b349d5",
+      "bank": "Sudameris",
+      "merchant": "Club Social Área 4 - Ciudad del Este",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/beneficios/destacado/826/detalle"
     },
     {
       "id": "4199ab495a51eef9",
@@ -6851,6 +7042,33 @@
       "source_url": "https://www.sudameris.com.py/beneficios/destacado/891/detalle"
     },
     {
+      "id": "3b9d7240e72fa28c",
+      "bank": "Sudameris",
+      "merchant": "CAFÉ JARDIN",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/storage/app/uploads/public/6ab/eac/909/6abeac9098afc518629989.pdf"
+    },
+    {
+      "id": "bb45c1ae4a33c58f",
+      "bank": "Sudameris",
+      "merchant": "CAFÉ QUINTO",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/storage/app/uploads/public/6ab/eac/909/6abeac9098afc518629989.pdf"
+    },
+    {
+      "id": "429364a6f0ca746a",
+      "bank": "Sudameris",
+      "merchant": "CHAVAL",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/storage/app/uploads/public/6ab/eac/909/6abeac9098afc518629989.pdf"
+    },
+    {
       "id": "5eada1355726836c",
       "bank": "Sudameris",
       "merchant": "CHEF’S KITCHEN",
@@ -6937,6 +7155,15 @@
       "source_url": "https://www.sudameris.com.py/beneficios/destacado/142/detalle"
     },
     {
+      "id": "a7b949f13e49e5b0",
+      "bank": "Sudameris",
+      "merchant": "Club Deportivo Alemán (DTA) - Locales gastronómicos",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/beneficios/destacado/403/detalle"
+    },
+    {
       "id": "d5c11a18b0a88981",
       "bank": "Sudameris",
       "merchant": "Club Social Área 1 (CDE)",
@@ -6947,6 +7174,15 @@
       "source_url": "https://www.sudameris.com.py/personas/beneficios/club-social-area-1-cde"
     },
     {
+      "id": "a8640f695e6666cb",
+      "bank": "Sudameris",
+      "merchant": "DE LA PEQUE",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/storage/app/uploads/public/6ab/eac/909/6abeac9098afc518629989.pdf"
+    },
+    {
       "id": "edb2b18aeacd92b2",
       "bank": "Sudameris",
       "merchant": "El Burguero - CNSB",
@@ -6954,6 +7190,33 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.sudameris.com.py/beneficios/destacado/142/detalle"
+    },
+    {
+      "id": "e5ccf83e338869e1",
+      "bank": "Sudameris",
+      "merchant": "GROSSO",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/storage/app/uploads/public/6ab/eac/909/6abeac9098afc518629989.pdf"
+    },
+    {
+      "id": "33ce97745f1a32b4",
+      "bank": "Sudameris",
+      "merchant": "JARDÍN URBANO",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/storage/app/uploads/public/6ab/eac/909/6abeac9098afc518629989.pdf"
+    },
+    {
+      "id": "adf5bc3eb1fc7e00",
+      "bank": "Sudameris",
+      "merchant": "KAISEKI",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/storage/app/uploads/public/6ab/eac/909/6abeac9098afc518629989.pdf"
     },
     {
       "id": "326098c3c25d3d13",
@@ -6974,6 +7237,15 @@
       "source_url": "https://www.sudameris.com.py/personas/beneficios/kessel"
     },
     {
+      "id": "54a91ea9e6cf7029",
+      "bank": "Sudameris",
+      "merchant": "LA CANDELARIA",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/storage/app/uploads/public/6ab/eac/909/6abeac9098afc518629989.pdf"
+    },
+    {
       "id": "0d18dd5172adb20d",
       "bank": "Sudameris",
       "merchant": "LA PANERA ROSA",
@@ -6990,6 +7262,15 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.sudameris.com.py/beneficios/destacado/897/detalle"
+    },
+    {
+      "id": "7cc59425003c2f58",
+      "bank": "Sudameris",
+      "merchant": "LIDO BAR",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/storage/app/uploads/public/6ab/eac/909/6abeac9098afc518629989.pdf"
     },
     {
       "id": "79107dc51de60812",
@@ -7063,6 +7344,15 @@
         "source_amount_conflict"
       ],
       "source_url": "https://www.sudameris.com.py/beneficios/destacado/761/detalle"
+    },
+    {
+      "id": "01621a30f042c5c9",
+      "bank": "Sudameris",
+      "merchant": "TOTEM TOSTADORES",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/storage/app/uploads/public/6ab/eac/909/6abeac9098afc518629989.pdf"
     },
     {
       "id": "949ed89812ec648e",
@@ -8265,6 +8555,15 @@
         "source_verification_pending"
       ],
       "source_url": "https://www.sudameris.com.py/storage/app/media/ByC/bc-zonasurencarnacion-29926.pdf"
+    },
+    {
+      "id": "ae9a3adc116e96fd",
+      "bank": "Sudameris",
+      "merchant": "TARJETAS EMPRESARIALES",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.sudameris.com.py/beneficios/destacado/742/detalle"
     },
     {
       "id": "93b98a210cf96bd4",
@@ -10369,6 +10668,180 @@
         "limits_unconfirmed"
       ],
       "source_url": "https://www.ueno.com.py/wp-content/uploads/2026/10/Beneficio-de-Reintegro-BLACK-VIAJES-_-NOV-2026v1.pdf"
+    },
+    {
+      "id": "c70cf43bdf8155cb",
+      "bank": "Atlas",
+      "merchant": "Universidades",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "c518393e58fbd72c",
+      "bank": "Atlas",
+      "merchant": "Impuestos al día",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "f15cf9854b37b0c4",
+      "bank": "Atlas",
+      "merchant": "Renová tu Hogar",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "e77fe8d93e9865f3",
+      "bank": "Atlas",
+      "merchant": "Tecnología a tu alcance",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "3d01eed9be736446",
+      "bank": "Atlas",
+      "merchant": "Prepará tu vehículo",
+      "issues": [
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios"
+    },
+    {
+      "id": "3569b2e1377011d0",
+      "bank": "Interfisa",
+      "merchant": "COPETROL SANTANI",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20COPETROL%20SANTANI2.pdf"
+    },
+    {
+      "id": "dc43c2034b0a1fb3",
+      "bank": "Interfisa",
+      "merchant": "DOCTOR HAIR",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-doctor-hair1-1.pdf"
+    },
+    {
+      "id": "5a251b87c5dcc45d",
+      "bank": "Interfisa",
+      "merchant": "DOCTOR HAIR",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-doctor-hair1-1.pdf"
+    },
+    {
+      "id": "4be75429e12ff3e3",
+      "bank": "Interfisa",
+      "merchant": "ALL YOU NEED",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20ALL%20YOU%20NEED.pdf"
+    },
+    {
+      "id": "9c1d3f69bed4dec4",
+      "bank": "Interfisa",
+      "merchant": "ESSEN",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20ESSEN2.pdf"
+    },
+    {
+      "id": "6285f3435443e0f9",
+      "bank": "Interfisa",
+      "merchant": "TENDENCIAS CHIC",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20TENDENCIAS%20CHIC1.pdf"
+    },
+    {
+      "id": "b962fa5c858fd14d",
+      "bank": "Interfisa",
+      "merchant": "EMPORIO STORE",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20EMPORIO%20STORE2.pdf"
+    },
+    {
+      "id": "45c95e88319260f4",
+      "bank": "Interfisa",
+      "merchant": "SANTA RITA NOVEDADES",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/byc-santa-rita-novedades-1.pdf"
+    },
+    {
+      "id": "d8461c1e3e22391a",
+      "bank": "Interfisa",
+      "merchant": "SANTIN BABY",
+      "issues": [
+        "source_verification_pending",
+        "limits_unconfirmed"
+      ],
+      "source_url": "https://www.interfisa.com.py/storage/app/media/PDF%20PROMOCIONES/BYC%20SANTIN%20BABY.pdf"
+    },
+    {
+      "id": "b14ac1ccac8a7d6d",
+      "bank": "Itaú",
+      "merchant": "Benditta Collection",
+      "issues": [
+        "source_verification_pending",
+        "multiple_purchase_limits"
+      ],
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16359&c=30226"
+    },
+    {
+      "id": "86793dc14f32f49f",
+      "bank": "Itaú",
+      "merchant": "Benditta Style For Men",
+      "issues": [
+        "source_verification_pending",
+        "multiple_purchase_limits"
+      ],
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16359&c=30369"
+    },
+    {
+      "id": "df53805ab3933af0",
+      "bank": "Itaú",
+      "merchant": "Dudalina",
+      "issues": [
+        "source_verification_pending",
+        "multiple_purchase_limits"
+      ],
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16359&c=1040"
+    },
+    {
+      "id": "798d6244d74f1073",
+      "bank": "Itaú",
+      "merchant": "El Deposito",
+      "issues": [
+        "source_verification_pending"
+      ],
+      "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16790&c=31515"
     },
     {
       "id": "78aafe6201feb875",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T15:26:11.800043+00:00",
-  "promotion_count": 4903,
+  "generated_at": "2027-01-01T15:50:01.636719+00:00",
+  "promotion_count": 4898,
   "banks": [
     "Atlas",
     "BNF",
@@ -20,7 +20,6 @@
   "categories": [
     "Agencias de Viaje y Compañías Aéreas",
     "Alemania Cell",
-    "American Express",
     "Autoaccesorios",
     "Automotor (Mantenimiento y Repuestos)",
     "Automotrices",
@@ -88,6 +87,7 @@
     "Itaú Personal Bank",
     "Joyerías",
     "Jugueterías",
+    "La Cabrera",
     "Laboratorios",
     "Librería y Papelería",
     "Librerías",
@@ -128,6 +128,7 @@
     "Sin categoría",
     "Spa",
     "Spa y Peluquerías",
+    "Stock & Superseis",
     "Supermercados",
     "Tecnología",
     "Tecnología y electrodomésticos",
@@ -2144,7 +2145,13 @@
     "3e4badbdab5a19a0": "ebd2ffb401744b44",
     "f69fe891773468d3": "ebd2ffb401744b44",
     "6a9d084498a7a816": "68a2bcba5499b82c",
-    "451c9913e2558be2": "9b1f12e59bcac93f"
+    "451c9913e2558be2": "9b1f12e59bcac93f",
+    "8cafa931e5dc1965": "c238fa87b6b9a43c",
+    "382880d5369f4fda": "9120142a8f7d5b92",
+    "af06c704b94e4410": "74290c0c40510406",
+    "b6f68760bbba26e1": "a7b949f13e49e5b0",
+    "2a12b5aaa265821a": "5e3fbd5923b349d5",
+    "adda73b6e9b84929": "ae9a3adc116e96fd"
   },
   "favorite_unavailable": {
     "84714bfec7199316": {
@@ -6353,6 +6360,41 @@
       "merchant_name": "SuperSeis",
       "source_url": "https://www.itau.com.py/beneficios2/Detalle?b=16585&c=1464",
       "last_known_ends_on": "2026-12-31"
+    },
+    "ae34df3ac1953550": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Bodega Boutique",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "15736bbf13c749f6": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Johnnie Walker",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "5f25d91d35d7793d": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "delSol",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "e55296617ce9ac58": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "SUEÑOLAR",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
+    },
+    "dd57615188aaaac1": {
+      "reason": "not_in_current_sources",
+      "bank": "Atlas",
+      "merchant_name": "Sfera",
+      "source_url": "https://www.bancoatlas.com.py/web/beneficios",
+      "last_known_ends_on": null
     }
   },
   "schema_version": 2

@@ -1,10 +1,10 @@
 ## Payback daily maintenance
 
-Catalog: 2026-12-31T15:26:11.800043+00:00 · 4903 records
+Catalog: 2027-01-01T15:50:01.636719+00:00 · 4898 records
 Data commit: allowed (partial coverage may remain)
 Health: attention required
 
-Records added: 163; modified: 338; removed: 64. Removed does not necessarily mean expired.
+Records added: 3; modified: 739; removed: 8. Removed does not necessarily mean expired.
 
 - WARNING: GNB: no complete successful retrieval within 36 hours.
 - WARNING: GNB: failed; coverage is not complete.
@@ -18,8 +18,10 @@ Records added: 163; modified: 338; removed: 64. Removed does not necessarily mea
 - WARNING: Itaú: no complete successful extraction within 72 hours.
 - WARNING: BNF: no complete successful retrieval within 36 hours.
 - WARNING: BNF: failed; coverage is not complete.
+- WARNING: BNF: no complete successful extraction within 72 hours.
 - WARNING: Continental: no complete successful retrieval within 36 hours.
 - WARNING: Continental: failed; coverage is not complete.
+- WARNING: Continental: no complete successful extraction within 72 hours.
 - WARNING: Coop. Universitaria: partial; coverage is not complete.
 - WARNING: Coop. Universitaria: no complete successful extraction within 72 hours.
 - WARNING: Basa: partial; coverage is not complete.

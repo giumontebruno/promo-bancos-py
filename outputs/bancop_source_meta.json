@@ -50,6 +50,14 @@
       "reason": "missing_or_multiple_terms"
     },
     {
+      "id": "ultrapharma",
+      "detail_url": "https://www.bancop.com.py/promociones/ultrapharma",
+      "title": "ULTRAPHARMA",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b19a258edb1992e943ba1b3_8d58ad344efa76f5e5a81686feecbaff.pdf",
+      "pdf_sha256": "4c1a258675ec533ee3931dad4d75081ff6789dda0dcf9dcab3c44aea7cdc1bee",
+      "reason": "expired"
+    },
+    {
       "id": "publisport",
       "detail_url": "https://www.bancop.com.py/promociones/publisport",
       "title": "PUBLISPORT",
@@ -66,6 +74,134 @@
       "reason": "PDF omite el año de vigencia (1 septiembre a 31 diciembre)."
     },
     {
+      "id": "ecop-chortitzer",
+      "detail_url": "https://www.bancop.com.py/promociones/ecop-chortitzer",
+      "title": "ECOP CHORTITZER",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b189476a5b64788e31b7ce9_b8c6d8d7c5ec4a159f32d27d465046a0.pdf",
+      "pdf_sha256": "04b591eb913c47586129b1b8535976918cea8e51bf2295281e92ac3f80795805",
+      "reason": "expired"
+    },
+    {
+      "id": "farmalab",
+      "detail_url": "https://www.bancop.com.py/promociones/farmalab",
+      "title": "FARMALAB",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b18932159d829ac75a13c71_a0862f143de317919130ea1785ffe90d.pdf",
+      "pdf_sha256": "b1807ca469df118bddd94d58a9ceeb0c1cef6830d7d6c4e452cf3ce029f62cfb",
+      "reason": "expired"
+    },
+    {
+      "id": "vets-prontodog",
+      "detail_url": "https://www.bancop.com.py/promociones/vets-prontodog",
+      "title": "VETS PRONTODOG",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b188fdb3943cadc116ea796_c699b4f7eb3dbe53c290d50727261281.pdf",
+      "pdf_sha256": "8892b54183bb00b963366ee91175fb80ea77a96fe90ef88685de71c988f162ed",
+      "reason": "expired"
+    },
+    {
+      "id": "gaete",
+      "detail_url": "https://www.bancop.com.py/promociones/gaete",
+      "title": "GAETE",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b188d0739a3bbf45211c9a2_7fd83575b3c852d3c5353d89c0443f64.pdf",
+      "pdf_sha256": "4ea090d0ecc313281a7937bfabe36c76996e03186f6b3322e46ca93b18981985",
+      "reason": "expired"
+    },
+    {
+      "id": "ferreteria-fernheim",
+      "detail_url": "https://www.bancop.com.py/promociones/ferreteria-fernheim",
+      "title": "FERRETERIA FERNHEIM",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b188b24206cd269e17f8127_932b40ae2be7b75440f33d4f657afeb3.pdf",
+      "pdf_sha256": "6b91df8b84d700978d7664936dfd36f7541971f625e21420ae4330fb7823a2d2",
+      "reason": "expired"
+    },
+    {
+      "id": "supermercado-copronar",
+      "detail_url": "https://www.bancop.com.py/promociones/supermercado-copronar",
+      "title": "SUPERMERCADO COPRONAR",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b188938ddde4370e4d4048b_1f1ca4544408024742fd0a1fd2e5534a.pdf",
+      "pdf_sha256": "cc2786c1dd0e3e283ba74f375d34e8fc5ea27eacc87214a97ff3bb2a11f3ec0d",
+      "reason": "expired"
+    },
+    {
+      "id": "supermercado-kaiza",
+      "detail_url": "https://www.bancop.com.py/promociones/supermercado-kaiza",
+      "title": "SUPERMERCADO KAIZA",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b1886b3a0ca440677bbe58d_ca4660fc500e9ee666a58f18ce2700ed.pdf",
+      "pdf_sha256": "912da9288a8441c1e29f970fdd9e8156066817afce08a873ca856e1e0aad80d8",
+      "reason": "expired"
+    },
+    {
+      "id": "beef-shop",
+      "detail_url": "https://www.bancop.com.py/promociones/beef-shop",
+      "title": "BEEF SHOP",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b1885228a1fdfd6696049e7_b95d2bb56be1d4b4bd47383a3ccaeb91.pdf",
+      "pdf_sha256": "c96b74b7b75a613ce594db1e34b61b35001b00d497f0f393bee3a55794ac5848",
+      "reason": "expired"
+    },
+    {
+      "id": "farmacia-concordia",
+      "detail_url": "https://www.bancop.com.py/promociones/farmacia-concordia",
+      "title": "FARMACIA CONCORDIA",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b18832079a07619bef2c667_ef045f514a80db6bee0fa4cba5f445c1.pdf",
+      "pdf_sha256": "ff77d8fb9993cdbbe22d641d09fa6492cdc0a7ec89512e24f17ace088a55fef1",
+      "reason": "expired"
+    },
+    {
+      "id": "pedidos-ya",
+      "detail_url": "https://www.bancop.com.py/promociones/pedidos-ya",
+      "title": "PEDIDOS YA",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b1881270d1d8dbd2c58bf68_00b841c9a4827e92efa82b13eebb7b21%20(2).pdf",
+      "pdf_sha256": "60c455e2800a44c550dca9d051523c915d261ca6abcb52b9c39c27f66148c975",
+      "reason": "expired"
+    },
+    {
+      "id": "supermercado-pronto",
+      "detail_url": "https://www.bancop.com.py/promociones/supermercado-pronto",
+      "title": "SUPERMERCADO PRONTO",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b100ff699d558cb053d333d_cff0b710430c22a4e9801bb30a9bd8e5.pdf",
+      "pdf_sha256": "aa3dda7336e7a88d7acc5ec3987dc62c6d35d0407b1339245b9baa6c452d0686",
+      "reason": "expired"
+    },
+    {
+      "id": "puma-energy",
+      "detail_url": "https://www.bancop.com.py/promociones/puma-energy",
+      "title": "PUMA ENERGY",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b100a0b14d7dafa1f927673_7093a4c25173ad50f871f30f1be3360d.pdf",
+      "pdf_sha256": "975a992d3c34a1aa28135d018bcf99edf64cb3b7577489378b185ca0c6f95a1c",
+      "reason": "expired"
+    },
+    {
+      "id": "libreria-neuland",
+      "detail_url": "https://www.bancop.com.py/promociones/libreria-neuland",
+      "title": "LIBRERIA NEULAND",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0ef7540d4853aabfa59bde_f77351e3015fa5a475ae927a0ff0db9c.pdf",
+      "pdf_sha256": "55bd8b3a9fd745c1e5df93913138d043064b917ab26f67fcdcc79ee22e3f9752",
+      "reason": "expired"
+    },
+    {
+      "id": "ecop-restaurante",
+      "detail_url": "https://www.bancop.com.py/promociones/ecop-restaurante",
+      "title": "ECOP RESTAURANTE",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0f04cc72db8cca7eb0a1eb_49977cfdbeeff4c30feb279a88f8f38b.pdf",
+      "pdf_sha256": "f3d125736474b2e48beea1a9b81e18de1cd8a60e1eebad76f55bb4690f279499",
+      "reason": "expired"
+    },
+    {
+      "id": "cines-teatros",
+      "detail_url": "https://www.bancop.com.py/promociones/cines-teatros",
+      "title": "CINES & TEATROS",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0f041be77943be24a35237_e060374ea5e92fd6b566abf0c6099d37.pdf",
+      "pdf_sha256": "650b0e6e60ba366384e2b1c1171d7eb50fd66de508ddef54b4db63686231e6cf",
+      "reason": "expired"
+    },
+    {
+      "id": "grupo-laso-shop",
+      "detail_url": "https://www.bancop.com.py/promociones/grupo-laso-shop",
+      "title": "GRUPO LASO SHOP",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0f028918be7b051ae5db2d_62c0cc83e3cf90c30cb298ff50106ebd.pdf",
+      "pdf_sha256": "4174d544b905761ed32be3f88fdc0295cccccbd608ed0775186716babdefa985",
+      "reason": "expired"
+    },
+    {
       "id": "supermercado-chortitzer-2",
       "detail_url": "https://www.bancop.com.py/promociones/supermercado-chortitzer-2",
       "title": "SUPERMERCADO CHORTITZER CHACO",
@@ -74,9 +210,49 @@
       "reason": "new_campaign_requires_review"
     },
     {
+      "id": "ecop-villa-hayes-ypane",
+      "detail_url": "https://www.bancop.com.py/promociones/ecop-villa-hayes-ypane",
+      "title": "ECOP VILLA HAYES/YPANE",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0f014918be7b051ae57bcd_315d9885c63275e2e0e2af86fda83b63.pdf",
+      "pdf_sha256": "92ea6a46e8de44b4d3cc21078bf7c3b03286faeb99937175d81020391dc54b6b",
+      "reason": "expired"
+    },
+    {
+      "id": "centro-mayorista-fernheim",
+      "detail_url": "https://www.bancop.com.py/promociones/centro-mayorista-fernheim",
+      "title": "CENTRO MAYORISTA FERNHEIM",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0f00b0a2e762c6e7e3c030_1ef9460d983c7fb52bc06df71108e4ae.pdf",
+      "pdf_sha256": "e307d74a7b60fff5997c3183c6bd088b28ba5d6924e23258e077f283a7eaf369",
+      "reason": "expired"
+    },
+    {
       "id": "ferreteria-chortitzer",
       "detail_url": "https://www.bancop.com.py/promociones/ferreteria-chortitzer",
       "reason": "missing_or_multiple_terms"
+    },
+    {
+      "id": "farmacia-fernheim",
+      "detail_url": "https://www.bancop.com.py/promociones/farmacia-fernheim",
+      "title": "FARMACIA FERNHEIM",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0eff64db881be9e3fcc848_5c84259bc15dea566dda11d43633ca14.pdf",
+      "pdf_sha256": "c9c9688a516c2eed337afa8cb48d0c5c8fdd9853bdad41ada87a47515ef33741",
+      "reason": "expired"
+    },
+    {
+      "id": "petrobras-colonias-unidas",
+      "detail_url": "https://www.bancop.com.py/promociones/petrobras-colonias-unidas",
+      "title": "PETROBRAS COLONIAS UNIDAS",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0efec947ae57645b8c7b54_e826ff85149480084755e731c25195c3.pdf",
+      "pdf_sha256": "fb664e0efe5f9408d937d59c71fadde96a448b956e1f1dcb87b49bc42612016e",
+      "reason": "expired"
+    },
+    {
+      "id": "ecop-colonias-unidas",
+      "detail_url": "https://www.bancop.com.py/promociones/ecop-colonias-unidas",
+      "title": "ECOP COLONIAS UNIDAS",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0efe0376138e18cef80144_4789100de7c8e17858def5c8bd646869.pdf",
+      "pdf_sha256": "b867f29fd52a4cc8a0b8dfa603d22c3dc5ab19016225614a431dcf00c3f823f5",
+      "reason": "expired"
     },
     {
       "id": "veterinaria-chortitzer",
@@ -92,6 +268,70 @@
       "id": "materiales-chortitzer",
       "detail_url": "https://www.bancop.com.py/promociones/materiales-chortitzer",
       "reason": "missing_or_multiple_terms"
+    },
+    {
+      "id": "supermercado-colonias-unidas",
+      "detail_url": "https://www.bancop.com.py/promociones/supermercado-colonias-unidas",
+      "title": "SUPERMERCADO COLONIAS UNIDAS",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0ef96ee99915f643b21a61_61b7a91aa7d95a72a8c411f460e674d2.pdf",
+      "pdf_sha256": "e7270bece53fc0bb4306059a2305dd9f28a887c1004b6891f017f359c2843455",
+      "reason": "expired"
+    },
+    {
+      "id": "farmacia-chortitzer",
+      "detail_url": "https://www.bancop.com.py/promociones/farmacia-chortitzer",
+      "title": "FARMACIA CHORTITZER",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0ef8a7cb0208317b47245f_01d3b77ce20948434edc35f49c5ae21c.pdf",
+      "pdf_sha256": "579862604f4c95de3106a6ec5f10d792ac8b106917204fb0d6a2f61f9a8844fb",
+      "reason": "expired"
+    },
+    {
+      "id": "supermercado-neuland",
+      "detail_url": "https://www.bancop.com.py/promociones/supermercado-neuland",
+      "title": "SUPERMERCADO NEULAND",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0ef7540d4853aabfa59bde_f77351e3015fa5a475ae927a0ff0db9c.pdf",
+      "pdf_sha256": "55bd8b3a9fd745c1e5df93913138d043064b917ab26f67fcdcc79ee22e3f9752",
+      "reason": "expired"
+    },
+    {
+      "id": "supermercado-pindo",
+      "detail_url": "https://www.bancop.com.py/promociones/supermercado-pindo",
+      "title": "SUPERMERCADO PINDO",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0ef698d0eff4860a34b48e_e366b0048ee7e9baa848b5acf6d8f217.pdf",
+      "pdf_sha256": "a900d955d30faaf3078c9b998ca1cfbb79cc859f051005728cfe3fae9c4f7b40",
+      "reason": "expired"
+    },
+    {
+      "id": "supermercado-fernheim",
+      "detail_url": "https://www.bancop.com.py/promociones/supermercado-fernheim",
+      "title": "SUPERMERCADO FERNHEIM",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0ef5f31ce71e5acab69c20_8a28e30a15415466c8ab400bcacf6650.pdf",
+      "pdf_sha256": "44b49f5ac53d29ab23682e70a73ec1966f3110407b4d91a6c3143dbb9efe6dac",
+      "reason": "expired"
+    },
+    {
+      "id": "supermercado-chortitzer",
+      "detail_url": "https://www.bancop.com.py/promociones/supermercado-chortitzer",
+      "title": "SUPERMERCADO CHORTITZER",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0ef4b246fb2617f4be8d4a_89ab4682f4bdc3a939bc94b6bcd922a7.pdf",
+      "pdf_sha256": "86b45a2c9e865485d72446a83454366786f59f03110878c0ebe150fc195fd16f",
+      "reason": "expired"
+    },
+    {
+      "id": "churrasqueria-florida",
+      "detail_url": "https://www.bancop.com.py/promociones/churrasqueria-florida",
+      "title": "CHURRASQUERIA FLORIDA",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0ef3930fafa502da28a1d0_c2c89b73b4f8f569b62df33a20d59f03.pdf",
+      "pdf_sha256": "afefd644fe9be3cd386e151de120eaf169343c441d653d8ac75df062e25da777",
+      "reason": "expired"
+    },
+    {
+      "id": "hotel-florida",
+      "detail_url": "https://www.bancop.com.py/promociones/hotel-florida",
+      "title": "HOTEL FLORIDA",
+      "pdf_url": "https://cdn.prod.website-files.com/6a342d291dce2719b085b7b7/6b0de0bef685228da52c40db_flo3359f3c7d2d96ae78f539fee285abb22.pdf",
+      "pdf_sha256": "ffd66f1aec9590a4f781408dea22d86b01a158a01931133be2767fb495d78a54",
+      "reason": "expired"
     },
     {
       "id": "descuentos-en-farmacias-para-cuidar-tu-salud",
@@ -124,12 +364,12 @@
       "reason": "missing_or_multiple_terms"
     }
   ],
-  "published_confirmed_rows": 46,
-  "published_unconfirmed_rows": 1,
-  "retained_rows": 1,
+  "published_confirmed_rows": 4,
+  "published_unconfirmed_rows": 43,
+  "retained_rows": 43,
   "coverage_complete": false,
   "reason": "Webflow migration: only exact reviewed merchant and PDF hash may publish; unresolved previous rows retained but inactive.",
   "bank": "bancop",
-  "attempted_at": "2026-12-31T15:25:30.981848+00:00",
+  "attempted_at": "2027-01-01T15:49:22.697995+00:00",
   "rows": 47
 }
